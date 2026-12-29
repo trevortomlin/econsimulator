@@ -1,0 +1,608 @@
+series,country,year,value,unit,quality,source
+nasa_budget_nominal,USA,1959,331,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1959,0.0016,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1959,0.00063,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1960,523,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1960,0.0043,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1960,0.00096,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1961,964,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1961,0.0076,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1961,0.00171,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1962,1825,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1962,0.0118,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1962,0.00302,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1963,3674,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1963,0.0229,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1963,0.00576,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1964,5100,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1964,0.0352,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1964,0.00745,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1965,5250,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1965,0.0431,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1965,0.00707,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1966,5175,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1966,0.0441,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1966,0.00636,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1967,4968,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1967,0.0345,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1967,0.00578,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1968,4589,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1968,0.0265,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1968,0.00488,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1969,3995,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1969,0.0231,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1969,0.00393,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1970,3749,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1970,0.0192,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1970,0.00349,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1971,3313,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1971,0.0161,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1971,0.00284,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1972,3310,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1972,0.0148,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1972,0.00259,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1973,3408,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1973,0.0135,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1973,0.00239,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1974,3040,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1974,0.0121,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1974,0.00197,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1975,3231,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1975,0.0098,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1975,0.00192,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1976,3552,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1976,0.0099,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1976,0.0019,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1977,3819,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1977,0.0098,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1977,0.00183,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1978,4064,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1978,0.0091,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1978,0.00173,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1979,4559,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1979,0.0087,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1979,0.00174,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1980,5243,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1980,0.0084,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1980,0.00183,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1981,5486,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1981,0.0082,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1981,0.00171,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1982,6020,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1982,0.0083,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1982,0.0018,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1983,6838,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1983,0.0085,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1983,0.00188,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1984,7198,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1984,0.0083,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1984,0.00178,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1985,7552,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1985,0.0077,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1985,0.00174,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1986,7656,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1986,0.0075,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1986,0.00167,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1987,10434,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1987,0.0076,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1987,0.00215,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1988,8956,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1988,0.0085,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1988,0.00171,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1989,10791,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1989,0.0096,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1989,0.00191,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1990,12297,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1990,0.0099,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1990,0.00206,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1991,14016,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1991,0.0105,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1991,0.00228,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1992,14317,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1992,0.0101,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1992,0.0022,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1993,14310,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1993,0.0101,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1993,0.00209,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1994,14570,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1994,0.0094,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1994,0.002,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1995,13854,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1995,0.0088,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1995,0.00181,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1996,13886,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1996,0.0089,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1996,0.00172,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1997,13711,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1997,0.009,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1997,0.0016,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1998,13637,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1998,0.0086,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1998,0.0015,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,1999,13627,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,1999,0.008,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,1999,0.00141,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,2000,13588,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,2000,0.0075,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,2000,0.00133,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,2001,14254,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,2001,0.0076,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,2001,0.00135,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,2002,14868,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,2002,0.0072,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,2002,0.00136,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,2003,15449,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,2003,0.0068,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,2003,0.00135,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,2004,15342,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,2004,0.0066,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,2004,0.00126,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,2005,16187,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,2005,0.0063,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,2005,0.00124,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,2006,16570,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,2006,0.0057,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,2006,0.0012,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,2007,16285,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,2007,0.0058,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,2007,0.00113,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,2008,17309,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,2008,0.006,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,2008,0.00117,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,2009,18784,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,2009,0.0054,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,2009,0.0013,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,2010,18719,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,2010,0.0055,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,2010,0.00124,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,2011,18432,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,2011,0.0049,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,2011,0.00118,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,2012,17773,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,2012,0.0049,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,2012,0.00109,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,2013,16865,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,2013,0.0049,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,2013,0.001,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,2014,17646,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,2014,0.0049,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,2014,0.001,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,2015,18010,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,2015,0.005,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,2015,0.00098,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,2016,19285,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,2016,0.0049,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,2016,0.00103,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,2017,19653,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,2017,0.0047,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,2017,0.001,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,2018,20736,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,2018,0.0048,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,2018,0.001,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,2019,21500,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,2019,0.0048,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,2019,0.001,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,2020,22629,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,2020,0.0035,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,2020,0.00106,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,2021,23271,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,2021,0.0033,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,2021,0.00098,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,2022,24041,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,2022,0.0038,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,2022,0.00092,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,2023,25384,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,2023,0.0041,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,2023,0.00091,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,2024,24875,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,2024,0.0036,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,2024,0.00085,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+nasa_budget_nominal,USA,2025,24875,USD millions (fiscal year),measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_share_federal,USA,2025,0.0035,fraction of federal spending,measured,Planetary Society data via Wikipedia Budget of NASA; https://en.wikipedia.org/wiki/Budget_of_NASA
+nasa_budget_to_gdp,USA,2025,0.00081,fraction of GDP,estimate,Computed: NASA fiscal-year budget over calendar-year GDP; https://fred.stlouisfed.org/data/GDPA.txt
+orbital_launch_attempts,WORLD,1957,3,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1958,28,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1959,23,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1960,38,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1961,50,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1962,81,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1963,69,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1964,100,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1965,124,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1966,132,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1967,139,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1968,128,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1969,125,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1970,124,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1971,133,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1972,113,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1973,116,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1974,113,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1975,132,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1976,131,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1977,130,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1978,128,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1979,110,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1980,108,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1981,126,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1982,129,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1983,129,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1984,129,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1985,125,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1986,110,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1987,114,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1988,121,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1989,102,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1990,121,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1991,91,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1992,97,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1993,83,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1994,93,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1995,80,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1996,77,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1997,89,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1998,82,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,1999,78,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,2000,85,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,2001,59,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,2002,65,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,2003,63,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,2004,54,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,2005,56,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,2006,66,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,2007,68,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,2008,69,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,2009,78,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,2010,74,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,2011,84,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,2012,78,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,2013,81,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,2014,92,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,2015,87,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,2016,85,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,2017,90,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,2018,114,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,2019,102,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,2020,114,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,2021,146,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,2022,186,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,2023,223,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,2024,262,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,2025,329,launches per year,measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+orbital_launch_attempts,WORLD,2026,304,launches (partial year to 23 December),measured,McDowell launch table; https://planet4589.org/space/stats/out/tab1a.txt
+objects_launched_to_space,WORLD,1957,2,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1958,8,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1959,14,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1960,20,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1961,38,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1962,77,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1963,71,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1964,107,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1965,161,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1966,145,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1967,159,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1968,140,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1969,138,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1970,130,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1971,156,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1972,134,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1973,138,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1974,128,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1975,158,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1976,158,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1977,137,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1978,165,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1979,124,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1980,130,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1981,158,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1982,145,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1983,154,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1984,163,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1985,165,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1986,134,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1987,135,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1988,145,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1989,139,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1990,170,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1991,137,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1992,130,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1993,108,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1994,123,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1995,105,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1996,100,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1997,152,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1998,157,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,1999,129,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,2000,121,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,2001,86,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,2002,96,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,2003,88,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,2004,74,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,2005,72,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,2006,95,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,2007,111,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,2008,109,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,2009,125,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,2010,121,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,2011,129,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,2012,134,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,2013,210,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,2014,241,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,2015,222,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,2016,221,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,2017,456,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,2018,452,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,2019,586,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,2020,1274,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,2021,1814,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,2022,2479,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,2023,2903,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,2024,2849,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+objects_launched_to_space,WORLD,2025,4510,objects per year,measured,UNOOSA via Our World in Data; https://ourworldindata.org/grapher/yearly-number-of-objects-launched-into-outer-space
+launch_cost_per_kg_delta_e,USA,1965,177900,USD per kg to LEO (constant dollars; year of first launch),estimate,CSIS via Our World in Data; https://ourworldindata.org/grapher/cost-space-launches-low-earth-orbit
+launch_cost_per_kg_saturn_v,USA,1967,5400,USD per kg to LEO (constant dollars; year of first launch),estimate,CSIS via Our World in Data; https://ourworldindata.org/grapher/cost-space-launches-low-earth-orbit
+launch_cost_per_kg_soyuz,RUS,1966,17900,USD per kg to LEO (constant dollars; year of first launch),estimate,CSIS via Our World in Data; https://ourworldindata.org/grapher/cost-space-launches-low-earth-orbit
+launch_cost_per_kg_proton,RUS,1965,8200,USD per kg to LEO (constant dollars; year of first launch),estimate,CSIS via Our World in Data; https://ourworldindata.org/grapher/cost-space-launches-low-earth-orbit
+launch_cost_per_kg_titan_iii,USA,1965,21000,USD per kg to LEO (constant dollars; year of first launch),estimate,CSIS via Our World in Data; https://ourworldindata.org/grapher/cost-space-launches-low-earth-orbit
+launch_cost_per_kg_delta_3910,USA,1980,32800,USD per kg to LEO (constant dollars; year of first launch),estimate,CSIS via Our World in Data; https://ourworldindata.org/grapher/cost-space-launches-low-earth-orbit
+launch_cost_per_kg_space_shuttle,USA,1981,65400,USD per kg to LEO (constant dollars; year of first launch),estimate,CSIS via Our World in Data; https://ourworldindata.org/grapher/cost-space-launches-low-earth-orbit
+launch_cost_per_kg_zenit_2,RUS,1985,5100,USD per kg to LEO (constant dollars; year of first launch),estimate,CSIS via Our World in Data; https://ourworldindata.org/grapher/cost-space-launches-low-earth-orbit
+launch_cost_per_kg_ariane_44,WORLD,1988,18300,USD per kg to LEO (constant dollars; year of first launch),estimate,CSIS via Our World in Data; https://ourworldindata.org/grapher/cost-space-launches-low-earth-orbit
+launch_cost_per_kg_titan_iv,USA,1989,30800,USD per kg to LEO (constant dollars; year of first launch),estimate,CSIS via Our World in Data; https://ourworldindata.org/grapher/cost-space-launches-low-earth-orbit
+launch_cost_per_kg_delta_ii,USA,1990,38800,USD per kg to LEO (constant dollars; year of first launch),estimate,CSIS via Our World in Data; https://ourworldindata.org/grapher/cost-space-launches-low-earth-orbit
+launch_cost_per_kg_long_march_3b,CHN,1997,6200,USD per kg to LEO (constant dollars; year of first launch),estimate,CSIS via Our World in Data; https://ourworldindata.org/grapher/cost-space-launches-low-earth-orbit
+launch_cost_per_kg_ariane_5g,WORLD,1997,10200,USD per kg to LEO (constant dollars; year of first launch),estimate,CSIS via Our World in Data; https://ourworldindata.org/grapher/cost-space-launches-low-earth-orbit
+launch_cost_per_kg_atlas_v,USA,2002,8100,USD per kg to LEO (constant dollars; year of first launch),estimate,CSIS via Our World in Data; https://ourworldindata.org/grapher/cost-space-launches-low-earth-orbit
+launch_cost_per_kg_delta_iv_heavy,USA,2004,11600,USD per kg to LEO (constant dollars; year of first launch),estimate,CSIS via Our World in Data; https://ourworldindata.org/grapher/cost-space-launches-low-earth-orbit
+launch_cost_per_kg_falcon_1,USA,2008,12600,USD per kg to LEO (constant dollars; year of first launch),estimate,CSIS via Our World in Data; https://ourworldindata.org/grapher/cost-space-launches-low-earth-orbit
+launch_cost_per_kg_falcon_9,USA,2010,2600,USD per kg to LEO (constant dollars; year of first launch),estimate,CSIS via Our World in Data; https://ourworldindata.org/grapher/cost-space-launches-low-earth-orbit
+launch_cost_per_kg_long_march_5,CHN,2016,7900,USD per kg to LEO (constant dollars; year of first launch),estimate,CSIS via Our World in Data; https://ourworldindata.org/grapher/cost-space-launches-low-earth-orbit
+launch_cost_per_kg_lvm3,IND,2017,8000,USD per kg to LEO (constant dollars; year of first launch),estimate,CSIS via Our World in Data; https://ourworldindata.org/grapher/cost-space-launches-low-earth-orbit
+launch_cost_per_kg_falcon_heavy,USA,2018,1500,USD per kg to LEO (constant dollars; year of first launch),estimate,CSIS via Our World in Data; https://ourworldindata.org/grapher/cost-space-launches-low-earth-orbit
+launch_cost_per_kg_electron,USA,2018,23100,USD per kg to LEO (constant dollars; year of first launch),estimate,CSIS via Our World in Data; https://ourworldindata.org/grapher/cost-space-launches-low-earth-orbit
+launch_cost_per_kg,WORLD,1960,87000,USD per kg average (over this value),estimate,Terzi and Nicoli 2026; https://www.cam.ac.uk/stories/space-cargo-costs-set-to-plummet
+launch_cost_per_kg,WORLD,2025,3868,USD per kg average,estimate,Terzi and Nicoli 2026; https://www.cam.ac.uk/stories/space-cargo-costs-set-to-plummet
+launch_cost_per_kg,WORLD,2030,1569,USD per kg average,projection,Terzi and Nicoli 2026; https://www.cam.ac.uk/stories/space-cargo-costs-set-to-plummet
+launch_cost_per_kg,WORLD,2040,273,USD per kg average,projection,Terzi and Nicoli 2026; https://www.cam.ac.uk/stories/space-cargo-costs-set-to-plummet
+payload_to_orbit,WORLD,2025,4900,tonnes per year,estimate,Terzi and Nicoli 2026; https://www.cam.ac.uk/stories/space-cargo-costs-set-to-plummet
+payload_to_orbit,WORLD,2030,9100,tonnes per year,projection,Terzi and Nicoli 2026; https://www.cam.ac.uk/stories/space-cargo-costs-set-to-plummet
+payload_to_orbit,WORLD,2040,32000,tonnes per year,projection,Terzi and Nicoli 2026; https://www.cam.ac.uk/stories/space-cargo-costs-set-to-plummet
+spacecraft_upmass,WORLD,2025,2700,tonnes per year (BryceTech; about),estimate,BryceTech; https://brycetech.com/reports/report-documents/global-orbital-activity-2025/BryceTech_Orbital_Launches_2025.pdf
+falcon9_list_price,USA,2022,67,USD millions per launch,measured,Secondary reports of SpaceX price sheet; https://research.contrary.com/report/breaking-down-the-orbital-launch-market
+falcon9_list_price,USA,2025,70,USD millions per launch,measured,Secondary reports of SpaceX price sheet; https://research.contrary.com/report/breaking-down-the-orbital-launch-market
+falcon9_list_price,USA,2026,74,USD millions per launch,measured,Secondary reports of SpaceX price sheet; https://research.contrary.com/report/breaking-down-the-orbital-launch-market
+space_economy_size,WORLD,2013,302.5,USD billions nominal,estimate,Space Foundation; https://satnews.com/2015/07/07/space-foundation-report-reveals-encouraging-news-global-space-economy-climbs-to-330-billion/
+space_economy_size,WORLD,2014,330,USD billions nominal,estimate,Space Foundation; https://satnews.com/2015/07/07/space-foundation-report-reveals-encouraging-news-global-space-economy-climbs-to-330-billion/
+space_economy_size,WORLD,2018,414.75,USD billions nominal,estimate,Space Foundation; https://satnews.com/2020/07/30/the-space-report-2020-q2-global-space-economy-grew-in-2019-to-423-8-billion/
+space_economy_size,WORLD,2019,423.8,USD billions nominal,estimate,Space Foundation; https://satnews.com/2020/07/30/the-space-report-2020-q2-global-space-economy-grew-in-2019-to-423-8-billion/
+space_economy_size,WORLD,2022,531,USD billions nominal,estimate,Space Foundation; https://www.spacefoundation.org/2024/07/18/the-space-report-2024-q2/
+space_economy_size,WORLD,2023,570,USD billions nominal,estimate,Space Foundation; https://www.spacefoundation.org/2024/07/18/the-space-report-2024-q2/
+space_economy_size,WORLD,2024,613,USD billions nominal,estimate,Space Foundation; https://www.spacefoundation.org/2025/07/22/the-space-report-2025-q2/
+space_economy_size,WORLD,2025,686,USD billions nominal,estimate,Space Foundation; https://www.spacefoundation.org/wp-content/uploads/2026/07/SF-GSE-REPORT-2026July-FOR-RELEASE.pdf
+space_commercial_revenue,WORLD,2024,481.5,USD billions nominal,estimate,Space Foundation; https://www.spacefoundation.org/wp-content/uploads/2026/07/SF-GSE-REPORT-2026July-FOR-RELEASE.pdf
+space_commercial_revenue,WORLD,2025,544.3,USD billions nominal,estimate,Space Foundation; https://www.spacefoundation.org/wp-content/uploads/2026/07/SF-GSE-REPORT-2026July-FOR-RELEASE.pdf
+space_government_spending,WORLD,2024,131,USD billions nominal,estimate,Space Foundation; https://www.spacefoundation.org/wp-content/uploads/2026/07/SF-GSE-REPORT-2026July-FOR-RELEASE.pdf
+space_government_spending,WORLD,2025,141,USD billions nominal,estimate,Space Foundation; https://www.spacefoundation.org/wp-content/uploads/2026/07/SF-GSE-REPORT-2026July-FOR-RELEASE.pdf
+launch_services_value,WORLD,2024,14.36,USD billions nominal,estimate,Space Foundation; https://www.spacefoundation.org/wp-content/uploads/2026/07/SF-GSE-REPORT-2026July-FOR-RELEASE.pdf
+launch_services_value,WORLD,2025,19.17,USD billions nominal,estimate,Space Foundation; https://www.spacefoundation.org/wp-content/uploads/2026/07/SF-GSE-REPORT-2026July-FOR-RELEASE.pdf
+active_satellites,WORLD,2010,943,satellites (mid-year),measured,UCS Satellite Database; https://blog.ucs.org/
+active_satellites,WORLD,2012,1016,satellites (mid-year),measured,UCS Satellite Database; https://blog.ucs.org/
+active_satellites,WORLD,2014,1235,satellites (mid-year),measured,UCS Satellite Database; https://satnews.com/2014/09/29/concerned-scientists-publish-an-update-to-satellite-database/
+active_satellites,WORLD,2020,2666,satellites (mid-year),measured,UCS Satellite Database; https://www.weforum.org/stories/all/visualizing-easrth-satellites-sapce-spacex/
+active_satellites,WORLD,2022,5465,satellites (mid-year),measured,UCS Satellite Database; https://www.ucsusa.org/sites/default/files/2022-08/Changes%20to%20the%20UCS%20Satellite%20Database%205-1-22.pdf
+active_satellites,WORLD,2023,7560,satellites (mid-year),measured,UCS Satellite Database; https://www.ucs.org/resources/satellite-database
+active_satellites,WORLD,2025,14300,active payloads (31 December; different counting method),measured,McDowell as reported by trade press; https://aiaa.org/?p=31482
+space_solar_lcoe_baseline_rd1,USA,2050,0.61,USD per kWh (FY22 dollars),projection,NASA OTPS 2024; https://www.nasa.gov/wp-content/uploads/2024/01/otps-sbsp-report-final-tagged-approved-1-8-24-tagged-v2.pdf
+space_solar_lcoe_baseline_rd2,USA,2050,1.59,USD per kWh (FY22 dollars),projection,NASA OTPS 2024; https://www.nasa.gov/wp-content/uploads/2024/01/otps-sbsp-report-final-tagged-approved-1-8-24-tagged-v2.pdf
+space_solar_lcoe_favorable_rd1,USA,2050,0.04,USD per kWh (FY22 dollars),projection,NASA OTPS 2024; https://www.nasa.gov/wp-content/uploads/2024/01/otps-sbsp-report-final-tagged-approved-1-8-24-tagged-v2.pdf
+space_solar_lcoe_favorable_rd2,USA,2050,0.08,USD per kWh (FY22 dollars),projection,NASA OTPS 2024; https://www.nasa.gov/wp-content/uploads/2024/01/otps-sbsp-report-final-tagged-approved-1-8-24-tagged-v2.pdf
+sls_orion_cost_per_launch,USA,2022,4.1,USD billions per launch (excludes development),estimate,NASA OIG IG-22-003; https://oig.nasa.gov/docs/IG-22-003.pdf
+neuralink_patients_cumulative,USA,2024,2,patients worldwide (August),measured,Wikipedia citing Independent; https://en.wikipedia.org/wiki/Neuralink
+neuralink_patients_cumulative,USA,2025,12,patients worldwide (September; company figure),measured,Wikipedia citing Reuters; https://en.wikipedia.org/wiki/Neuralink
+neuralink_patients_cumulative,USA,2026,30,patients worldwide (November; company says more than 30; 21 in January),estimate,Wikipedia citing Bloomberg; https://en.wikipedia.org/wiki/Neuralink
+intracortical_bci_participants_cumulative,WORLD,2023,67,research participants since 1998,measured,Review of trials 1998 to 2023; https://medrxiv.org/content/10.1101/2024.10.15.24315534.full.pdf
+neo_bci_trial_patients,CHN,2026,36,trial implants before March 2026 approval,estimate,Fudan and press; https://www.fudan.edu.cn/en/2026/0317/c344a148424/page.htm
+precision_layer7_patients,USA,2025,37,temporary implants (company figure),measured,MedTech Dive; https://www.medtechdive.com/news/precision-neuroscience-brain-implant-fda-cleared/745913/
+bci_cursor_bits_per_second,USA,2026,11.32,bits per second (company claim; not independently verified),unverified,https://interestingengineering.com/innovation/neuralink-brain-chip-cursor-control-record
+bci_speech_words_per_minute_willett,USA,2023,62,words per minute (word error rate 0.238; 125000 words),measured,Willett et al. 2023 Nature; https://www.nature.com/articles/s41586-023-06377-x.pdf
+bci_speech_words_per_minute_metzger,USA,2023,78,words per minute (word error rate 0.25),measured,Metzger et al. 2023 Nature; https://escholarship.org/content/qt9gw4j91v/qt9gw4j91v.pdf
+bci_speech_words_per_minute_card,USA,2024,32,words per minute (accuracy 0.975),measured,Card et al. 2024 NEJM; https://pubmed.ncbi.nlm.nih.gov/39141853/
+dbs_devices_cumulative,WORLD,2019,160000,patients (over this value),estimate,Nature Reviews Neurology 2019 via search summary; https://pmc.ncbi.nlm.nih.gov/articles/PMC10593574
+dbs_devices_cumulative,WORLD,2023,244000,systems (over this value),estimate,Wong et al. 2023; https://pmc.ncbi.nlm.nih.gov/articles/PMC10634582
+dbs_surgery_cost,WORLD,2024,40943,USD mean total cost (sd 17987),measured,Systematic review of 26 studies; https://pmc.ncbi.nlm.nih.gov/articles/PMC11309055
+cochlear_devices_cumulative,WORLD,2019,736900,registered devices (December),measured,NIDCD; https://www.nidcd.nih.gov/health/cochlear-implants
+cochlear_devices_cumulative,WORLD,2022,1000000,implants (more than; July),estimate,NIDCD; https://www.nidcd.nih.gov/health/statistics/quick-statistics-hearing
+cochlear_adult_uptake,WORLD,2026,0.1,fraction of eligible adults (upper bound; six developed countries),estimate,Review 2026; https://www.mdpi.com/2039-4349/16/1/19
+life_expectancy,USA,1910,51.8,years at birth,measured,Our World in Data; https://ourworldindata.org/grapher/life-expectancy
+life_expectancy,USA,1920,55.4,years at birth,measured,Our World in Data; https://ourworldindata.org/grapher/life-expectancy
+life_expectancy,USA,1930,59.6,years at birth,measured,Our World in Data; https://ourworldindata.org/grapher/life-expectancy
+life_expectancy,USA,1940,63.22,years at birth,measured,Our World in Data; https://ourworldindata.org/grapher/life-expectancy
+life_expectancy,USA,1950,68.07,years at birth,measured,Our World in Data; https://ourworldindata.org/grapher/life-expectancy
+life_expectancy,USA,1960,69.83,years at birth,measured,Our World in Data; https://ourworldindata.org/grapher/life-expectancy
+life_expectancy,USA,1970,70.73,years at birth,measured,Our World in Data; https://ourworldindata.org/grapher/life-expectancy
+life_expectancy,USA,1980,73.73,years at birth,measured,Our World in Data; https://ourworldindata.org/grapher/life-expectancy
+life_expectancy,USA,1990,75.37,years at birth,measured,Our World in Data; https://ourworldindata.org/grapher/life-expectancy
+life_expectancy,USA,2000,76.81,years at birth,measured,Our World in Data; https://ourworldindata.org/grapher/life-expectancy
+life_expectancy,USA,2010,78.67,years at birth,measured,Our World in Data; https://ourworldindata.org/grapher/life-expectancy
+life_expectancy,USA,2011,78.70,years at birth,measured,Our World in Data; https://ourworldindata.org/grapher/life-expectancy
+life_expectancy,USA,2012,78.82,years at birth,measured,Our World in Data; https://ourworldindata.org/grapher/life-expectancy
+life_expectancy,USA,2013,78.82,years at birth,measured,Our World in Data; https://ourworldindata.org/grapher/life-expectancy
+life_expectancy,USA,2014,78.88,years at birth,measured,Our World in Data; https://ourworldindata.org/grapher/life-expectancy
+life_expectancy,USA,2015,78.72,years at birth,measured,Our World in Data; https://ourworldindata.org/grapher/life-expectancy
+life_expectancy,USA,2016,78.69,years at birth,measured,Our World in Data; https://ourworldindata.org/grapher/life-expectancy
+life_expectancy,USA,2017,78.65,years at birth,measured,Our World in Data; https://ourworldindata.org/grapher/life-expectancy
+life_expectancy,USA,2018,78.80,years at birth,measured,Our World in Data; https://ourworldindata.org/grapher/life-expectancy
+life_expectancy,USA,2019,78.92,years at birth,measured,Our World in Data; https://ourworldindata.org/grapher/life-expectancy
+life_expectancy,USA,2020,77.01,years at birth,measured,Our World in Data; https://ourworldindata.org/grapher/life-expectancy
+life_expectancy,USA,2021,76.38,years at birth,measured,Our World in Data; https://ourworldindata.org/grapher/life-expectancy
+life_expectancy,USA,2022,77.98,years at birth,measured,Our World in Data; https://ourworldindata.org/grapher/life-expectancy
+life_expectancy,USA,2023,79.30,years at birth,measured,Our World in Data; https://ourworldindata.org/grapher/life-expectancy
+glp1_current_use,USA,2024,0.03,fraction of adults (weight loss),measured,Gallup; https://news.gallup.com/poll/712157/glp-usage-reaches-new-high.aspx
+glp1_current_use,USA,2026,0.11,fraction of adults (weight loss),measured,Gallup; https://news.gallup.com/poll/712157/glp-usage-reaches-new-high.aspx
+obesity_rate,USA,2022,0.399,fraction of adults (self-report),measured,Gallup; https://news.gallup.com/poll/712157/glp-usage-reaches-new-high.aspx
+obesity_rate,USA,2026,0.368,fraction of adults (self-report),measured,Gallup; https://news.gallup.com/poll/712157/glp-usage-reaches-new-high.aspx
+value_slower_aging_one_year,USA,2021,38,USD trillions (willingness to pay; not GDP),estimate,Scott Ellison Sinclair 2021 Nature Aging; https://pmc.ncbi.nlm.nih.gov/articles/PMC10154220/
+value_slower_aging_ten_years,USA,2021,367,USD trillions (willingness to pay; not GDP),estimate,Scott Ellison Sinclair 2021 Nature Aging; https://pmc.ncbi.nlm.nih.gov/articles/PMC10154220/
+ai_firm_use_old_question,USA,2023,0.037,fraction of firms (September; goods or services question),measured,Census BTOS; https://www.nber.org/papers/w32319
+ai_firm_use_old_question,USA,2024,0.054,fraction of firms (February; goods or services question),measured,Census BTOS; https://www.nber.org/papers/w32319
+ai_firm_use_old_question,USA,2025,0.1,fraction of firms (late 2025; about),measured,Census BTOS; https://www.stlouisfed.org/on-the-economy/2026/jun/measuring-ai-adoption-firms-how-you-ask-matters
+ai_firm_use_any_function,USA,2025,0.18,fraction of firms (year end; any business function),measured,Fed FEDS Notes; https://www.federalreserve.gov/econres/notes/feds-notes/monitoring-ai-adoption-in-the-u-s-economy-20260403.html
+ai_firm_use_any_function,USA,2026,0.198,fraction of firms (3 May; any business function),measured,Census BTOS; https://www.census.gov/library/stories/2026/05/ai-use-businesses.html
+ai_firm_use_250plus,USA,2026,0.37,fraction of firms with 250 or more staff (3 May),measured,Census BTOS; https://www.census.gov/library/stories/2026/05/ai-use-businesses.html
+ai_worker_use_at_work,USA,2025,0.41,fraction of workforce (November),measured,Real-Time Population Survey via Fed; https://www.federalreserve.gov/econres/notes/feds-notes/monitoring-ai-adoption-in-the-u-s-economy-20260403.html
+ai_training_compute_growth,WORLD,2026,5,multiple per year since 2020 (90% CI 4 to 6),estimate,Epoch AI; https://epoch.ai/trends
+ai_training_cost_growth,WORLD,2026,3.5,multiple per year since 2020 (90% CI 2.8 to 4.4),estimate,Epoch AI; https://epoch.ai/trends
+ai_chip_performance_per_dollar_growth,WORLD,2026,1.49,multiple per year since 2023,estimate,Epoch AI; https://epoch.ai/trends
+ai_price_decline_fixed_quality,WORLD,2026,13,fold cheaper per year (range 4.7 to 75),estimate,Epoch AI; https://epochai.substack.com/p/how-fast-is-ai-getting-cheaper
+datacenter_electricity,WORLD,2024,415,TWh per year,estimate,IEA; https://www.iea.org/reports/energy-and-ai/executive-summary
+datacenter_electricity,WORLD,2025,485,TWh per year,estimate,IEA; https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary
+datacenter_electricity,WORLD,2030,950,TWh per year,projection,IEA; https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary
+datacenter_electricity,USA,2014,58,TWh per year,estimate,LBNL 2024; https://escholarship.org/uc/item/32d6m0d1
+datacenter_electricity,USA,2018,76,TWh per year,estimate,LBNL 2024; https://escholarship.org/uc/item/32d6m0d1
+datacenter_electricity,USA,2023,176,TWh per year,estimate,LBNL 2024; https://escholarship.org/uc/item/32d6m0d1
+datacenter_electricity_low,USA,2028,325,TWh per year,projection,LBNL 2024; https://escholarship.org/uc/item/32d6m0d1
+datacenter_electricity_high,USA,2028,580,TWh per year,projection,LBNL 2024; https://escholarship.org/uc/item/32d6m0d1
+datacenter_share_electricity,USA,2023,0.044,fraction of US electricity,estimate,LBNL 2024; https://escholarship.org/uc/item/32d6m0d1
+hyperscaler_capex,USA,2026,700,USD billions four firms (guidance; reports span 650 to 725),projection,Yahoo Finance; https://finance.yahoo.com/sectors/technology/articles/hyperscalers-hit-700-billion-2026-111243744.html
+ai_productivity_boost_acemoglu,USA,2024,0.0007,added annual productivity growth over about ten years,projection,PIIE survey of estimates; https://www.piie.com/blogs/realtime-economics/2026/ai-will-help-budgets-unlikely-save-them
+ai_productivity_boost_cbo,USA,2026,0.001,added annual productivity growth over about ten years,projection,PIIE survey of estimates; https://www.piie.com/blogs/realtime-economics/2026/ai-will-help-budgets-unlikely-save-them
+ai_productivity_boost_ecb_low,WORLD,2026,0.002,added annual productivity growth over about ten years,projection,PIIE survey of estimates; https://www.piie.com/blogs/realtime-economics/2026/ai-will-help-budgets-unlikely-save-them
+ai_productivity_boost_ecb_high,WORLD,2026,0.004,added annual productivity growth over about ten years,projection,PIIE survey of estimates; https://www.piie.com/blogs/realtime-economics/2026/ai-will-help-budgets-unlikely-save-them
+ai_productivity_boost_oecd_low,WORLD,2026,0.004,added annual productivity growth over about ten years,projection,PIIE survey of estimates; https://www.piie.com/blogs/realtime-economics/2026/ai-will-help-budgets-unlikely-save-them
+ai_productivity_boost_oecd_high,WORLD,2026,0.013,added annual productivity growth over about ten years,projection,PIIE survey of estimates; https://www.piie.com/blogs/realtime-economics/2026/ai-will-help-budgets-unlikely-save-them
+ai_productivity_boost_aghion_bunel,USA,2024,0.007,added annual productivity growth over about ten years,projection,PIIE survey of estimates; https://www.piie.com/blogs/realtime-economics/2026/ai-will-help-budgets-unlikely-save-them
+ai_productivity_boost_baily_brynjolfsson_korinek,USA,2023,0.01,added annual productivity growth over about ten years,projection,PIIE survey of estimates; https://www.piie.com/blogs/realtime-economics/2026/ai-will-help-budgets-unlikely-save-them
+ai_productivity_boost_goldman_sachs,USA,2023,0.015,added annual productivity growth over about ten years,projection,PIIE survey of estimates; https://www.piie.com/blogs/realtime-economics/2026/ai-will-help-budgets-unlikely-save-them
+ai_productivity_boost_pwbm_peak,USA,2032,0.002,added annual productivity growth at peak,projection,Penn Wharton Budget Model; https://budgetmodel.wharton.upenn.edu/issues/2025/9/8/projected-impact-of-generative-ai-on-future-productivity-growth
+ai_scenario_gdp_gain_modest,USA,2030,0.016,fraction above no-AI path,projection,Economic Scenarios for Transformative AI 2026; https://www.anthropic.com/research/working-papers/2026-02/economic-scenarios-for-transformative-ai.md
+ai_scenario_wage_gain_modest,USA,2030,0.007,fraction above no-AI path,projection,Economic Scenarios for Transformative AI 2026; https://www.anthropic.com/research/working-papers/2026-02/economic-scenarios-for-transformative-ai.md
+ai_scenario_labor_share_modest,USA,2030,0.594,fraction of income,projection,Economic Scenarios for Transformative AI 2026; https://www.anthropic.com/research/working-papers/2026-02/economic-scenarios-for-transformative-ai.md
+ai_scenario_unemployment_modest,USA,2030,0.039,fraction of labor force,projection,Economic Scenarios for Transformative AI 2026; https://www.anthropic.com/research/working-papers/2026-02/economic-scenarios-for-transformative-ai.md
+ai_scenario_gdp_gain_substantial,USA,2030,0.083,fraction above no-AI path,projection,Economic Scenarios for Transformative AI 2026; https://www.anthropic.com/research/working-papers/2026-02/economic-scenarios-for-transformative-ai.md
+ai_scenario_wage_gain_substantial,USA,2030,0.021,fraction above no-AI path,projection,Economic Scenarios for Transformative AI 2026; https://www.anthropic.com/research/working-papers/2026-02/economic-scenarios-for-transformative-ai.md
+ai_scenario_labor_share_substantial,USA,2030,0.561,fraction of income,projection,Economic Scenarios for Transformative AI 2026; https://www.anthropic.com/research/working-papers/2026-02/economic-scenarios-for-transformative-ai.md
+ai_scenario_unemployment_substantial,USA,2030,0.046,fraction of labor force,projection,Economic Scenarios for Transformative AI 2026; https://www.anthropic.com/research/working-papers/2026-02/economic-scenarios-for-transformative-ai.md
+ai_scenario_gdp_gain_extreme,USA,2030,0.324,fraction above no-AI path,projection,Economic Scenarios for Transformative AI 2026; https://www.anthropic.com/research/working-papers/2026-02/economic-scenarios-for-transformative-ai.md
+ai_scenario_wage_gain_extreme,USA,2030,0.097,fraction above no-AI path,projection,Economic Scenarios for Transformative AI 2026; https://www.anthropic.com/research/working-papers/2026-02/economic-scenarios-for-transformative-ai.md
+ai_scenario_labor_share_extreme,USA,2030,0.452,fraction of income,projection,Economic Scenarios for Transformative AI 2026; https://www.anthropic.com/research/working-papers/2026-02/economic-scenarios-for-transformative-ai.md
+ai_scenario_unemployment_extreme,USA,2030,0.119,fraction of labor force,projection,Economic Scenarios for Transformative AI 2026; https://www.anthropic.com/research/working-papers/2026-02/economic-scenarios-for-transformative-ai.md
+young_exposed_employment_gap,USA,2025,-0.15,fraction versus counterfactual (ages 22 to 25; July; descriptive),estimate,Brynjolfsson Chandar Chen; https://digitaleconomy.stanford.edu/news/canariesaug26/
+young_exposed_employment_gap,USA,2026,-0.19,fraction versus counterfactual (ages 22 to 25; June; descriptive),estimate,Brynjolfsson Chandar Chen; https://digitaleconomy.stanford.edu/news/canariesaug26/
+labor_productivity_growth,USA,2026,0.024,Q3 over year-earlier quarter (nonfarm business),measured,BLS; https://www.dol.gov/newsroom/economicdata/prod2_12082026.pdf
+labor_share,USA,2026,0.527,fraction of nonfarm business output (Q3),measured,BLS; https://www.dol.gov/newsroom/economicdata/prod2_12082026.pdf
+adoption_electricity,USA,1908,0.1,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_electricity,USA,1915,0.2,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_electricity,USA,1920,0.335,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_electricity,USA,1925,0.52,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_electricity,USA,1930,0.68,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_electricity,USA,1935,0.685,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_electricity,USA,1940,0.78,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_electricity,USA,1945,0.85,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_electricity,USA,1950,0.94,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_electricity,USA,1955,0.9833,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_electricity,USA,1960,0.99,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_computer,USA,1992,0.207,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_computer,USA,1998,0.42,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_computer,USA,2003,0.631,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_computer,USA,2005,0.671,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_computer,USA,2010,0.752,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_computer,USA,2015,0.868,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_internet,USA,1993,0.1,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_internet,USA,1995,0.13,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_internet,USA,2000,0.42,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_internet,USA,2005,0.61,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_internet,USA,2010,0.74,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_internet,USA,2015,0.85,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_smartphone,USA,2011,0.35,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_smartphone,USA,2015,0.68,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_smartphone,USA,2019,0.81,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_automobile,USA,1915,0.1,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_automobile,USA,1920,0.28,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_automobile,USA,1925,0.49,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_automobile,USA,1930,0.59,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_automobile,USA,1935,0.52,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_automobile,USA,1940,0.55,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_automobile,USA,1945,0.46,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_automobile,USA,1950,0.58,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_automobile,USA,1955,0.68,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_automobile,USA,1960,0.75,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_automobile,USA,1970,0.8,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_automobile,USA,1980,0.86,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_automobile,USA,1990,0.91,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_landline,USA,1905,0.14,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_landline,USA,1910,0.245,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_landline,USA,1915,0.3,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_landline,USA,1920,0.34,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_landline,USA,1925,0.38,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_landline,USA,1930,0.395,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_landline,USA,1935,0.32,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_landline,USA,1940,0.37,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_landline,USA,1945,0.46,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_landline,USA,1950,0.62,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_landline,USA,1955,0.7167,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_landline,USA,1960,0.785,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_landline,USA,1970,0.87,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+adoption_landline,USA,1980,0.925,fraction of households,measured,Our World in Data; https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states
+factory_drive_electrified,USA,1899,0.05,fraction of factory mechanical drive (less than),estimate,David 1990; https://gwern.net/doc/economics/automation/1990-david.pdf
+factory_drive_electrified,USA,1919,0.5,fraction of factory mechanical drive (roughly),estimate,David 1990; https://gwern.net/doc/economics/automation/1990-david.pdf
+factory_drive_electrified,USA,1929,0.78,fraction of factory mechanical drive (about),estimate,Devine 1983; https://gwern.net/doc/economics/automation/1983-devine.pdf
+alaska_dividend,USA,1982,1000,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,1983,386.15,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,1984,331.29,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,1985,404,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,1986,556.26,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,1987,708.19,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,1988,826.93,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,1989,873.16,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,1990,952.63,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,1991,931.34,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,1992,915.84,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,1993,949.46,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,1994,983.90,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,1995,990.30,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,1996,1130.68,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,1997,1296.54,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,1998,1540.88,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,1999,1769.84,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,2000,1963.86,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,2001,1850.28,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,2002,1540.76,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,2003,1107.56,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,2004,919.84,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,2005,845.76,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,2006,1106.96,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,2007,1654,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,2008,2069,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,2009,1305,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,2010,1281,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,2011,1174,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,2012,878,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,2013,900,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,2014,1884,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,2015,2072,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,2016,1022,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,2017,1100,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,2018,1600,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,2019,1606,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,2020,992,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,2021,1114,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,2022,3284,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,2023,1312,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,2024,1702,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,2025,1000,USD per resident nominal,measured,Alaska PFD via Wikipedia; https://en.wikipedia.org/wiki/Alaska_Permanent_Fund
+alaska_dividend,USA,2026,1200,USD per resident nominal,measured,Alaska Department of Revenue; https://pfd.alaska.gov/
+oil_fund_value,NOR,2022,12429,NOK billions year end,unverified,From memory; NBIM history page pairing was ambiguous; https://www.nbim.no/en/the-fund/about-the-fund/the-history/
+oil_fund_value,NOR,2023,15765,NOK billions year end,unverified,From memory; NBIM history page pairing was ambiguous; https://www.nbim.no/en/the-fund/about-the-fund/the-history/
+oil_fund_value,NOR,2024,19742,NOK billions year end,measured,NBIM; https://www.nbim.no/en/news-and-insights/reports/2025/annual-report-2025/web-report-annual-report-2025/
+oil_fund_value,NOR,2025,21268,NOK billions year end,measured,NBIM; https://www.nbim.no/en/news-and-insights/reports/2025/annual-report-2025/web-report-annual-report-2025/
+ubi_openresearch_participation_effect,USA,2023,-0.042,change in employment rate (se 0.017); final program year,measured,Vivalt et al. 2026 QJE; https://gwern.net/doc/economics/2026-vivalt.pdf
+ubi_openresearch_income_effect,USA,2023,-1900,USD per year individual income excluding transfer,measured,Vivalt et al. 2026 QJE; https://gwern.net/doc/economics/2026-vivalt.pdf
+ubi_alaska_parttime_effect,USA,2022,0.018,change in part-time share (publication year),measured,Jones and Marinescu 2022 AEJ Policy; https://www.aeaweb.org/doi/10.1257/pol.20190299
+ubi_alaska_employment_effect,USA,2022,0,change in employment rate (no significant effect; publication year),measured,Jones and Marinescu 2022 AEJ Policy; https://www.aeaweb.org/doi/10.1257/pol.20190299
+ubi_stockton_fulltime_treated,USA,2019,0.28,fraction employed full time (February),measured,SEED; https://www.stocktondemonstration.org/employment
+ubi_stockton_fulltime_treated,USA,2020,0.40,fraction employed full time (February),measured,SEED; https://www.stocktondemonstration.org/employment
+ubi_stockton_fulltime_control,USA,2019,0.32,fraction employed full time (February),measured,SEED; https://www.stocktondemonstration.org/employment
+ubi_stockton_fulltime_control,USA,2020,0.37,fraction employed full time (February),measured,SEED; https://www.stocktondemonstration.org/employment
+ubi_finland_life_satisfaction_treated,FIN,2018,7.3,score out of 10,measured,Kela trial via WEF; https://www.weforum.org/stories/2020/05/finlands-basic-income-trial-found-people-were-happier-but-werent-more-likely-to-get-jobs/
+ubi_finland_life_satisfaction_control,FIN,2018,6.8,score out of 10,measured,Kela trial via WEF; https://www.weforum.org/stories/2020/05/finlands-basic-income-trial-found-people-were-happier-but-werent-more-likely-to-get-jobs/
+cash_transfer_multiplier,KEN,2022,2.5,local transfer multiplier (publication year),estimate,Egger et al. 2022 Econometrica; https://par.nsf.gov/servlets/purl/10445626

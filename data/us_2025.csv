@@ -1,0 +1,97 @@
+series,country,year,value,unit,quality,source
+real_gdp,USA,2025,23943.305,billion chained 2017 USD,measured,BEA via FRED GDPCA; https://fred.stlouisfed.org/data/GDPCA
+nominal_gdp,USA,2025,30861.292,billion USD,measured,BEA via FRED GDPA; https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,2026,32512.4,billion USD annual rate (mean of Q1 to Q3),estimate,BEA via FRED GDP; https://fred.stlouisfed.org/data/GDP; computed
+real_gdp_growth,USA,2025,0.0234,fraction per year (annual average),measured,BEA via FRED GDPCA; https://fred.stlouisfed.org/data/GDPCA; computed
+nominal_gdp_growth,USA,2025,0.0504,fraction per year (annual average),measured,BEA via FRED GDPA; https://fred.stlouisfed.org/data/GDPA; computed
+gdp_deflator_inflation,USA,2025,0.0263,fraction per year (annual average),measured,BEA via FRED GDPA; https://fred.stlouisfed.org/data/GDPA and GDPCA; computed
+cpi_inflation,USA,2025,0.0269,fraction per year (mean of 11 months; October missing),estimate,BLS via FRED CPIAUCSL; https://fred.stlouisfed.org/data/CPIAUCSL; computed
+cpi_inflation_dec_to_dec,USA,2025,0.0265,fraction per year,measured,BLS via FRED CPIAUCSL; https://fred.stlouisfed.org/data/CPIAUCSL; computed
+cpi_inflation_12m_november,USA,2026,0.0373,fraction per year (November 2026 over November 2025),measured,BLS via FRED CPIAUCSL; https://fred.stlouisfed.org/data/CPIAUCSL; computed
+fed_funds_rate,USA,2025,0.0421,fraction per year (annual average),measured,Federal Reserve via FRED FEDFUNDS; https://fred.stlouisfed.org/data/FEDFUNDS; computed
+fed_funds_rate_november,USA,2026,0.0388,fraction per year,measured,Federal Reserve via FRED FEDFUNDS; https://fred.stlouisfed.org/data/FEDFUNDS
+treasury_10y_yield,USA,2025,0.0429,fraction per year (annual average),measured,Federal Reserve via FRED GS10; https://fred.stlouisfed.org/data/GS10; computed
+treasury_10y_yield_november,USA,2026,0.0497,fraction per year,measured,Federal Reserve via FRED GS10; https://fred.stlouisfed.org/data/GS10
+unemployment_rate,USA,2025,0.043,fraction of labor force,measured,BLS CPS annual table 3 (11 month average without October); https://www.bls.gov/cps/cpsaat03.htm
+unemployment_rate_november,USA,2026,0.04,fraction of labor force,measured,BLS via FRED UNRATE; https://fred.stlouisfed.org/data/UNRATE
+labor_force_participation_16_plus,USA,2025,0.624,fraction of age group,measured,BLS CPS annual table 3 (11 month average without October); https://www.bls.gov/cps/cpsaat03.htm
+employment_rate_16_plus,USA,2025,0.597,fraction of age group,measured,BLS CPS annual table 3 (11 month average without October); https://www.bls.gov/cps/cpsaat03.htm
+labor_force_participation_16_19,USA,2025,0.362,fraction of age group,measured,BLS CPS annual table 3 (11 month average without October); https://www.bls.gov/cps/cpsaat03.htm
+employment_rate_16_19,USA,2025,0.311,fraction of age group,measured,BLS CPS annual table 3 (11 month average without October); https://www.bls.gov/cps/cpsaat03.htm
+unemployment_rate_16_19,USA,2025,0.140,fraction of labor force in age group,measured,BLS CPS annual table 3 (11 month average without October); https://www.bls.gov/cps/cpsaat03.htm
+labor_force_participation_20_24,USA,2025,0.714,fraction of age group,measured,BLS CPS annual table 3 (11 month average without October); https://www.bls.gov/cps/cpsaat03.htm
+employment_rate_20_24,USA,2025,0.654,fraction of age group,measured,BLS CPS annual table 3 (11 month average without October); https://www.bls.gov/cps/cpsaat03.htm
+unemployment_rate_20_24,USA,2025,0.083,fraction of labor force in age group,measured,BLS CPS annual table 3 (11 month average without October); https://www.bls.gov/cps/cpsaat03.htm
+labor_force_participation_25_34,USA,2025,0.836,fraction of age group,measured,BLS CPS annual table 3 (11 month average without October); https://www.bls.gov/cps/cpsaat03.htm
+employment_rate_25_34,USA,2025,0.800,fraction of age group,measured,BLS CPS annual table 3 (11 month average without October); https://www.bls.gov/cps/cpsaat03.htm
+unemployment_rate_25_34,USA,2025,0.043,fraction of labor force in age group,measured,BLS CPS annual table 3 (11 month average without October); https://www.bls.gov/cps/cpsaat03.htm
+labor_force_participation_35_44,USA,2025,0.844,fraction of age group,measured,BLS CPS annual table 3 (11 month average without October); https://www.bls.gov/cps/cpsaat03.htm
+employment_rate_35_44,USA,2025,0.816,fraction of age group,measured,BLS CPS annual table 3 (11 month average without October); https://www.bls.gov/cps/cpsaat03.htm
+unemployment_rate_35_44,USA,2025,0.033,fraction of labor force in age group,measured,BLS CPS annual table 3 (11 month average without October); https://www.bls.gov/cps/cpsaat03.htm
+labor_force_participation_45_54,USA,2025,0.825,fraction of age group,measured,BLS CPS annual table 3 (11 month average without October); https://www.bls.gov/cps/cpsaat03.htm
+employment_rate_45_54,USA,2025,0.800,fraction of age group,measured,BLS CPS annual table 3 (11 month average without October); https://www.bls.gov/cps/cpsaat03.htm
+unemployment_rate_45_54,USA,2025,0.030,fraction of labor force in age group,measured,BLS CPS annual table 3 (11 month average without October); https://www.bls.gov/cps/cpsaat03.htm
+labor_force_participation_55_64,USA,2025,0.666,fraction of age group,measured,BLS CPS annual table 3 (11 month average without October); https://www.bls.gov/cps/cpsaat03.htm
+employment_rate_55_64,USA,2025,0.647,fraction of age group,measured,BLS CPS annual table 3 (11 month average without October); https://www.bls.gov/cps/cpsaat03.htm
+unemployment_rate_55_64,USA,2025,0.029,fraction of labor force in age group,measured,BLS CPS annual table 3 (11 month average without October); https://www.bls.gov/cps/cpsaat03.htm
+labor_force_participation_65_plus,USA,2025,0.191,fraction of age group,measured,BLS CPS annual table 3 (11 month average without October); https://www.bls.gov/cps/cpsaat03.htm
+employment_rate_65_plus,USA,2025,0.184,fraction of age group,measured,BLS CPS annual table 3 (11 month average without October); https://www.bls.gov/cps/cpsaat03.htm
+unemployment_rate_65_plus,USA,2025,0.033,fraction of labor force in age group,measured,BLS CPS annual table 3 (11 month average without October); https://www.bls.gov/cps/cpsaat03.htm
+labor_force_participation_75_plus,USA,2025,0.085,fraction of age group,measured,BLS CPS annual table 3 (11 month average without October); https://www.bls.gov/cps/cpsaat03.htm
+employment_rate_75_plus,USA,2025,0.082,fraction of age group,measured,BLS CPS annual table 3 (11 month average without October); https://www.bls.gov/cps/cpsaat03.htm
+unemployment_rate_75_plus,USA,2025,0.039,fraction of labor force in age group,measured,BLS CPS annual table 3 (11 month average without October); https://www.bls.gov/cps/cpsaat03.htm
+population,USA,2025,341.785,millions at 1 July (resident; Vintage 2025),measured,Census via NAHB (search excerpt); https://eyeonhousing.org/2026/02/u-s-population-growth-slows-in-2025/
+gdp_per_head,USA,2025,90294,USD per person,estimate,Computed from nominal_gdp and population in this file
+share_65_plus,USA,2025,0.1839,fraction of population,measured,World Bank via FRED; https://fred.stlouisfed.org/data/SPPOP65UPTOZSUSA; copied from us_people_budget.csv
+median_household_income,USA,2025,87460,USD per household,measured,Census P60-289 press release 15 September 2026; https://www.census.gov/newsroom/press-releases/2026/income-poverty-health-insurance-coverage.html
+median_household_income_post_tax,USA,2025,76060,USD per household,measured,Census P60-289 press release 15 September 2026; https://www.census.gov/newsroom/press-releases/2026/income-poverty-health-insurance-coverage.html (search excerpt)
+poverty_rate,USA,2025,0.102,fraction of people (official),measured,Census P60-289 press release 15 September 2026; https://www.census.gov/newsroom/press-releases/2026/income-poverty-health-insurance-coverage.html
+poverty_rate_supplemental,USA,2025,0.131,fraction of people (SPM),measured,Census P60-289 press release 15 September 2026; https://www.census.gov/newsroom/press-releases/2026/income-poverty-health-insurance-coverage.html
+uninsured_rate,USA,2025,0.079,fraction of people (all year),measured,Census P60-289 press release 15 September 2026; https://www.census.gov/newsroom/press-releases/2026/income-poverty-health-insurance-coverage.html
+gini_money_income,USA,2025,0.49,Gini coefficient (pretax money income of households),measured,Census news conference transcript 15 September 2026 (search excerpt); https://www.census.gov/content/dam/Census/newsroom/press-kits/2026/20260915-transcript-iphi-news-conference.pdf
+gini_post_tax_income,USA,2025,0.447,Gini coefficient (money income after taxes and credits),estimate,Census news conference transcript 15 September 2026 (search excerpt); https://www.census.gov/content/dam/Census/newsroom/press-kits/2026/20260915-transcript-iphi-news-conference.pdf; computed as 8.7 percent lower
+wealth_share_top_1,USA,2025,0.2823,fraction of net worth (mean of four quarters),measured,Federal Reserve DFA via FRED WFRBST01134; https://fred.stlouisfed.org/data/WFRBST01134; computed
+wealth_share_top_1,USA,2026,0.29,fraction of net worth (Q3),measured,Federal Reserve DFA via FRED WFRBST01134; https://fred.stlouisfed.org/data/WFRBST01134
+wage_share_of_gdi,USA,2025,0.42,wages and salaries only over gross domestic income,measured,BEA via FRED W270RE1A156NBEA; https://fred.stlouisfed.org/data/W270RE1A156NBEA
+investment_to_gdp,USA,2025,0.18,gross private domestic investment over GDP,measured,BEA via FRED A006RE1A156NBEA; https://fred.stlouisfed.org/data/A006RE1A156NBEA
+net_exports_to_gdp,USA,2025,-0.03,fraction of GDP,measured,BEA via FRED A019RE1A156NBEA; https://fred.stlouisfed.org/data/A019RE1A156NBEA
+defense_to_gdp,USA,2025,0.036,consumption and investment; fraction of GDP,measured,BEA via FRED A824RE1A156NBEA; https://fred.stlouisfed.org/data/A824RE1A156NBEA
+household_debt_to_gdp,USA,2025,0.6784,fraction of GDP (Q4 debt over annual GDP),measured,Federal Reserve Z.1 via FRED CMDEBT; https://fred.stlouisfed.org/data/CMDEBT; computed
+household_mortgage_debt_to_gdp,USA,2025,0.4468,fraction of GDP (Q4 debt over annual GDP),measured,Federal Reserve Z.1 via FRED HHMSDODNS; https://fred.stlouisfed.org/data/HHMSDODNS; computed
+household_other_debt_to_gdp,USA,2025,0.2317,fraction of GDP (total less mortgages),measured,Federal Reserve Z.1 via FRED CMDEBT; https://fred.stlouisfed.org/data/CMDEBT and HHMSDODNS; computed
+median_new_house_price,USA,2025,415400,USD (new houses only; mean of quarters),measured,Census and HUD via FRED MSPUS; https://fred.stlouisfed.org/data/MSPUS; computed
+house_price_to_income,USA,2025,4.75,median new house price over median household income,estimate,Census and HUD via FRED MSPUS; https://fred.stlouisfed.org/data/MSPUS and Census P60-289; computed
+homeownership_rate,USA,2025,0.6527,fraction of households (mean of quarters),measured,Census via FRED RHORUSQ156N; https://fred.stlouisfed.org/data/RHORUSQ156N; computed
+homeownership_rate,USA,2026,0.655,fraction of households (Q3),measured,Census via FRED RHORUSQ156N; https://fred.stlouisfed.org/data/RHORUSQ156N
+effective_tariff_rate,USA,2025,0.078,duties over total imports,measured,USITC via https://datahub.io/core/us-average-tariff-rate; copied from us_people_budget.csv
+effective_tariff_rate_july,USA,2026,0.067,duties over total imports,measured,Penn Wharton 9 September 2026; https://budgetmodel.wharton.upenn.edu/p/2026-09-09-effective-tariff-rates-and-revenues-updated-september-9-2026/; copied from us_people_budget.csv
+debt_held_by_public_to_gdp,USA,2025,0.99375,fraction of GDP (fiscal year),measured,CBO February 2026 baseline via Gale and Auerbach (Tax Policy Center and Brookings) March 2026 Appendix Table 2; https://www.brookings.edu/wp-content/uploads/2026/03/20260311_TPC_GaleAuerbach_FiscalOutlook_FINAL1.pdf
+federal_deficit_to_gdp,USA,2025,0.05847,fraction of GDP (fiscal year),measured,CBO February 2026 baseline via Gale and Auerbach (Tax Policy Center and Brookings) March 2026 Appendix Table 2; https://www.brookings.edu/wp-content/uploads/2026/03/20260311_TPC_GaleAuerbach_FiscalOutlook_FINAL1.pdf
+federal_primary_deficit_to_gdp,USA,2025,0.02653,fraction of GDP (fiscal year),measured,CBO February 2026 baseline via Gale and Auerbach (Tax Policy Center and Brookings) March 2026 Appendix Table 2; https://www.brookings.edu/wp-content/uploads/2026/03/20260311_TPC_GaleAuerbach_FiscalOutlook_FINAL1.pdf
+net_interest_to_gdp,USA,2025,0.03195,fraction of GDP (fiscal year),measured,CBO February 2026 baseline via Gale and Auerbach (Tax Policy Center and Brookings) March 2026 Appendix Table 2; https://www.brookings.edu/wp-content/uploads/2026/03/20260311_TPC_GaleAuerbach_FiscalOutlook_FINAL1.pdf
+federal_revenue_to_gdp,USA,2025,0.17241,fraction of GDP (fiscal year),measured,CBO February 2026 baseline via Gale and Auerbach (Tax Policy Center and Brookings) March 2026 Appendix Table 2; https://www.brookings.edu/wp-content/uploads/2026/03/20260311_TPC_GaleAuerbach_FiscalOutlook_FINAL1.pdf
+federal_outlays_to_gdp,USA,2025,0.23088,fraction of GDP (fiscal year),measured,CBO February 2026 baseline via Gale and Auerbach (Tax Policy Center and Brookings) March 2026 Appendix Table 2; https://www.brookings.edu/wp-content/uploads/2026/03/20260311_TPC_GaleAuerbach_FiscalOutlook_FINAL1.pdf
+gross_federal_debt_to_gdp,USA,2025,1.23,fraction of GDP (fiscal year),measured,House Budget Committee on CBO 3 March 2026 (search excerpt); https://budget.house.gov/press-release/03/03/2026/chairman-arrington-statement-on-cbo-long-term-budget-outlook
+federal_deficit_fy2026,USA,2026,2100,billion USD (fiscal year estimate of August 2026),estimate,CBO 20 August 2026 (search excerpt); https://www.cbo.gov/publication/62704
+social_security_and_federal_health_to_gdp,USA,2025,0.112,fraction of GDP (fiscal year),measured,CRFB on CBO February 2026; https://www.crfb.org/papers/cbos-february-2026-budget-and-economic-outlook
+veterans_mandatory_to_gdp,USA,2025,0.008,fraction of GDP (fiscal year),measured,CRFB on CBO February 2026; https://www.crfb.org/papers/cbos-february-2026-budget-and-economic-outlook
+federal_mandatory_to_gdp,USA,2026,0.142,fraction of GDP (fiscal year; without net interest),projection,House Budget Committee on CBO February 2026; https://budget.house.gov/imo/media/doc/cbo_baseline_february_2026.pdf
+federal_discretionary_to_gdp,USA,2026,0.059,fraction of GDP (fiscal year),projection,House Budget Committee on CBO February 2026; https://budget.house.gov/imo/media/doc/cbo_baseline_february_2026.pdf
+social_security_cost_to_gdp,USA,2025,0.0522,fraction of GDP (calendar year),measured,CRS IF13256 on the June 2026 Trustees Report; https://www.everycrsreport.com/files/2026-06-25_IF13256_e1a3332f1a9ae29c3698a1f2e5a5a1d598ec6c57.html; computed
+all_government_tax_revenue_to_gdp,USA,2025,0.262,OECD definition; fraction of GDP (preliminary),estimate,OECD Revenue Statistics December 2026 (search excerpt); https://www.oecd.org/en/publications/revenue-statistics-2026_fa604a27-en/united-states_d8a449f2-en.html
+state_local_tax_revenue_to_gdp,USA,2025,0.0716,fraction of GDP (four quarters to Q4),measured,Census QTAX via FRED (search excerpt); https://fred.stlouisfed.org/data/QTAXTOT4QEQTAXCAT1USNO; computed
+state_local_income_tax_to_gdp,USA,2025,0.0190,personal income tax; fraction of GDP,measured,BEA via FRED (search excerpt); https://fred.stlouisfed.org/series/ASLPITAX; computed
+health_spending_to_gdp,USA,2025,0.185,national health expenditure over GDP,measured,CMS in Health Affairs December 2026 (search excerpt); https://www.healthaffairs.org/doi/10.1377/hlthaff.2026.01637
+employment_share_goods,USA,2025,0.136,fraction of payroll employment (no farm self employed),measured,BLS Economics Daily 2026 (search excerpt); https://www.bls.gov/opub/ted/2026/serving-up-employment-data-on-pi-day.htm
+employment_share_private_services,USA,2025,0.716,fraction of payroll employment (no farm self employed),measured,BLS Economics Daily 2026 (search excerpt); https://www.bls.gov/opub/ted/2026/serving-up-employment-data-on-pi-day.htm
+employment_share_government,USA,2025,0.148,fraction of payroll employment (no farm self employed),measured,BLS Economics Daily 2026 (search excerpt); https://www.bls.gov/opub/ted/2026/serving-up-employment-data-on-pi-day.htm
+gdp_share_private_services,USA,2025,0.73,fraction of GDP (Q3 value added),measured,BEA via FRED (search excerpt); https://fred.stlouisfed.org/data/VAPGDPSPI
+gdp_share_information,USA,2025,0.055,fraction of GDP (Q3 value added),measured,BEA via FRED (search excerpt); https://fred.stlouisfed.org/graph/?g=1N5Fp
+electricity_generation,USA,2025,4429,TWh utility scale (preliminary),estimate,EIA Electricity Explained 2026 (search excerpt); https://www.eia.gov/energyexplained/electricity/electricity-in-the-us.php
+electricity_share_gas,USA,2025,0.41,fraction of utility scale generation (rounded),measured,EIA Electricity Explained 2026 (search excerpt); https://www.eia.gov/energyexplained/electricity/electricity-in-the-us.php
+electricity_share_coal,USA,2025,0.17,fraction of utility scale generation (rounded),measured,EIA Electricity Explained 2026 (search excerpt); https://www.eia.gov/energyexplained/electricity/electricity-in-the-us.php
+electricity_share_nuclear,USA,2025,0.18,fraction of utility scale generation (rounded),measured,EIA Electricity Explained 2026 (search excerpt); https://www.eia.gov/energyexplained/electricity/electricity-in-the-us.php
+electricity_share_wind,USA,2025,0.11,fraction of utility scale generation (rounded),measured,EIA Electricity Explained 2026 (search excerpt); https://www.eia.gov/energyexplained/electricity/electricity-in-the-us.php
+electricity_share_solar,USA,2025,0.07,fraction of utility scale generation (rounded),measured,EIA Electricity Explained 2026 (search excerpt); https://www.eia.gov/energyexplained/electricity/electricity-in-the-us.php
+electricity_share_hydro,USA,2025,0.06,fraction of utility scale generation (rounded),measured,EIA Electricity Explained 2026 (search excerpt); https://www.eia.gov/energyexplained/electricity/electricity-in-the-us.php
+electricity_generation_per_head,USA,2025,12958,kWh per person (utility scale),estimate,EIA Electricity Explained 2026 (search excerpt); https://www.eia.gov/energyexplained/electricity/electricity-in-the-us.php; computed

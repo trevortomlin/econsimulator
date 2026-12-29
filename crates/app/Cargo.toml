@@ -1,0 +1,10 @@
+[package]
+name = "econsimulator"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+econ-sim = { path = "../sim" }
+egui-macroquad = { version = "0.17.3", default-features = false }
+egui_plot = "0.31"
+macroquad = "0.4.16"

@@ -1,0 +1,674 @@
+series,country,year,value,unit,quality,source
+real_gdp,USA,2000,14096.033,billion chained 2017 USD,measured,BEA via FRED GDPCA https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,2001,14230.726,billion chained 2017 USD,measured,BEA via FRED GDPCA https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,2002,14472.712,billion chained 2017 USD,measured,BEA via FRED GDPCA https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,2003,14877.312,billion chained 2017 USD,measured,BEA via FRED GDPCA https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,2004,15449.757,billion chained 2017 USD,measured,BEA via FRED GDPCA https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,2005,15987.957,billion chained 2017 USD,measured,BEA via FRED GDPCA https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,2006,16433.148,billion chained 2017 USD,measured,BEA via FRED GDPCA https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,2007,16762.445,billion chained 2017 USD,measured,BEA via FRED GDPCA https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,2008,16781.485,billion chained 2017 USD,measured,BEA via FRED GDPCA https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,2009,16349.11,billion chained 2017 USD,measured,BEA via FRED GDPCA https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,2010,16789.75,billion chained 2017 USD,measured,BEA via FRED GDPCA https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,2011,17052.41,billion chained 2017 USD,measured,BEA via FRED GDPCA https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,2012,17442.759,billion chained 2017 USD,measured,BEA via FRED GDPCA https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,2013,17812.167,billion chained 2017 USD,measured,BEA via FRED GDPCA https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,2014,18261.714,billion chained 2017 USD,measured,BEA via FRED GDPCA https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,2015,18799.622,billion chained 2017 USD,measured,BEA via FRED GDPCA https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,2016,19141.672,billion chained 2017 USD,measured,BEA via FRED GDPCA https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,2017,19612.102,billion chained 2017 USD,measured,BEA via FRED GDPCA https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,2018,20193.896,billion chained 2017 USD,measured,BEA via FRED GDPCA https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,2019,20715.671,billion chained 2017 USD,measured,BEA via FRED GDPCA https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,2020,20284.5,billion chained 2017 USD,measured,BEA via FRED GDPCA https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,2021,21556.002,billion chained 2017 USD,measured,BEA via FRED GDPCA https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,2022,22079.726,billion chained 2017 USD,measured,BEA via FRED GDPCA https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,2023,22724.135,billion chained 2017 USD,measured,BEA via FRED GDPCA https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,2024,23394.892,billion chained 2017 USD,measured,BEA via FRED GDPCA https://fred.stlouisfed.org/data/GDPCA
+nominal_gdp,USA,2000,10250.952,billion USD,measured,BEA via FRED GDPA https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,2001,10581.929,billion USD,measured,BEA via FRED GDPA https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,2002,10929.108,billion USD,measured,BEA via FRED GDPA https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,2003,11456.45,billion USD,measured,BEA via FRED GDPA https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,2004,12217.196,billion USD,measured,BEA via FRED GDPA https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,2005,13039.197,billion USD,measured,BEA via FRED GDPA https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,2006,13815.583,billion USD,measured,BEA via FRED GDPA https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,2007,14474.228,billion USD,measured,BEA via FRED GDPA https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,2008,14769.862,billion USD,measured,BEA via FRED GDPA https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,2009,14478.067,billion USD,measured,BEA via FRED GDPA https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,2010,15048.971,billion USD,measured,BEA via FRED GDPA https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,2011,15599.732,billion USD,measured,BEA via FRED GDPA https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,2012,16253.97,billion USD,measured,BEA via FRED GDPA https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,2013,16880.683,billion USD,measured,BEA via FRED GDPA https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,2014,17608.138,billion USD,measured,BEA via FRED GDPA https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,2015,18295.019,billion USD,measured,BEA via FRED GDPA https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,2016,18804.913,billion USD,measured,BEA via FRED GDPA https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,2017,19612.102,billion USD,measured,BEA via FRED GDPA https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,2018,20656.516,billion USD,measured,BEA via FRED GDPA https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,2019,21539.982,billion USD,measured,BEA via FRED GDPA https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,2020,21375.281,billion USD,measured,BEA via FRED GDPA https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,2021,23745.848,billion USD,measured,BEA via FRED GDPA https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,2022,26059.709,billion USD,measured,BEA via FRED GDPA https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,2023,27825.886,billion USD,measured,BEA via FRED GDPA https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,2024,29380.991,billion USD,measured,BEA via FRED GDPA https://fred.stlouisfed.org/data/GDPA
+population,USA,2000,282398,thousand persons,measured,BEA via FRED B230RC0A052NBEA https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,2001,285225,thousand persons,measured,BEA via FRED B230RC0A052NBEA https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,2002,287955,thousand persons,measured,BEA via FRED B230RC0A052NBEA https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,2003,290626,thousand persons,measured,BEA via FRED B230RC0A052NBEA https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,2004,293262,thousand persons,measured,BEA via FRED B230RC0A052NBEA https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,2005,295993,thousand persons,measured,BEA via FRED B230RC0A052NBEA https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,2006,298818,thousand persons,measured,BEA via FRED B230RC0A052NBEA https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,2007,301696,thousand persons,measured,BEA via FRED B230RC0A052NBEA https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,2008,304543,thousand persons,measured,BEA via FRED B230RC0A052NBEA https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,2009,307240,thousand persons,measured,BEA via FRED B230RC0A052NBEA https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,2010,309839,thousand persons,measured,BEA via FRED B230RC0A052NBEA https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,2011,312295,thousand persons,measured,BEA via FRED B230RC0A052NBEA https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,2012,314725,thousand persons,measured,BEA via FRED B230RC0A052NBEA https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,2013,317099,thousand persons,measured,BEA via FRED B230RC0A052NBEA https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,2014,319601,thousand persons,measured,BEA via FRED B230RC0A052NBEA https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,2015,322113,thousand persons,measured,BEA via FRED B230RC0A052NBEA https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,2016,324609,thousand persons,measured,BEA via FRED B230RC0A052NBEA https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,2017,326860,thousand persons,measured,BEA via FRED B230RC0A052NBEA https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,2018,328794,thousand persons,measured,BEA via FRED B230RC0A052NBEA https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,2019,330513,thousand persons,measured,BEA via FRED B230RC0A052NBEA https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,2020,331840,thousand persons,measured,BEA via FRED B230RC0A052NBEA https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,2021,332503,thousand persons,measured,BEA via FRED B230RC0A052NBEA https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,2022,334350,thousand persons,measured,BEA via FRED B230RC0A052NBEA https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,2023,337087,thousand persons,measured,BEA via FRED B230RC0A052NBEA https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,2024,340095,thousand persons,measured,BEA via FRED B230RC0A052NBEA https://fred.stlouisfed.org/data/B230RC0A052NBEA
+real_gdp_per_head,USA,2000,49915,chained 2017 USD per person,measured,computed as FRED GDPCA / B230RC0A052NBEA https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,2001,49893,chained 2017 USD per person,measured,computed as FRED GDPCA / B230RC0A052NBEA https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,2002,50260,chained 2017 USD per person,measured,computed as FRED GDPCA / B230RC0A052NBEA https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,2003,51191,chained 2017 USD per person,measured,computed as FRED GDPCA / B230RC0A052NBEA https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,2004,52682,chained 2017 USD per person,measured,computed as FRED GDPCA / B230RC0A052NBEA https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,2005,54015,chained 2017 USD per person,measured,computed as FRED GDPCA / B230RC0A052NBEA https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,2006,54994,chained 2017 USD per person,measured,computed as FRED GDPCA / B230RC0A052NBEA https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,2007,55561,chained 2017 USD per person,measured,computed as FRED GDPCA / B230RC0A052NBEA https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,2008,55104,chained 2017 USD per person,measured,computed as FRED GDPCA / B230RC0A052NBEA https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,2009,53213,chained 2017 USD per person,measured,computed as FRED GDPCA / B230RC0A052NBEA https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,2010,54189,chained 2017 USD per person,measured,computed as FRED GDPCA / B230RC0A052NBEA https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,2011,54604,chained 2017 USD per person,measured,computed as FRED GDPCA / B230RC0A052NBEA https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,2012,55422,chained 2017 USD per person,measured,computed as FRED GDPCA / B230RC0A052NBEA https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,2013,56172,chained 2017 USD per person,measured,computed as FRED GDPCA / B230RC0A052NBEA https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,2014,57139,chained 2017 USD per person,measured,computed as FRED GDPCA / B230RC0A052NBEA https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,2015,58363,chained 2017 USD per person,measured,computed as FRED GDPCA / B230RC0A052NBEA https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,2016,58968,chained 2017 USD per person,measured,computed as FRED GDPCA / B230RC0A052NBEA https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,2017,60002,chained 2017 USD per person,measured,computed as FRED GDPCA / B230RC0A052NBEA https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,2018,61418,chained 2017 USD per person,measured,computed as FRED GDPCA / B230RC0A052NBEA https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,2019,62677,chained 2017 USD per person,measured,computed as FRED GDPCA / B230RC0A052NBEA https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,2020,61127,chained 2017 USD per person,measured,computed as FRED GDPCA / B230RC0A052NBEA https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,2021,64829,chained 2017 USD per person,measured,computed as FRED GDPCA / B230RC0A052NBEA https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,2022,66038,chained 2017 USD per person,measured,computed as FRED GDPCA / B230RC0A052NBEA https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,2023,67413,chained 2017 USD per person,measured,computed as FRED GDPCA / B230RC0A052NBEA https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,2024,68789,chained 2017 USD per person,measured,computed as FRED GDPCA / B230RC0A052NBEA https://fred.stlouisfed.org/data/GDPCA
+unemployment,USA,2000,0.04,fraction of labor force,measured,BLS CPS table 1 https://www.bls.gov/cps/cpsaat01.htm
+unemployment,USA,2001,0.047,fraction of labor force,measured,BLS CPS table 1 https://www.bls.gov/cps/cpsaat01.htm
+unemployment,USA,2002,0.058,fraction of labor force,measured,BLS CPS table 1 https://www.bls.gov/cps/cpsaat01.htm
+unemployment,USA,2003,0.06,fraction of labor force,measured,BLS CPS table 1 https://www.bls.gov/cps/cpsaat01.htm
+unemployment,USA,2004,0.055,fraction of labor force,measured,BLS CPS table 1 https://www.bls.gov/cps/cpsaat01.htm
+unemployment,USA,2005,0.051,fraction of labor force,measured,BLS CPS table 1 https://www.bls.gov/cps/cpsaat01.htm
+unemployment,USA,2006,0.046,fraction of labor force,measured,BLS CPS table 1 https://www.bls.gov/cps/cpsaat01.htm
+unemployment,USA,2007,0.046,fraction of labor force,measured,BLS CPS table 1 https://www.bls.gov/cps/cpsaat01.htm
+unemployment,USA,2008,0.058,fraction of labor force,measured,BLS CPS table 1 https://www.bls.gov/cps/cpsaat01.htm
+unemployment,USA,2009,0.093,fraction of labor force,measured,BLS CPS table 1 https://www.bls.gov/cps/cpsaat01.htm
+unemployment,USA,2010,0.096,fraction of labor force,measured,BLS CPS table 1 https://www.bls.gov/cps/cpsaat01.htm
+unemployment,USA,2011,0.089,fraction of labor force,measured,BLS CPS table 1 https://www.bls.gov/cps/cpsaat01.htm
+unemployment,USA,2012,0.081,fraction of labor force,measured,BLS CPS table 1 https://www.bls.gov/cps/cpsaat01.htm
+unemployment,USA,2013,0.074,fraction of labor force,measured,BLS CPS table 1 https://www.bls.gov/cps/cpsaat01.htm
+unemployment,USA,2014,0.062,fraction of labor force,measured,BLS CPS table 1 https://www.bls.gov/cps/cpsaat01.htm
+unemployment,USA,2015,0.053,fraction of labor force,measured,BLS CPS table 1 https://www.bls.gov/cps/cpsaat01.htm
+unemployment,USA,2016,0.049,fraction of labor force,measured,BLS CPS table 1 https://www.bls.gov/cps/cpsaat01.htm
+unemployment,USA,2017,0.044,fraction of labor force,measured,BLS CPS table 1 https://www.bls.gov/cps/cpsaat01.htm
+unemployment,USA,2018,0.039,fraction of labor force,measured,BLS CPS table 1 https://www.bls.gov/cps/cpsaat01.htm
+unemployment,USA,2019,0.037,fraction of labor force,measured,BLS CPS table 1 https://www.bls.gov/cps/cpsaat01.htm
+unemployment,USA,2020,0.081,fraction of labor force,measured,BLS CPS table 1 https://www.bls.gov/cps/cpsaat01.htm
+unemployment,USA,2021,0.053,fraction of labor force,measured,BLS CPS table 1 https://www.bls.gov/cps/cpsaat01.htm
+unemployment,USA,2022,0.036,fraction of labor force,measured,BLS CPS table 1 https://www.bls.gov/cps/cpsaat01.htm
+unemployment,USA,2023,0.036,fraction of labor force,measured,BLS CPS table 1 https://www.bls.gov/cps/cpsaat01.htm
+unemployment,USA,2024,0.04,fraction of labor force,measured,BLS CPS table 1 https://www.bls.gov/cps/cpsaat01.htm
+cpi_inflation,USA,2000,0.034,fraction per year (annual average),measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,2001,0.028,fraction per year (annual average),measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,2002,0.016,fraction per year (annual average),measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,2003,0.023,fraction per year (annual average),measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,2004,0.027,fraction per year (annual average),measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,2005,0.034,fraction per year (annual average),measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,2006,0.032,fraction per year (annual average),measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,2007,0.029,fraction per year (annual average),measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,2008,0.038,fraction per year (annual average),measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,2009,-0.004,fraction per year (annual average),measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,2010,0.016,fraction per year (annual average),measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,2011,0.032,fraction per year (annual average),measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,2012,0.021,fraction per year (annual average),measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,2013,0.015,fraction per year (annual average),measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,2014,0.016,fraction per year (annual average),measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,2015,0.001,fraction per year (annual average),measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,2016,0.013,fraction per year (annual average),measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,2017,0.021,fraction per year (annual average),measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,2018,0.024,fraction per year (annual average),measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,2019,0.018,fraction per year (annual average),measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,2020,0.012,fraction per year (annual average),measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,2021,0.047,fraction per year (annual average),measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,2022,0.08,fraction per year (annual average),measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,2023,0.041,fraction per year (annual average),measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,2024,0.029,fraction per year (annual average),measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,2000,172.2,CPI-U index 1982-84=100,measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,2001,177.1,CPI-U index 1982-84=100,measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,2002,179.9,CPI-U index 1982-84=100,measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,2003,184,CPI-U index 1982-84=100,measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,2004,188.9,CPI-U index 1982-84=100,measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,2005,195.3,CPI-U index 1982-84=100,measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,2006,201.6,CPI-U index 1982-84=100,measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,2007,207.3,CPI-U index 1982-84=100,measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,2008,215.3,CPI-U index 1982-84=100,measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,2009,214.5,CPI-U index 1982-84=100,measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,2010,218.1,CPI-U index 1982-84=100,measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,2011,224.9,CPI-U index 1982-84=100,measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,2012,229.6,CPI-U index 1982-84=100,measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,2013,233,CPI-U index 1982-84=100,measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,2014,236.7,CPI-U index 1982-84=100,measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,2015,237,CPI-U index 1982-84=100,measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,2016,240,CPI-U index 1982-84=100,measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,2017,245.1,CPI-U index 1982-84=100,measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,2018,251.1,CPI-U index 1982-84=100,measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,2019,255.7,CPI-U index 1982-84=100,measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,2020,258.8,CPI-U index 1982-84=100,measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,2021,271,CPI-U index 1982-84=100,measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,2022,292.7,CPI-U index 1982-84=100,measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,2023,304.7,CPI-U index 1982-84=100,measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,2024,313.7,CPI-U index 1982-84=100,measured,Minneapolis Fed from BLS CPI-U https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+policy_rate,USA,2000,0.0624,fraction (effective fed funds annual average),measured,Federal Reserve via FRED RIFSPFFNA https://fred.stlouisfed.org/data/RIFSPFFNA
+policy_rate,USA,2001,0.0388,fraction (effective fed funds annual average),measured,Federal Reserve via FRED RIFSPFFNA https://fred.stlouisfed.org/data/RIFSPFFNA
+policy_rate,USA,2002,0.0167,fraction (effective fed funds annual average),measured,Federal Reserve via FRED RIFSPFFNA https://fred.stlouisfed.org/data/RIFSPFFNA
+policy_rate,USA,2003,0.0113,fraction (effective fed funds annual average),measured,Federal Reserve via FRED RIFSPFFNA https://fred.stlouisfed.org/data/RIFSPFFNA
+policy_rate,USA,2004,0.0135,fraction (effective fed funds annual average),measured,Federal Reserve via FRED RIFSPFFNA https://fred.stlouisfed.org/data/RIFSPFFNA
+policy_rate,USA,2005,0.0322,fraction (effective fed funds annual average),measured,Federal Reserve via FRED RIFSPFFNA https://fred.stlouisfed.org/data/RIFSPFFNA
+policy_rate,USA,2006,0.0497,fraction (effective fed funds annual average),measured,Federal Reserve via FRED RIFSPFFNA https://fred.stlouisfed.org/data/RIFSPFFNA
+policy_rate,USA,2007,0.0502,fraction (effective fed funds annual average),measured,Federal Reserve via FRED RIFSPFFNA https://fred.stlouisfed.org/data/RIFSPFFNA
+policy_rate,USA,2008,0.0192,fraction (effective fed funds annual average),measured,Federal Reserve via FRED RIFSPFFNA https://fred.stlouisfed.org/data/RIFSPFFNA
+policy_rate,USA,2009,0.0016,fraction (effective fed funds annual average),measured,Federal Reserve via FRED RIFSPFFNA https://fred.stlouisfed.org/data/RIFSPFFNA
+policy_rate,USA,2010,0.0018,fraction (effective fed funds annual average),measured,Federal Reserve via FRED RIFSPFFNA https://fred.stlouisfed.org/data/RIFSPFFNA
+policy_rate,USA,2011,0.001,fraction (effective fed funds annual average),measured,Federal Reserve via FRED RIFSPFFNA https://fred.stlouisfed.org/data/RIFSPFFNA
+policy_rate,USA,2012,0.0014,fraction (effective fed funds annual average),measured,Federal Reserve via FRED RIFSPFFNA https://fred.stlouisfed.org/data/RIFSPFFNA
+policy_rate,USA,2013,0.0011,fraction (effective fed funds annual average),measured,Federal Reserve via FRED RIFSPFFNA https://fred.stlouisfed.org/data/RIFSPFFNA
+policy_rate,USA,2014,0.0009,fraction (effective fed funds annual average),measured,Federal Reserve via FRED RIFSPFFNA https://fred.stlouisfed.org/data/RIFSPFFNA
+policy_rate,USA,2015,0.0013,fraction (effective fed funds annual average),measured,Federal Reserve via FRED RIFSPFFNA https://fred.stlouisfed.org/data/RIFSPFFNA
+policy_rate,USA,2016,0.0039,fraction (effective fed funds annual average),measured,Federal Reserve via FRED RIFSPFFNA https://fred.stlouisfed.org/data/RIFSPFFNA
+policy_rate,USA,2017,0.01,fraction (effective fed funds annual average),measured,Federal Reserve via FRED RIFSPFFNA https://fred.stlouisfed.org/data/RIFSPFFNA
+policy_rate,USA,2018,0.0183,fraction (effective fed funds annual average),measured,Federal Reserve via FRED RIFSPFFNA https://fred.stlouisfed.org/data/RIFSPFFNA
+policy_rate,USA,2019,0.0216,fraction (effective fed funds annual average),measured,Federal Reserve via FRED RIFSPFFNA https://fred.stlouisfed.org/data/RIFSPFFNA
+policy_rate,USA,2020,0.0037,fraction (effective fed funds annual average),measured,Federal Reserve via FRED RIFSPFFNA https://fred.stlouisfed.org/data/RIFSPFFNA
+policy_rate,USA,2021,0.0008,fraction (effective fed funds annual average),measured,Federal Reserve via FRED RIFSPFFNA https://fred.stlouisfed.org/data/RIFSPFFNA
+policy_rate,USA,2022,0.0169,fraction (effective fed funds annual average),measured,Federal Reserve via FRED RIFSPFFNA https://fred.stlouisfed.org/data/RIFSPFFNA
+policy_rate,USA,2023,0.0503,fraction (effective fed funds annual average),measured,Federal Reserve via FRED RIFSPFFNA https://fred.stlouisfed.org/data/RIFSPFFNA
+policy_rate,USA,2024,0.0514,fraction (effective fed funds annual average),measured,Federal Reserve via FRED RIFSPFFNA https://fred.stlouisfed.org/data/RIFSPFFNA
+base_money,USA,2000,598.3,billion USD (December),measured,Federal Reserve via FRED BOGMBASE https://fred.stlouisfed.org/data/BOGMBASE
+base_money,USA,2001,650.8,billion USD (December),measured,Federal Reserve via FRED BOGMBASE https://fred.stlouisfed.org/data/BOGMBASE
+base_money,USA,2002,699.2,billion USD (December),measured,Federal Reserve via FRED BOGMBASE https://fred.stlouisfed.org/data/BOGMBASE
+base_money,USA,2003,739.4,billion USD (December),measured,Federal Reserve via FRED BOGMBASE https://fred.stlouisfed.org/data/BOGMBASE
+base_money,USA,2004,776.3,billion USD (December),measured,Federal Reserve via FRED BOGMBASE https://fred.stlouisfed.org/data/BOGMBASE
+base_money,USA,2005,803.1,billion USD (December),measured,Federal Reserve via FRED BOGMBASE https://fred.stlouisfed.org/data/BOGMBASE
+base_money,USA,2006,826.7,billion USD (December),measured,Federal Reserve via FRED BOGMBASE https://fred.stlouisfed.org/data/BOGMBASE
+base_money,USA,2007,837.2,billion USD (December),measured,Federal Reserve via FRED BOGMBASE https://fred.stlouisfed.org/data/BOGMBASE
+base_money,USA,2008,1666.4,billion USD (December),measured,Federal Reserve via FRED BOGMBASE https://fred.stlouisfed.org/data/BOGMBASE
+base_money,USA,2009,2026.2,billion USD (December),measured,Federal Reserve via FRED BOGMBASE https://fred.stlouisfed.org/data/BOGMBASE
+base_money,USA,2010,2017,billion USD (December),measured,Federal Reserve via FRED BOGMBASE https://fred.stlouisfed.org/data/BOGMBASE
+base_money,USA,2011,2619.6,billion USD (December),measured,Federal Reserve via FRED BOGMBASE https://fred.stlouisfed.org/data/BOGMBASE
+base_money,USA,2012,2675.9,billion USD (December),measured,Federal Reserve via FRED BOGMBASE https://fred.stlouisfed.org/data/BOGMBASE
+base_money,USA,2013,3717.5,billion USD (December),measured,Federal Reserve via FRED BOGMBASE https://fred.stlouisfed.org/data/BOGMBASE
+base_money,USA,2014,3934.5,billion USD (December),measured,Federal Reserve via FRED BOGMBASE https://fred.stlouisfed.org/data/BOGMBASE
+base_money,USA,2015,3835.8,billion USD (December),measured,Federal Reserve via FRED BOGMBASE https://fred.stlouisfed.org/data/BOGMBASE
+base_money,USA,2016,3531.6,billion USD (December),measured,Federal Reserve via FRED BOGMBASE https://fred.stlouisfed.org/data/BOGMBASE
+base_money,USA,2017,3851,billion USD (December),measured,Federal Reserve via FRED BOGMBASE https://fred.stlouisfed.org/data/BOGMBASE
+base_money,USA,2018,3400.7,billion USD (December),measured,Federal Reserve via FRED BOGMBASE https://fred.stlouisfed.org/data/BOGMBASE
+base_money,USA,2019,3426.5,billion USD (December),measured,Federal Reserve via FRED BOGMBASE https://fred.stlouisfed.org/data/BOGMBASE
+base_money,USA,2020,5206.5,billion USD (December),measured,Federal Reserve via FRED BOGMBASE https://fred.stlouisfed.org/data/BOGMBASE
+base_money,USA,2021,6413.1,billion USD (December),measured,Federal Reserve via FRED BOGMBASE https://fred.stlouisfed.org/data/BOGMBASE
+base_money,USA,2022,5406,billion USD (December),measured,Federal Reserve via FRED BOGMBASE https://fred.stlouisfed.org/data/BOGMBASE
+base_money,USA,2023,5827.2,billion USD (December),measured,Federal Reserve via FRED BOGMBASE https://fred.stlouisfed.org/data/BOGMBASE
+base_money,USA,2024,5603.5,billion USD (December),measured,Federal Reserve via FRED BOGMBASE https://fred.stlouisfed.org/data/BOGMBASE
+money_supply,USA,2000,4927.3,billion USD (M2 December),measured,Federal Reserve via FRED M2SL https://fred.stlouisfed.org/data/M2SL
+money_supply,USA,2001,5440.1,billion USD (M2 December),measured,Federal Reserve via FRED M2SL https://fred.stlouisfed.org/data/M2SL
+money_supply,USA,2002,5779,billion USD (M2 December),measured,Federal Reserve via FRED M2SL https://fred.stlouisfed.org/data/M2SL
+money_supply,USA,2003,6073.5,billion USD (M2 December),measured,Federal Reserve via FRED M2SL https://fred.stlouisfed.org/data/M2SL
+money_supply,USA,2004,6424.3,billion USD (M2 December),measured,Federal Reserve via FRED M2SL https://fred.stlouisfed.org/data/M2SL
+money_supply,USA,2005,6687.4,billion USD (M2 December),measured,Federal Reserve via FRED M2SL https://fred.stlouisfed.org/data/M2SL
+money_supply,USA,2006,7079.3,billion USD (M2 December),measured,Federal Reserve via FRED M2SL https://fred.stlouisfed.org/data/M2SL
+money_supply,USA,2007,7482.7,billion USD (M2 December),measured,Federal Reserve via FRED M2SL https://fred.stlouisfed.org/data/M2SL
+money_supply,USA,2008,8203,billion USD (M2 December),measured,Federal Reserve via FRED M2SL https://fred.stlouisfed.org/data/M2SL
+money_supply,USA,2009,8510.6,billion USD (M2 December),measured,Federal Reserve via FRED M2SL https://fred.stlouisfed.org/data/M2SL
+money_supply,USA,2010,8822,billion USD (M2 December),measured,Federal Reserve via FRED M2SL https://fred.stlouisfed.org/data/M2SL
+money_supply,USA,2011,9683.5,billion USD (M2 December),measured,Federal Reserve via FRED M2SL https://fred.stlouisfed.org/data/M2SL
+money_supply,USA,2012,10485.4,billion USD (M2 December),measured,Federal Reserve via FRED M2SL https://fred.stlouisfed.org/data/M2SL
+money_supply,USA,2013,11062.4,billion USD (M2 December),measured,Federal Reserve via FRED M2SL https://fred.stlouisfed.org/data/M2SL
+money_supply,USA,2014,11721.2,billion USD (M2 December),measured,Federal Reserve via FRED M2SL https://fred.stlouisfed.org/data/M2SL
+money_supply,USA,2015,12393.6,billion USD (M2 December),measured,Federal Reserve via FRED M2SL https://fred.stlouisfed.org/data/M2SL
+money_supply,USA,2016,13240.6,billion USD (M2 December),measured,Federal Reserve via FRED M2SL https://fred.stlouisfed.org/data/M2SL
+money_supply,USA,2017,13887.3,billion USD (M2 December),measured,Federal Reserve via FRED M2SL https://fred.stlouisfed.org/data/M2SL
+money_supply,USA,2018,14392,billion USD (M2 December),measured,Federal Reserve via FRED M2SL https://fred.stlouisfed.org/data/M2SL
+money_supply,USA,2019,15351.5,billion USD (M2 December),measured,Federal Reserve via FRED M2SL https://fred.stlouisfed.org/data/M2SL
+money_supply,USA,2020,19119.4,billion USD (M2 December),measured,Federal Reserve via FRED M2SL https://fred.stlouisfed.org/data/M2SL
+money_supply,USA,2021,21488.2,billion USD (M2 December),measured,Federal Reserve via FRED M2SL https://fred.stlouisfed.org/data/M2SL
+money_supply,USA,2022,21272.8,billion USD (M2 December),measured,Federal Reserve via FRED M2SL https://fred.stlouisfed.org/data/M2SL
+money_supply,USA,2023,20753.6,billion USD (M2 December),measured,Federal Reserve via FRED M2SL https://fred.stlouisfed.org/data/M2SL
+money_supply,USA,2024,21462,billion USD (M2 December),measured,Federal Reserve via FRED M2SL https://fred.stlouisfed.org/data/M2SL
+debt_to_gdp,USA,2000,0.54909,fraction (gross federal debt),measured,OMB and BEA via FRED GFDGDPA188S https://fred.stlouisfed.org/data/GFDGDPA188S
+debt_to_gdp,USA,2001,0.54526,fraction (gross federal debt),measured,OMB and BEA via FRED GFDGDPA188S https://fred.stlouisfed.org/data/GFDGDPA188S
+debt_to_gdp,USA,2002,0.56715,fraction (gross federal debt),measured,OMB and BEA via FRED GFDGDPA188S https://fred.stlouisfed.org/data/GFDGDPA188S
+debt_to_gdp,USA,2003,0.59006,fraction (gross federal debt),measured,OMB and BEA via FRED GFDGDPA188S https://fred.stlouisfed.org/data/GFDGDPA188S
+debt_to_gdp,USA,2004,0.602,fraction (gross federal debt),measured,OMB and BEA via FRED GFDGDPA188S https://fred.stlouisfed.org/data/GFDGDPA188S
+debt_to_gdp,USA,2005,0.60627,fraction (gross federal debt),measured,OMB and BEA via FRED GFDGDPA188S https://fred.stlouisfed.org/data/GFDGDPA188S
+debt_to_gdp,USA,2006,0.61173,fraction (gross federal debt),measured,OMB and BEA via FRED GFDGDPA188S https://fred.stlouisfed.org/data/GFDGDPA188S
+debt_to_gdp,USA,2007,0.61839,fraction (gross federal debt),measured,OMB and BEA via FRED GFDGDPA188S https://fred.stlouisfed.org/data/GFDGDPA188S
+debt_to_gdp,USA,2008,0.67611,fraction (gross federal debt),measured,OMB and BEA via FRED GFDGDPA188S https://fred.stlouisfed.org/data/GFDGDPA188S
+debt_to_gdp,USA,2009,0.82027,fraction (gross federal debt),measured,OMB and BEA via FRED GFDGDPA188S https://fred.stlouisfed.org/data/GFDGDPA188S
+debt_to_gdp,USA,2010,0.89899,fraction (gross federal debt),measured,OMB and BEA via FRED GFDGDPA188S https://fred.stlouisfed.org/data/GFDGDPA188S
+debt_to_gdp,USA,2011,0.94644,fraction (gross federal debt),measured,OMB and BEA via FRED GFDGDPA188S https://fred.stlouisfed.org/data/GFDGDPA188S
+debt_to_gdp,USA,2012,0.98751,fraction (gross federal debt),measured,OMB and BEA via FRED GFDGDPA188S https://fred.stlouisfed.org/data/GFDGDPA188S
+debt_to_gdp,USA,2013,0.99045,fraction (gross federal debt),measured,OMB and BEA via FRED GFDGDPA188S https://fred.stlouisfed.org/data/GFDGDPA188S
+debt_to_gdp,USA,2014,1.01058,fraction (gross federal debt),measured,OMB and BEA via FRED GFDGDPA188S https://fred.stlouisfed.org/data/GFDGDPA188S
+debt_to_gdp,USA,2015,0.99044,fraction (gross federal debt),measured,OMB and BEA via FRED GFDGDPA188S https://fred.stlouisfed.org/data/GFDGDPA188S
+debt_to_gdp,USA,2016,1.03906,fraction (gross federal debt),measured,OMB and BEA via FRED GFDGDPA188S https://fred.stlouisfed.org/data/GFDGDPA188S
+debt_to_gdp,USA,2017,1.03027,fraction (gross federal debt),measured,OMB and BEA via FRED GFDGDPA188S https://fred.stlouisfed.org/data/GFDGDPA188S
+debt_to_gdp,USA,2018,1.03901,fraction (gross federal debt),measured,OMB and BEA via FRED GFDGDPA188S https://fred.stlouisfed.org/data/GFDGDPA188S
+debt_to_gdp,USA,2019,1.05244,fraction (gross federal debt),measured,OMB and BEA via FRED GFDGDPA188S https://fred.stlouisfed.org/data/GFDGDPA188S
+debt_to_gdp,USA,2020,1.25858,fraction (gross federal debt),measured,OMB and BEA via FRED GFDGDPA188S https://fred.stlouisfed.org/data/GFDGDPA188S
+debt_to_gdp,USA,2021,1.19539,fraction (gross federal debt),measured,OMB and BEA via FRED GFDGDPA188S https://fred.stlouisfed.org/data/GFDGDPA188S
+debt_to_gdp,USA,2022,1.18338,fraction (gross federal debt),measured,OMB and BEA via FRED GFDGDPA188S https://fred.stlouisfed.org/data/GFDGDPA188S
+debt_to_gdp,USA,2023,1.18555,fraction (gross federal debt),measured,OMB and BEA via FRED GFDGDPA188S https://fred.stlouisfed.org/data/GFDGDPA188S
+debt_to_gdp,USA,2024,1.1991,fraction (gross federal debt),measured,OMB and BEA via FRED GFDGDPA188S https://fred.stlouisfed.org/data/GFDGDPA188S
+debt_held_by_public_to_gdp,USA,2000,0.33263,fraction (federal debt held by the public),measured,OMB and BEA via FRED FYPUGDA188S https://fred.stlouisfed.org/data/FYPUGDA188S
+debt_held_by_public_to_gdp,USA,2001,0.3137,fraction (federal debt held by the public),measured,OMB and BEA via FRED FYPUGDA188S https://fred.stlouisfed.org/data/FYPUGDA188S
+debt_held_by_public_to_gdp,USA,2002,0.32394,fraction (federal debt held by the public),measured,OMB and BEA via FRED FYPUGDA188S https://fred.stlouisfed.org/data/FYPUGDA188S
+debt_held_by_public_to_gdp,USA,2003,0.34159,fraction (federal debt held by the public),measured,OMB and BEA via FRED FYPUGDA188S https://fred.stlouisfed.org/data/FYPUGDA188S
+debt_held_by_public_to_gdp,USA,2004,0.35159,fraction (federal debt held by the public),measured,OMB and BEA via FRED FYPUGDA188S https://fred.stlouisfed.org/data/FYPUGDA188S
+debt_held_by_public_to_gdp,USA,2005,0.35218,fraction (federal debt held by the public),measured,OMB and BEA via FRED FYPUGDA188S https://fred.stlouisfed.org/data/FYPUGDA188S
+debt_held_by_public_to_gdp,USA,2006,0.34953,fraction (federal debt held by the public),measured,OMB and BEA via FRED FYPUGDA188S https://fred.stlouisfed.org/data/FYPUGDA188S
+debt_held_by_public_to_gdp,USA,2007,0.34787,fraction (federal debt held by the public),measured,OMB and BEA via FRED FYPUGDA188S https://fred.stlouisfed.org/data/FYPUGDA188S
+debt_held_by_public_to_gdp,USA,2008,0.3929,fraction (federal debt held by the public),measured,OMB and BEA via FRED FYPUGDA188S https://fred.stlouisfed.org/data/FYPUGDA188S
+debt_held_by_public_to_gdp,USA,2009,0.52111,fraction (federal debt held by the public),measured,OMB and BEA via FRED FYPUGDA188S https://fred.stlouisfed.org/data/FYPUGDA188S
+debt_held_by_public_to_gdp,USA,2010,0.5993,fraction (federal debt held by the public),measured,OMB and BEA via FRED FYPUGDA188S https://fred.stlouisfed.org/data/FYPUGDA188S
+debt_held_by_public_to_gdp,USA,2011,0.64925,fraction (federal debt held by the public),measured,OMB and BEA via FRED FYPUGDA188S https://fred.stlouisfed.org/data/FYPUGDA188S
+debt_held_by_public_to_gdp,USA,2012,0.69405,fraction (federal debt held by the public),measured,OMB and BEA via FRED FYPUGDA188S https://fred.stlouisfed.org/data/FYPUGDA188S
+debt_held_by_public_to_gdp,USA,2013,0.70985,fraction (federal debt held by the public),measured,OMB and BEA via FRED FYPUGDA188S https://fred.stlouisfed.org/data/FYPUGDA188S
+debt_held_by_public_to_gdp,USA,2014,0.7258,fraction (federal debt held by the public),measured,OMB and BEA via FRED FYPUGDA188S https://fred.stlouisfed.org/data/FYPUGDA188S
+debt_held_by_public_to_gdp,USA,2015,0.71695,fraction (federal debt held by the public),measured,OMB and BEA via FRED FYPUGDA188S https://fred.stlouisfed.org/data/FYPUGDA188S
+debt_held_by_public_to_gdp,USA,2016,0.7534,fraction (federal debt held by the public),measured,OMB and BEA via FRED FYPUGDA188S https://fred.stlouisfed.org/data/FYPUGDA188S
+debt_held_by_public_to_gdp,USA,2017,0.74777,fraction (federal debt held by the public),measured,OMB and BEA via FRED FYPUGDA188S https://fred.stlouisfed.org/data/FYPUGDA188S
+debt_held_by_public_to_gdp,USA,2018,0.76245,fraction (federal debt held by the public),measured,OMB and BEA via FRED FYPUGDA188S https://fred.stlouisfed.org/data/FYPUGDA188S
+debt_held_by_public_to_gdp,USA,2019,0.77998,fraction (federal debt held by the public),measured,OMB and BEA via FRED FYPUGDA188S https://fred.stlouisfed.org/data/FYPUGDA188S
+debt_held_by_public_to_gdp,USA,2020,0.98322,fraction (federal debt held by the public),measured,OMB and BEA via FRED FYPUGDA188S https://fred.stlouisfed.org/data/FYPUGDA188S
+debt_held_by_public_to_gdp,USA,2021,0.93844,fraction (federal debt held by the public),measured,OMB and BEA via FRED FYPUGDA188S https://fred.stlouisfed.org/data/FYPUGDA188S
+debt_held_by_public_to_gdp,USA,2022,0.93069,fraction (federal debt held by the public),measured,OMB and BEA via FRED FYPUGDA188S https://fred.stlouisfed.org/data/FYPUGDA188S
+debt_held_by_public_to_gdp,USA,2023,0.94285,fraction (federal debt held by the public),measured,OMB and BEA via FRED FYPUGDA188S https://fred.stlouisfed.org/data/FYPUGDA188S
+debt_held_by_public_to_gdp,USA,2024,0.9596,fraction (federal debt held by the public),measured,OMB and BEA via FRED FYPUGDA188S https://fred.stlouisfed.org/data/FYPUGDA188S
+revenue_to_gdp,USA,2000,0.19756,fraction (federal receipts fiscal year),measured,OMB and BEA via FRED FYFRGDA188S https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,2001,0.18816,fraction (federal receipts fiscal year),measured,OMB and BEA via FRED FYFRGDA188S https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,2002,0.16956,fraction (federal receipts fiscal year),measured,OMB and BEA via FRED FYFRGDA188S https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,2003,0.15557,fraction (federal receipts fiscal year),measured,OMB and BEA via FRED FYFRGDA188S https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,2004,0.15389,fraction (federal receipts fiscal year),measured,OMB and BEA via FRED FYFRGDA188S https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,2005,0.16516,fraction (federal receipts fiscal year),measured,OMB and BEA via FRED FYFRGDA188S https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,2006,0.17421,fraction (federal receipts fiscal year),measured,OMB and BEA via FRED FYFRGDA188S https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,2007,0.17742,fraction (federal receipts fiscal year),measured,OMB and BEA via FRED FYFRGDA188S https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,2008,0.17089,fraction (federal receipts fiscal year),measured,OMB and BEA via FRED FYFRGDA188S https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,2009,0.14539,fraction (federal receipts fiscal year),measured,OMB and BEA via FRED FYFRGDA188S https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,2010,0.14371,fraction (federal receipts fiscal year),measured,OMB and BEA via FRED FYFRGDA188S https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,2011,0.14766,fraction (federal receipts fiscal year),measured,OMB and BEA via FRED FYFRGDA188S https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,2012,0.15073,fraction (federal receipts fiscal year),measured,OMB and BEA via FRED FYFRGDA188S https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,2013,0.1644,fraction (federal receipts fiscal year),measured,OMB and BEA via FRED FYFRGDA188S https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,2014,0.1716,fraction (federal receipts fiscal year),measured,OMB and BEA via FRED FYFRGDA188S https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,2015,0.17757,fraction (federal receipts fiscal year),measured,OMB and BEA via FRED FYFRGDA188S https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,2016,0.17371,fraction (federal receipts fiscal year),measured,OMB and BEA via FRED FYFRGDA188S https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,2017,0.16902,fraction (federal receipts fiscal year),measured,OMB and BEA via FRED FYFRGDA188S https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,2018,0.16115,fraction (federal receipts fiscal year),measured,OMB and BEA via FRED FYFRGDA188S https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,2019,0.16073,fraction (federal receipts fiscal year),measured,OMB and BEA via FRED FYFRGDA188S https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,2020,0.16,fraction (federal receipts fiscal year),measured,OMB and BEA via FRED FYFRGDA188S https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,2021,0.17039,fraction (federal receipts fiscal year),measured,OMB and BEA via FRED FYFRGDA188S https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,2022,0.18788,fraction (federal receipts fiscal year),measured,OMB and BEA via FRED FYFRGDA188S https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,2023,0.15954,fraction (federal receipts fiscal year),measured,OMB and BEA via FRED FYFRGDA188S https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,2024,0.16741,fraction (federal receipts fiscal year),measured,OMB and BEA via FRED FYFRGDA188S https://fred.stlouisfed.org/data/FYFRGDA188S
+spending_to_gdp,USA,2000,0.17452,fraction (federal outlays fiscal year),measured,OMB and BEA via FRED FYONGDA188S https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,2001,0.17604,fraction (federal outlays fiscal year),measured,OMB and BEA via FRED FYONGDA188S https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,2002,0.18399,fraction (federal outlays fiscal year),measured,OMB and BEA via FRED FYONGDA188S https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,2003,0.18853,fraction (federal outlays fiscal year),measured,OMB and BEA via FRED FYONGDA188S https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,2004,0.18767,fraction (federal outlays fiscal year),measured,OMB and BEA via FRED FYONGDA188S https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,2005,0.18958,fraction (federal outlays fiscal year),measured,OMB and BEA via FRED FYONGDA188S https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,2006,0.19218,fraction (federal outlays fiscal year),measured,OMB and BEA via FRED FYONGDA188S https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,2007,0.18852,fraction (federal outlays fiscal year),measured,OMB and BEA via FRED FYONGDA188S https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,2008,0.20193,fraction (federal outlays fiscal year),measured,OMB and BEA via FRED FYONGDA188S https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,2009,0.24297,fraction (federal outlays fiscal year),measured,OMB and BEA via FRED FYONGDA188S https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,2010,0.22972,fraction (federal outlays fiscal year),measured,OMB and BEA via FRED FYONGDA188S https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,2011,0.23097,fraction (federal outlays fiscal year),measured,OMB and BEA via FRED FYONGDA188S https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,2012,0.21697,fraction (federal outlays fiscal year),measured,OMB and BEA via FRED FYONGDA188S https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,2013,0.20466,fraction (federal outlays fiscal year),measured,OMB and BEA via FRED FYONGDA188S https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,2014,0.19913,fraction (federal outlays fiscal year),measured,OMB and BEA via FRED FYONGDA188S https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,2015,0.20156,fraction (federal outlays fiscal year),measured,OMB and BEA via FRED FYONGDA188S https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,2016,0.20495,fraction (federal outlays fiscal year),measured,OMB and BEA via FRED FYONGDA188S https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,2017,0.20297,fraction (federal outlays fiscal year),measured,OMB and BEA via FRED FYONGDA188S https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,2018,0.19886,fraction (federal outlays fiscal year),measured,OMB and BEA via FRED FYONGDA188S https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,2019,0.20643,fraction (federal outlays fiscal year),measured,OMB and BEA via FRED FYONGDA188S https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,2020,0.30652,fraction (federal outlays fiscal year),measured,OMB and BEA via FRED FYONGDA188S https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,2021,0.28713,fraction (federal outlays fiscal year),measured,OMB and BEA via FRED FYONGDA188S https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,2022,0.24066,fraction (federal outlays fiscal year),measured,OMB and BEA via FRED FYONGDA188S https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,2023,0.22046,fraction (federal outlays fiscal year),measured,OMB and BEA via FRED FYONGDA188S https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,2024,0.22979,fraction (federal outlays fiscal year),measured,OMB and BEA via FRED FYONGDA188S https://fred.stlouisfed.org/data/FYONGDA188S
+investment_to_gdp,USA,2000,0.199,fraction (gross private domestic investment),measured,BEA via FRED A006RE1A156NBEA https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,2001,0.183,fraction (gross private domestic investment),measured,BEA via FRED A006RE1A156NBEA https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,2002,0.177,fraction (gross private domestic investment),measured,BEA via FRED A006RE1A156NBEA https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,2003,0.177,fraction (gross private domestic investment),measured,BEA via FRED A006RE1A156NBEA https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,2004,0.187,fraction (gross private domestic investment),measured,BEA via FRED A006RE1A156NBEA https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,2005,0.194,fraction (gross private domestic investment),measured,BEA via FRED A006RE1A156NBEA https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,2006,0.196,fraction (gross private domestic investment),measured,BEA via FRED A006RE1A156NBEA https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,2007,0.185,fraction (gross private domestic investment),measured,BEA via FRED A006RE1A156NBEA https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,2008,0.168,fraction (gross private domestic investment),measured,BEA via FRED A006RE1A156NBEA https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,2009,0.133,fraction (gross private domestic investment),measured,BEA via FRED A006RE1A156NBEA https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,2010,0.144,fraction (gross private domestic investment),measured,BEA via FRED A006RE1A156NBEA https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,2011,0.15,fraction (gross private domestic investment),measured,BEA via FRED A006RE1A156NBEA https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,2012,0.161,fraction (gross private domestic investment),measured,BEA via FRED A006RE1A156NBEA https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,2013,0.168,fraction (gross private domestic investment),measured,BEA via FRED A006RE1A156NBEA https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,2014,0.175,fraction (gross private domestic investment),measured,BEA via FRED A006RE1A156NBEA https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,2015,0.18,fraction (gross private domestic investment),measured,BEA via FRED A006RE1A156NBEA https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,2016,0.174,fraction (gross private domestic investment),measured,BEA via FRED A006RE1A156NBEA https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,2017,0.177,fraction (gross private domestic investment),measured,BEA via FRED A006RE1A156NBEA https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,2018,0.18,fraction (gross private domestic investment),measured,BEA via FRED A006RE1A156NBEA https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,2019,0.181,fraction (gross private domestic investment),measured,BEA via FRED A006RE1A156NBEA https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,2020,0.176,fraction (gross private domestic investment),measured,BEA via FRED A006RE1A156NBEA https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,2021,0.179,fraction (gross private domestic investment),measured,BEA via FRED A006RE1A156NBEA https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,2022,0.186,fraction (gross private domestic investment),measured,BEA via FRED A006RE1A156NBEA https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,2023,0.181,fraction (gross private domestic investment),measured,BEA via FRED A006RE1A156NBEA https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,2024,0.181,fraction (gross private domestic investment),measured,BEA via FRED A006RE1A156NBEA https://fred.stlouisfed.org/data/A006RE1A156NBEA
+stock_index,USA,2000,1320.28,S&P 500 price index year-end close,measured,S&P 500 closes compiled by Dave Manuel https://www.davemanuel.com/sp500-historical-data.php
+stock_index,USA,2001,1148.08,S&P 500 price index year-end close,measured,S&P 500 closes compiled by Dave Manuel https://www.davemanuel.com/sp500-historical-data.php
+stock_index,USA,2002,879.82,S&P 500 price index year-end close,measured,S&P 500 closes compiled by Dave Manuel https://www.davemanuel.com/sp500-historical-data.php
+stock_index,USA,2003,1111.92,S&P 500 price index year-end close,measured,S&P 500 closes compiled by Dave Manuel https://www.davemanuel.com/sp500-historical-data.php
+stock_index,USA,2004,1211.92,S&P 500 price index year-end close,measured,S&P 500 closes compiled by Dave Manuel https://www.davemanuel.com/sp500-historical-data.php
+stock_index,USA,2005,1248.29,S&P 500 price index year-end close,measured,S&P 500 closes compiled by Dave Manuel https://www.davemanuel.com/sp500-historical-data.php
+stock_index,USA,2006,1418.3,S&P 500 price index year-end close,measured,S&P 500 closes compiled by Dave Manuel https://www.davemanuel.com/sp500-historical-data.php
+stock_index,USA,2007,1468.36,S&P 500 price index year-end close,measured,S&P 500 closes compiled by Dave Manuel https://www.davemanuel.com/sp500-historical-data.php
+stock_index,USA,2008,903.25,S&P 500 price index year-end close,measured,S&P 500 closes compiled by Dave Manuel https://www.davemanuel.com/sp500-historical-data.php
+stock_index,USA,2009,1115.1,S&P 500 price index year-end close,measured,S&P 500 closes compiled by Dave Manuel https://www.davemanuel.com/sp500-historical-data.php
+stock_index,USA,2010,1257.64,S&P 500 price index year-end close,measured,S&P 500 closes compiled by Dave Manuel https://www.davemanuel.com/sp500-historical-data.php
+stock_index,USA,2011,1257.6,S&P 500 price index year-end close,measured,S&P 500 closes compiled by Dave Manuel https://www.davemanuel.com/sp500-historical-data.php
+stock_index,USA,2012,1426.19,S&P 500 price index year-end close,measured,S&P 500 closes compiled by Dave Manuel https://www.davemanuel.com/sp500-historical-data.php
+stock_index,USA,2013,1848.36,S&P 500 price index year-end close,measured,S&P 500 closes compiled by Dave Manuel https://www.davemanuel.com/sp500-historical-data.php
+stock_index,USA,2014,2058.9,S&P 500 price index year-end close,measured,S&P 500 closes compiled by Dave Manuel https://www.davemanuel.com/sp500-historical-data.php
+stock_index,USA,2015,2043.94,S&P 500 price index year-end close,measured,S&P 500 closes compiled by Dave Manuel https://www.davemanuel.com/sp500-historical-data.php
+stock_index,USA,2016,2238.83,S&P 500 price index year-end close,measured,S&P 500 closes compiled by Dave Manuel https://www.davemanuel.com/sp500-historical-data.php
+stock_index,USA,2017,2673.61,S&P 500 price index year-end close,measured,S&P 500 closes compiled by Dave Manuel https://www.davemanuel.com/sp500-historical-data.php
+stock_index,USA,2018,2506.85,S&P 500 price index year-end close,measured,S&P 500 closes compiled by Dave Manuel https://www.davemanuel.com/sp500-historical-data.php
+stock_index,USA,2019,3230.78,S&P 500 price index year-end close,measured,S&P 500 closes compiled by Dave Manuel https://www.davemanuel.com/sp500-historical-data.php
+stock_index,USA,2020,3756.07,S&P 500 price index year-end close,measured,S&P 500 closes compiled by Dave Manuel https://www.davemanuel.com/sp500-historical-data.php
+stock_index,USA,2021,4766.18,S&P 500 price index year-end close,measured,S&P 500 closes compiled by Dave Manuel https://www.davemanuel.com/sp500-historical-data.php
+stock_index,USA,2022,3839.5,S&P 500 price index year-end close,measured,S&P 500 closes compiled by Dave Manuel https://www.davemanuel.com/sp500-historical-data.php
+stock_index,USA,2023,4769.83,S&P 500 price index year-end close,measured,S&P 500 closes compiled by Dave Manuel https://www.davemanuel.com/sp500-historical-data.php
+stock_index,USA,2024,5881.63,S&P 500 price index year-end close,measured,S&P 500 closes compiled by Dave Manuel https://www.davemanuel.com/sp500-historical-data.php
+house_price_index,USA,2000,108.793,index Jan 2000=100 (December not seasonally adjusted),measured,S&P Case-Shiller national via FRED CSUSHPINSA https://fred.stlouisfed.org/data/CSUSHPINSA
+house_price_index,USA,2001,116.055,index Jan 2000=100 (December not seasonally adjusted),measured,S&P Case-Shiller national via FRED CSUSHPINSA https://fred.stlouisfed.org/data/CSUSHPINSA
+house_price_index,USA,2002,127.153,index Jan 2000=100 (December not seasonally adjusted),measured,S&P Case-Shiller national via FRED CSUSHPINSA https://fred.stlouisfed.org/data/CSUSHPINSA
+house_price_index,USA,2003,139.629,index Jan 2000=100 (December not seasonally adjusted),measured,S&P Case-Shiller national via FRED CSUSHPINSA https://fred.stlouisfed.org/data/CSUSHPINSA
+house_price_index,USA,2004,158.67,index Jan 2000=100 (December not seasonally adjusted),measured,S&P Case-Shiller national via FRED CSUSHPINSA https://fred.stlouisfed.org/data/CSUSHPINSA
+house_price_index,USA,2005,180.11,index Jan 2000=100 (December not seasonally adjusted),measured,S&P Case-Shiller national via FRED CSUSHPINSA https://fred.stlouisfed.org/data/CSUSHPINSA
+house_price_index,USA,2006,183.228,index Jan 2000=100 (December not seasonally adjusted),measured,S&P Case-Shiller national via FRED CSUSHPINSA https://fred.stlouisfed.org/data/CSUSHPINSA
+house_price_index,USA,2007,173.337,index Jan 2000=100 (December not seasonally adjusted),measured,S&P Case-Shiller national via FRED CSUSHPINSA https://fred.stlouisfed.org/data/CSUSHPINSA
+house_price_index,USA,2008,152.543,index Jan 2000=100 (December not seasonally adjusted),measured,S&P Case-Shiller national via FRED CSUSHPINSA https://fred.stlouisfed.org/data/CSUSHPINSA
+house_price_index,USA,2009,146.666,index Jan 2000=100 (December not seasonally adjusted),measured,S&P Case-Shiller national via FRED CSUSHPINSA https://fred.stlouisfed.org/data/CSUSHPINSA
+house_price_index,USA,2010,140.622,index Jan 2000=100 (December not seasonally adjusted),measured,S&P Case-Shiller national via FRED CSUSHPINSA https://fred.stlouisfed.org/data/CSUSHPINSA
+house_price_index,USA,2011,135.155,index Jan 2000=100 (December not seasonally adjusted),measured,S&P Case-Shiller national via FRED CSUSHPINSA https://fred.stlouisfed.org/data/CSUSHPINSA
+house_price_index,USA,2012,143.859,index Jan 2000=100 (December not seasonally adjusted),measured,S&P Case-Shiller national via FRED CSUSHPINSA https://fred.stlouisfed.org/data/CSUSHPINSA
+house_price_index,USA,2013,159.277,index Jan 2000=100 (December not seasonally adjusted),measured,S&P Case-Shiller national via FRED CSUSHPINSA https://fred.stlouisfed.org/data/CSUSHPINSA
+house_price_index,USA,2014,166.447,index Jan 2000=100 (December not seasonally adjusted),measured,S&P Case-Shiller national via FRED CSUSHPINSA https://fred.stlouisfed.org/data/CSUSHPINSA
+house_price_index,USA,2015,175.088,index Jan 2000=100 (December not seasonally adjusted),measured,S&P Case-Shiller national via FRED CSUSHPINSA https://fred.stlouisfed.org/data/CSUSHPINSA
+house_price_index,USA,2016,184.375,index Jan 2000=100 (December not seasonally adjusted),measured,S&P Case-Shiller national via FRED CSUSHPINSA https://fred.stlouisfed.org/data/CSUSHPINSA
+house_price_index,USA,2017,195.809,index Jan 2000=100 (December not seasonally adjusted),measured,S&P Case-Shiller national via FRED CSUSHPINSA https://fred.stlouisfed.org/data/CSUSHPINSA
+house_price_index,USA,2018,204.664,index Jan 2000=100 (December not seasonally adjusted),measured,S&P Case-Shiller national via FRED CSUSHPINSA https://fred.stlouisfed.org/data/CSUSHPINSA
+house_price_index,USA,2019,212.194,index Jan 2000=100 (December not seasonally adjusted),measured,S&P Case-Shiller national via FRED CSUSHPINSA https://fred.stlouisfed.org/data/CSUSHPINSA
+house_price_index,USA,2020,234.308,index Jan 2000=100 (December not seasonally adjusted),measured,S&P Case-Shiller national via FRED CSUSHPINSA https://fred.stlouisfed.org/data/CSUSHPINSA
+house_price_index,USA,2021,278.508,index Jan 2000=100 (December not seasonally adjusted),measured,S&P Case-Shiller national via FRED CSUSHPINSA https://fred.stlouisfed.org/data/CSUSHPINSA
+house_price_index,USA,2022,294.181,index Jan 2000=100 (December not seasonally adjusted),measured,S&P Case-Shiller national via FRED CSUSHPINSA https://fred.stlouisfed.org/data/CSUSHPINSA
+house_price_index,USA,2023,310.85,index Jan 2000=100 (December not seasonally adjusted),measured,S&P Case-Shiller national via FRED CSUSHPINSA https://fred.stlouisfed.org/data/CSUSHPINSA
+house_price_index,USA,2024,323.273,index Jan 2000=100 (December not seasonally adjusted),measured,S&P Case-Shiller national via FRED CSUSHPINSA https://fred.stlouisfed.org/data/CSUSHPINSA
+house_price_index_fhfa,USA,2000,241.79,index 1980Q1=100 (Q4 all-transactions),measured,FHFA via FRED USSTHPI https://fred.stlouisfed.org/data/USSTHPI
+house_price_index_fhfa,USA,2001,259,index 1980Q1=100 (Q4 all-transactions),measured,FHFA via FRED USSTHPI https://fred.stlouisfed.org/data/USSTHPI
+house_price_index_fhfa,USA,2002,276.36,index 1980Q1=100 (Q4 all-transactions),measured,FHFA via FRED USSTHPI https://fred.stlouisfed.org/data/USSTHPI
+house_price_index_fhfa,USA,2003,295.62,index 1980Q1=100 (Q4 all-transactions),measured,FHFA via FRED USSTHPI https://fred.stlouisfed.org/data/USSTHPI
+house_price_index_fhfa,USA,2004,326.19,index 1980Q1=100 (Q4 all-transactions),measured,FHFA via FRED USSTHPI https://fred.stlouisfed.org/data/USSTHPI
+house_price_index_fhfa,USA,2005,362.86,index 1980Q1=100 (Q4 all-transactions),measured,FHFA via FRED USSTHPI https://fred.stlouisfed.org/data/USSTHPI
+house_price_index_fhfa,USA,2006,379.29,index 1980Q1=100 (Q4 all-transactions),measured,FHFA via FRED USSTHPI https://fred.stlouisfed.org/data/USSTHPI
+house_price_index_fhfa,USA,2007,374.96,index 1980Q1=100 (Q4 all-transactions),measured,FHFA via FRED USSTHPI https://fred.stlouisfed.org/data/USSTHPI
+house_price_index_fhfa,USA,2008,348.12,index 1980Q1=100 (Q4 all-transactions),measured,FHFA via FRED USSTHPI https://fred.stlouisfed.org/data/USSTHPI
+house_price_index_fhfa,USA,2009,330.05,index 1980Q1=100 (Q4 all-transactions),measured,FHFA via FRED USSTHPI https://fred.stlouisfed.org/data/USSTHPI
+house_price_index_fhfa,USA,2010,323.96,index 1980Q1=100 (Q4 all-transactions),measured,FHFA via FRED USSTHPI https://fred.stlouisfed.org/data/USSTHPI
+house_price_index_fhfa,USA,2011,313.14,index 1980Q1=100 (Q4 all-transactions),measured,FHFA via FRED USSTHPI https://fred.stlouisfed.org/data/USSTHPI
+house_price_index_fhfa,USA,2012,314.99,index 1980Q1=100 (Q4 all-transactions),measured,FHFA via FRED USSTHPI https://fred.stlouisfed.org/data/USSTHPI
+house_price_index_fhfa,USA,2013,328.49,index 1980Q1=100 (Q4 all-transactions),measured,FHFA via FRED USSTHPI https://fred.stlouisfed.org/data/USSTHPI
+house_price_index_fhfa,USA,2014,345.2,index 1980Q1=100 (Q4 all-transactions),measured,FHFA via FRED USSTHPI https://fred.stlouisfed.org/data/USSTHPI
+house_price_index_fhfa,USA,2015,362.53,index 1980Q1=100 (Q4 all-transactions),measured,FHFA via FRED USSTHPI https://fred.stlouisfed.org/data/USSTHPI
+house_price_index_fhfa,USA,2016,382.27,index 1980Q1=100 (Q4 all-transactions),measured,FHFA via FRED USSTHPI https://fred.stlouisfed.org/data/USSTHPI
+house_price_index_fhfa,USA,2017,402.92,index 1980Q1=100 (Q4 all-transactions),measured,FHFA via FRED USSTHPI https://fred.stlouisfed.org/data/USSTHPI
+house_price_index_fhfa,USA,2018,422.52,index 1980Q1=100 (Q4 all-transactions),measured,FHFA via FRED USSTHPI https://fred.stlouisfed.org/data/USSTHPI
+house_price_index_fhfa,USA,2019,443.8,index 1980Q1=100 (Q4 all-transactions),measured,FHFA via FRED USSTHPI https://fred.stlouisfed.org/data/USSTHPI
+house_price_index_fhfa,USA,2020,471.68,index 1980Q1=100 (Q4 all-transactions),measured,FHFA via FRED USSTHPI https://fred.stlouisfed.org/data/USSTHPI
+house_price_index_fhfa,USA,2021,556.63,index 1980Q1=100 (Q4 all-transactions),measured,FHFA via FRED USSTHPI https://fred.stlouisfed.org/data/USSTHPI
+house_price_index_fhfa,USA,2022,616.39,index 1980Q1=100 (Q4 all-transactions),measured,FHFA via FRED USSTHPI https://fred.stlouisfed.org/data/USSTHPI
+house_price_index_fhfa,USA,2023,648.47,index 1980Q1=100 (Q4 all-transactions),measured,FHFA via FRED USSTHPI https://fred.stlouisfed.org/data/USSTHPI
+house_price_index_fhfa,USA,2024,683.37,index 1980Q1=100 (Q4 all-transactions),measured,FHFA via FRED USSTHPI https://fred.stlouisfed.org/data/USSTHPI
+bank_failures,USA,2000,2,count of FDIC insured failures,measured,FDIC Bank Failures in Brief https://www.fdic.gov/resources/resolutions/bank-failures/in-brief/index
+bank_failures,USA,2001,4,count of FDIC insured failures,measured,FDIC Bank Failures in Brief https://www.fdic.gov/resources/resolutions/bank-failures/in-brief/index
+bank_failures,USA,2002,11,count of FDIC insured failures,measured,FDIC Bank Failures in Brief https://www.fdic.gov/resources/resolutions/bank-failures/in-brief/index
+bank_failures,USA,2003,3,count of FDIC insured failures,measured,FDIC Bank Failures in Brief https://www.fdic.gov/resources/resolutions/bank-failures/in-brief/index
+bank_failures,USA,2004,4,count of FDIC insured failures,measured,FDIC Bank Failures in Brief https://www.fdic.gov/resources/resolutions/bank-failures/in-brief/index
+bank_failures,USA,2005,0,count of FDIC insured failures,measured,FDIC Bank Failures in Brief https://www.fdic.gov/resources/resolutions/bank-failures/in-brief/index
+bank_failures,USA,2006,0,count of FDIC insured failures,measured,FDIC Bank Failures in Brief https://www.fdic.gov/resources/resolutions/bank-failures/in-brief/index
+bank_failures,USA,2007,3,count of FDIC insured failures,measured,FDIC Bank Failures in Brief https://www.fdic.gov/resources/resolutions/bank-failures/in-brief/index
+bank_failures,USA,2008,25,count of FDIC insured failures,measured,FDIC Bank Failures in Brief https://www.fdic.gov/resources/resolutions/bank-failures/in-brief/index
+bank_failures,USA,2009,140,count of FDIC insured failures,measured,FDIC Bank Failures in Brief https://www.fdic.gov/resources/resolutions/bank-failures/in-brief/index
+bank_failures,USA,2010,157,count of FDIC insured failures,measured,FDIC Bank Failures in Brief https://www.fdic.gov/resources/resolutions/bank-failures/in-brief/index
+bank_failures,USA,2011,92,count of FDIC insured failures,measured,FDIC Bank Failures in Brief https://www.fdic.gov/resources/resolutions/bank-failures/in-brief/index
+bank_failures,USA,2012,51,count of FDIC insured failures,measured,FDIC Bank Failures in Brief https://www.fdic.gov/resources/resolutions/bank-failures/in-brief/index
+bank_failures,USA,2013,24,count of FDIC insured failures,measured,FDIC Bank Failures in Brief https://www.fdic.gov/resources/resolutions/bank-failures/in-brief/index
+bank_failures,USA,2014,18,count of FDIC insured failures,measured,FDIC Bank Failures in Brief https://www.fdic.gov/resources/resolutions/bank-failures/in-brief/index
+bank_failures,USA,2015,8,count of FDIC insured failures,measured,FDIC Bank Failures in Brief https://www.fdic.gov/resources/resolutions/bank-failures/in-brief/index
+bank_failures,USA,2016,5,count of FDIC insured failures,measured,FDIC Bank Failures in Brief https://www.fdic.gov/resources/resolutions/bank-failures/in-brief/index
+bank_failures,USA,2017,8,count of FDIC insured failures,measured,FDIC Bank Failures in Brief https://www.fdic.gov/resources/resolutions/bank-failures/in-brief/index
+bank_failures,USA,2018,0,count of FDIC insured failures,measured,FDIC Bank Failures in Brief https://www.fdic.gov/resources/resolutions/bank-failures/in-brief/index
+bank_failures,USA,2019,4,count of FDIC insured failures,measured,FDIC Bank Failures in Brief https://www.fdic.gov/resources/resolutions/bank-failures/in-brief/index
+bank_failures,USA,2020,4,count of FDIC insured failures,measured,FDIC Bank Failures in Brief https://www.fdic.gov/resources/resolutions/bank-failures/in-brief/index
+bank_failures,USA,2021,0,count of FDIC insured failures,measured,FDIC Bank Failures in Brief https://www.fdic.gov/resources/resolutions/bank-failures/in-brief/index
+bank_failures,USA,2022,0,count of FDIC insured failures,measured,FDIC Bank Failures in Brief https://www.fdic.gov/resources/resolutions/bank-failures/in-brief/index
+bank_failures,USA,2023,5,count of FDIC insured failures,measured,FDIC Bank Failures in Brief https://www.fdic.gov/resources/resolutions/bank-failures/in-brief/index
+bank_failures,USA,2024,2,count of FDIC insured failures,measured,FDIC Bank Failures in Brief https://www.fdic.gov/resources/resolutions/bank-failures/in-brief/index
+gini,USA,2000,0.462,Gini of pre-tax household money income,measured,Census via FRED GINIALLRH https://fred.stlouisfed.org/data/GINIALLRH
+gini,USA,2001,0.466,Gini of pre-tax household money income,measured,Census via FRED GINIALLRH https://fred.stlouisfed.org/data/GINIALLRH
+gini,USA,2002,0.462,Gini of pre-tax household money income,measured,Census via FRED GINIALLRH https://fred.stlouisfed.org/data/GINIALLRH
+gini,USA,2003,0.464,Gini of pre-tax household money income,measured,Census via FRED GINIALLRH https://fred.stlouisfed.org/data/GINIALLRH
+gini,USA,2004,0.466,Gini of pre-tax household money income,measured,Census via FRED GINIALLRH https://fred.stlouisfed.org/data/GINIALLRH
+gini,USA,2005,0.469,Gini of pre-tax household money income,measured,Census via FRED GINIALLRH https://fred.stlouisfed.org/data/GINIALLRH
+gini,USA,2006,0.47,Gini of pre-tax household money income,measured,Census via FRED GINIALLRH https://fred.stlouisfed.org/data/GINIALLRH
+gini,USA,2007,0.463,Gini of pre-tax household money income,measured,Census via FRED GINIALLRH https://fred.stlouisfed.org/data/GINIALLRH
+gini,USA,2008,0.466,Gini of pre-tax household money income,measured,Census via FRED GINIALLRH https://fred.stlouisfed.org/data/GINIALLRH
+gini,USA,2009,0.468,Gini of pre-tax household money income,measured,Census via FRED GINIALLRH https://fred.stlouisfed.org/data/GINIALLRH
+gini,USA,2010,0.47,Gini of pre-tax household money income,measured,Census via FRED GINIALLRH https://fred.stlouisfed.org/data/GINIALLRH
+gini,USA,2011,0.477,Gini of pre-tax household money income,measured,Census via FRED GINIALLRH https://fred.stlouisfed.org/data/GINIALLRH
+gini,USA,2012,0.477,Gini of pre-tax household money income,measured,Census via FRED GINIALLRH https://fred.stlouisfed.org/data/GINIALLRH
+gini,USA,2013,0.482,Gini of pre-tax household money income,measured,Census via FRED GINIALLRH https://fred.stlouisfed.org/data/GINIALLRH
+gini,USA,2014,0.48,Gini of pre-tax household money income,measured,Census via FRED GINIALLRH https://fred.stlouisfed.org/data/GINIALLRH
+gini,USA,2015,0.479,Gini of pre-tax household money income,measured,Census via FRED GINIALLRH https://fred.stlouisfed.org/data/GINIALLRH
+gini,USA,2016,0.481,Gini of pre-tax household money income,measured,Census via FRED GINIALLRH https://fred.stlouisfed.org/data/GINIALLRH
+gini,USA,2017,0.489,Gini of pre-tax household money income,measured,Census via FRED GINIALLRH https://fred.stlouisfed.org/data/GINIALLRH
+gini,USA,2018,0.486,Gini of pre-tax household money income,measured,Census via FRED GINIALLRH https://fred.stlouisfed.org/data/GINIALLRH
+gini,USA,2019,0.484,Gini of pre-tax household money income,measured,Census via FRED GINIALLRH https://fred.stlouisfed.org/data/GINIALLRH
+gini,USA,2020,0.488,Gini of pre-tax household money income,measured,Census via FRED GINIALLRH https://fred.stlouisfed.org/data/GINIALLRH
+gini,USA,2021,0.494,Gini of pre-tax household money income,measured,Census via FRED GINIALLRH https://fred.stlouisfed.org/data/GINIALLRH
+gini,USA,2022,0.488,Gini of pre-tax household money income,measured,Census via FRED GINIALLRH https://fred.stlouisfed.org/data/GINIALLRH
+gini,USA,2023,0.485,Gini of pre-tax household money income,measured,Census via FRED GINIALLRH https://fred.stlouisfed.org/data/GINIALLRH
+gini,USA,2024,0.489,Gini of pre-tax household money income,measured,Census via FRED GINIALLRH https://fred.stlouisfed.org/data/GINIALLRH
+top1_income_share,USA,2000,0.1734,fraction of pre-tax national income,estimate,World Inequality Database via Our World in Data https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid
+top1_income_share,USA,2001,0.1659,fraction of pre-tax national income,estimate,World Inequality Database via Our World in Data https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid
+top1_income_share,USA,2002,0.161,fraction of pre-tax national income,estimate,World Inequality Database via Our World in Data https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid
+top1_income_share,USA,2003,0.1632,fraction of pre-tax national income,estimate,World Inequality Database via Our World in Data https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid
+top1_income_share,USA,2004,0.1706,fraction of pre-tax national income,estimate,World Inequality Database via Our World in Data https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid
+top1_income_share,USA,2005,0.1806,fraction of pre-tax national income,estimate,World Inequality Database via Our World in Data https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid
+top1_income_share,USA,2006,0.1852,fraction of pre-tax national income,estimate,World Inequality Database via Our World in Data https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid
+top1_income_share,USA,2007,0.1838,fraction of pre-tax national income,estimate,World Inequality Database via Our World in Data https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid
+top1_income_share,USA,2008,0.1793,fraction of pre-tax national income,estimate,World Inequality Database via Our World in Data https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid
+top1_income_share,USA,2009,0.167,fraction of pre-tax national income,estimate,World Inequality Database via Our World in Data https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid
+top1_income_share,USA,2010,0.1789,fraction of pre-tax national income,estimate,World Inequality Database via Our World in Data https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid
+top1_income_share,USA,2011,0.1808,fraction of pre-tax national income,estimate,World Inequality Database via Our World in Data https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid
+top1_income_share,USA,2012,0.1949,fraction of pre-tax national income,estimate,World Inequality Database via Our World in Data https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid
+top1_income_share,USA,2013,0.1846,fraction of pre-tax national income,estimate,World Inequality Database via Our World in Data https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid
+top1_income_share,USA,2014,0.1897,fraction of pre-tax national income,estimate,World Inequality Database via Our World in Data https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid
+top1_income_share,USA,2015,0.1889,fraction of pre-tax national income,estimate,World Inequality Database via Our World in Data https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid
+top1_income_share,USA,2016,0.1866,fraction of pre-tax national income,estimate,World Inequality Database via Our World in Data https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid
+top1_income_share,USA,2017,0.1905,fraction of pre-tax national income,estimate,World Inequality Database via Our World in Data https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid
+top1_income_share,USA,2018,0.1924,fraction of pre-tax national income,estimate,World Inequality Database via Our World in Data https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid
+top1_income_share,USA,2019,0.1904,fraction of pre-tax national income,estimate,World Inequality Database via Our World in Data https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid
+top1_income_share,USA,2020,0.1817,fraction of pre-tax national income,estimate,World Inequality Database via Our World in Data https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid
+top1_income_share,USA,2021,0.1988,fraction of pre-tax national income,estimate,World Inequality Database via Our World in Data https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid
+top1_income_share,USA,2022,0.2073,fraction of pre-tax national income,estimate,World Inequality Database via Our World in Data https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid
+labor_share,USA,2000,0.63715,fraction of GDP; includes self-employed labor income,estimate,Penn World Table 11.0 via FRED LABSHPUSA156NRUG; https://fred.stlouisfed.org/data/LABSHPUSA156NRUG
+labor_share,USA,2010,0.58552,fraction of GDP; includes self-employed labor income,estimate,Penn World Table 11.0 via FRED LABSHPUSA156NRUG; https://fred.stlouisfed.org/data/LABSHPUSA156NRUG
+labor_share,USA,2019,0.59183,fraction of GDP; includes self-employed labor income,estimate,Penn World Table 11.0 via FRED LABSHPUSA156NRUG; https://fred.stlouisfed.org/data/LABSHPUSA156NRUG
+labor_share,USA,2023,0.568,fraction of GDP; includes self-employed labor income,estimate,Penn World Table 11.0 via FRED LABSHPUSA156NRUG; https://fred.stlouisfed.org/data/LABSHPUSA156NRUG
+compensation_share_gdi,USA,2000,0.566,fraction (compensation of employees / gross domestic income),measured,BEA via FRED A4002E1A156NBEA https://fred.stlouisfed.org/data/A4002E1A156NBEA
+compensation_share_gdi,USA,2001,0.565,fraction (compensation of employees / gross domestic income),measured,BEA via FRED A4002E1A156NBEA https://fred.stlouisfed.org/data/A4002E1A156NBEA
+compensation_share_gdi,USA,2002,0.558,fraction (compensation of employees / gross domestic income),measured,BEA via FRED A4002E1A156NBEA https://fred.stlouisfed.org/data/A4002E1A156NBEA
+compensation_share_gdi,USA,2003,0.554,fraction (compensation of employees / gross domestic income),measured,BEA via FRED A4002E1A156NBEA https://fred.stlouisfed.org/data/A4002E1A156NBEA
+compensation_share_gdi,USA,2004,0.55,fraction (compensation of employees / gross domestic income),measured,BEA via FRED A4002E1A156NBEA https://fred.stlouisfed.org/data/A4002E1A156NBEA
+compensation_share_gdi,USA,2005,0.54,fraction (compensation of employees / gross domestic income),measured,BEA via FRED A4002E1A156NBEA https://fred.stlouisfed.org/data/A4002E1A156NBEA
+compensation_share_gdi,USA,2006,0.534,fraction (compensation of employees / gross domestic income),measured,BEA via FRED A4002E1A156NBEA https://fred.stlouisfed.org/data/A4002E1A156NBEA
+compensation_share_gdi,USA,2007,0.546,fraction (compensation of employees / gross domestic income),measured,BEA via FRED A4002E1A156NBEA https://fred.stlouisfed.org/data/A4002E1A156NBEA
+compensation_share_gdi,USA,2008,0.553,fraction (compensation of employees / gross domestic income),measured,BEA via FRED A4002E1A156NBEA https://fred.stlouisfed.org/data/A4002E1A156NBEA
+compensation_share_gdi,USA,2009,0.544,fraction (compensation of employees / gross domestic income),measured,BEA via FRED A4002E1A156NBEA https://fred.stlouisfed.org/data/A4002E1A156NBEA
+compensation_share_gdi,USA,2010,0.53,fraction (compensation of employees / gross domestic income),measured,BEA via FRED A4002E1A156NBEA https://fred.stlouisfed.org/data/A4002E1A156NBEA
+compensation_share_gdi,USA,2011,0.527,fraction (compensation of employees / gross domestic income),measured,BEA via FRED A4002E1A156NBEA https://fred.stlouisfed.org/data/A4002E1A156NBEA
+compensation_share_gdi,USA,2012,0.523,fraction (compensation of employees / gross domestic income),measured,BEA via FRED A4002E1A156NBEA https://fred.stlouisfed.org/data/A4002E1A156NBEA
+compensation_share_gdi,USA,2013,0.523,fraction (compensation of employees / gross domestic income),measured,BEA via FRED A4002E1A156NBEA https://fred.stlouisfed.org/data/A4002E1A156NBEA
+compensation_share_gdi,USA,2014,0.522,fraction (compensation of employees / gross domestic income),measured,BEA via FRED A4002E1A156NBEA https://fred.stlouisfed.org/data/A4002E1A156NBEA
+compensation_share_gdi,USA,2015,0.528,fraction (compensation of employees / gross domestic income),measured,BEA via FRED A4002E1A156NBEA https://fred.stlouisfed.org/data/A4002E1A156NBEA
+compensation_share_gdi,USA,2016,0.532,fraction (compensation of employees / gross domestic income),measured,BEA via FRED A4002E1A156NBEA https://fred.stlouisfed.org/data/A4002E1A156NBEA
+compensation_share_gdi,USA,2017,0.534,fraction (compensation of employees / gross domestic income),measured,BEA via FRED A4002E1A156NBEA https://fred.stlouisfed.org/data/A4002E1A156NBEA
+compensation_share_gdi,USA,2018,0.533,fraction (compensation of employees / gross domestic income),measured,BEA via FRED A4002E1A156NBEA https://fred.stlouisfed.org/data/A4002E1A156NBEA
+compensation_share_gdi,USA,2019,0.533,fraction (compensation of employees / gross domestic income),measured,BEA via FRED A4002E1A156NBEA https://fred.stlouisfed.org/data/A4002E1A156NBEA
+compensation_share_gdi,USA,2020,0.546,fraction (compensation of employees / gross domestic income),measured,BEA via FRED A4002E1A156NBEA https://fred.stlouisfed.org/data/A4002E1A156NBEA
+compensation_share_gdi,USA,2021,0.53,fraction (compensation of employees / gross domestic income),measured,BEA via FRED A4002E1A156NBEA https://fred.stlouisfed.org/data/A4002E1A156NBEA
+compensation_share_gdi,USA,2022,0.517,fraction (compensation of employees / gross domestic income),measured,BEA via FRED A4002E1A156NBEA https://fred.stlouisfed.org/data/A4002E1A156NBEA
+compensation_share_gdi,USA,2023,0.515,fraction (compensation of employees / gross domestic income),measured,BEA via FRED A4002E1A156NBEA https://fred.stlouisfed.org/data/A4002E1A156NBEA
+compensation_share_gdi,USA,2024,0.514,fraction (compensation of employees / gross domestic income),measured,BEA via FRED A4002E1A156NBEA https://fred.stlouisfed.org/data/A4002E1A156NBEA
+household_debt_to_gdp,USA,2000,0.707,fraction (credit to households and nonprofits Q4),measured,BIS via FRED QUSHAM770A https://fred.stlouisfed.org/data/QUSHAM770A
+household_debt_to_gdp,USA,2001,0.746,fraction (credit to households and nonprofits Q4),measured,BIS via FRED QUSHAM770A https://fred.stlouisfed.org/data/QUSHAM770A
+household_debt_to_gdp,USA,2002,0.793,fraction (credit to households and nonprofits Q4),measured,BIS via FRED QUSHAM770A https://fred.stlouisfed.org/data/QUSHAM770A
+household_debt_to_gdp,USA,2003,0.851,fraction (credit to households and nonprofits Q4),measured,BIS via FRED QUSHAM770A https://fred.stlouisfed.org/data/QUSHAM770A
+household_debt_to_gdp,USA,2004,0.891,fraction (credit to households and nonprofits Q4),measured,BIS via FRED QUSHAM770A https://fred.stlouisfed.org/data/QUSHAM770A
+household_debt_to_gdp,USA,2005,0.924,fraction (credit to households and nonprofits Q4),measured,BIS via FRED QUSHAM770A https://fred.stlouisfed.org/data/QUSHAM770A
+household_debt_to_gdp,USA,2006,0.966,fraction (credit to households and nonprofits Q4),measured,BIS via FRED QUSHAM770A https://fred.stlouisfed.org/data/QUSHAM770A
+household_debt_to_gdp,USA,2007,0.984,fraction (credit to households and nonprofits Q4),measured,BIS via FRED QUSHAM770A https://fred.stlouisfed.org/data/QUSHAM770A
+household_debt_to_gdp,USA,2008,0.959,fraction (credit to households and nonprofits Q4),measured,BIS via FRED QUSHAM770A https://fred.stlouisfed.org/data/QUSHAM770A
+household_debt_to_gdp,USA,2009,0.967,fraction (credit to households and nonprofits Q4),measured,BIS via FRED QUSHAM770A https://fred.stlouisfed.org/data/QUSHAM770A
+household_debt_to_gdp,USA,2010,0.915,fraction (credit to households and nonprofits Q4),measured,BIS via FRED QUSHAM770A https://fred.stlouisfed.org/data/QUSHAM770A
+household_debt_to_gdp,USA,2011,0.876,fraction (credit to households and nonprofits Q4),measured,BIS via FRED QUSHAM770A https://fred.stlouisfed.org/data/QUSHAM770A
+household_debt_to_gdp,USA,2012,0.825,fraction (credit to households and nonprofits Q4),measured,BIS via FRED QUSHAM770A https://fred.stlouisfed.org/data/QUSHAM770A
+household_debt_to_gdp,USA,2013,0.806,fraction (credit to households and nonprofits Q4),measured,BIS via FRED QUSHAM770A https://fred.stlouisfed.org/data/QUSHAM770A
+household_debt_to_gdp,USA,2014,0.778,fraction (credit to households and nonprofits Q4),measured,BIS via FRED QUSHAM770A https://fred.stlouisfed.org/data/QUSHAM770A
+household_debt_to_gdp,USA,2015,0.762,fraction (credit to households and nonprofits Q4),measured,BIS via FRED QUSHAM770A https://fred.stlouisfed.org/data/QUSHAM770A
+household_debt_to_gdp,USA,2016,0.763,fraction (credit to households and nonprofits Q4),measured,BIS via FRED QUSHAM770A https://fred.stlouisfed.org/data/QUSHAM770A
+household_debt_to_gdp,USA,2017,0.757,fraction (credit to households and nonprofits Q4),measured,BIS via FRED QUSHAM770A https://fred.stlouisfed.org/data/QUSHAM770A
+household_debt_to_gdp,USA,2018,0.742,fraction (credit to households and nonprofits Q4),measured,BIS via FRED QUSHAM770A https://fred.stlouisfed.org/data/QUSHAM770A
+household_debt_to_gdp,USA,2019,0.738,fraction (credit to households and nonprofits Q4),measured,BIS via FRED QUSHAM770A https://fred.stlouisfed.org/data/QUSHAM770A
+household_debt_to_gdp,USA,2020,0.765,fraction (credit to households and nonprofits Q4),measured,BIS via FRED QUSHAM770A https://fred.stlouisfed.org/data/QUSHAM770A
+household_debt_to_gdp,USA,2021,0.753,fraction (credit to households and nonprofits Q4),measured,BIS via FRED QUSHAM770A https://fred.stlouisfed.org/data/QUSHAM770A
+household_debt_to_gdp,USA,2022,0.737,fraction (credit to households and nonprofits Q4),measured,BIS via FRED QUSHAM770A https://fred.stlouisfed.org/data/QUSHAM770A
+household_debt_to_gdp,USA,2023,0.709,fraction (credit to households and nonprofits Q4),measured,BIS via FRED QUSHAM770A https://fred.stlouisfed.org/data/QUSHAM770A
+household_debt_to_gdp,USA,2024,0.689,fraction (credit to households and nonprofits Q4),measured,BIS via FRED QUSHAM770A https://fred.stlouisfed.org/data/QUSHAM770A
+real_gdp,EUZ,2007,9803.9,billion chained 2010 EUR,measured,sum of quarters; Eurostat EA19 via FRED CLVMNACSCAB1GQEA19 https://fred.stlouisfed.org/data/CLVMNACSCAB1GQEA19
+real_gdp,EUZ,2008,9832.9,billion chained 2010 EUR,measured,sum of quarters; Eurostat EA19 via FRED CLVMNACSCAB1GQEA19 https://fred.stlouisfed.org/data/CLVMNACSCAB1GQEA19
+real_gdp,EUZ,2009,9399.2,billion chained 2010 EUR,measured,sum of quarters; Eurostat EA19 via FRED CLVMNACSCAB1GQEA19 https://fred.stlouisfed.org/data/CLVMNACSCAB1GQEA19
+real_gdp,EUZ,2010,9587.8,billion chained 2010 EUR,measured,sum of quarters; Eurostat EA19 via FRED CLVMNACSCAB1GQEA19 https://fred.stlouisfed.org/data/CLVMNACSCAB1GQEA19
+real_gdp,EUZ,2011,9760,billion chained 2010 EUR,measured,sum of quarters; Eurostat EA19 via FRED CLVMNACSCAB1GQEA19 https://fred.stlouisfed.org/data/CLVMNACSCAB1GQEA19
+real_gdp,EUZ,2012,9675.5,billion chained 2010 EUR,measured,sum of quarters; Eurostat EA19 via FRED CLVMNACSCAB1GQEA19 https://fred.stlouisfed.org/data/CLVMNACSCAB1GQEA19
+real_gdp,EUZ,2013,9669,billion chained 2010 EUR,measured,sum of quarters; Eurostat EA19 via FRED CLVMNACSCAB1GQEA19 https://fred.stlouisfed.org/data/CLVMNACSCAB1GQEA19
+real_gdp,EUZ,2014,9811.7,billion chained 2010 EUR,measured,sum of quarters; Eurostat EA19 via FRED CLVMNACSCAB1GQEA19 https://fred.stlouisfed.org/data/CLVMNACSCAB1GQEA19
+real_gdp,GRC,2007,415.723,billion 2021 USD at constant national prices,measured,Penn World Table via FRED RGDPNAGRA666NRUG https://fred.stlouisfed.org/data/RGDPNAGRA666NRUG
+real_gdp,GRC,2008,415.962,billion 2021 USD at constant national prices,measured,Penn World Table via FRED RGDPNAGRA666NRUG https://fred.stlouisfed.org/data/RGDPNAGRA666NRUG
+real_gdp,GRC,2009,398.828,billion 2021 USD at constant national prices,measured,Penn World Table via FRED RGDPNAGRA666NRUG https://fred.stlouisfed.org/data/RGDPNAGRA666NRUG
+real_gdp,GRC,2010,376.12,billion 2021 USD at constant national prices,measured,Penn World Table via FRED RGDPNAGRA666NRUG https://fred.stlouisfed.org/data/RGDPNAGRA666NRUG
+real_gdp,GRC,2011,338.971,billion 2021 USD at constant national prices,measured,Penn World Table via FRED RGDPNAGRA666NRUG https://fred.stlouisfed.org/data/RGDPNAGRA666NRUG
+real_gdp,GRC,2012,310.731,billion 2021 USD at constant national prices,measured,Penn World Table via FRED RGDPNAGRA666NRUG https://fred.stlouisfed.org/data/RGDPNAGRA666NRUG
+real_gdp,GRC,2013,303.671,billion 2021 USD at constant national prices,measured,Penn World Table via FRED RGDPNAGRA666NRUG https://fred.stlouisfed.org/data/RGDPNAGRA666NRUG
+real_gdp,GRC,2014,306.076,billion 2021 USD at constant national prices,measured,Penn World Table via FRED RGDPNAGRA666NRUG https://fred.stlouisfed.org/data/RGDPNAGRA666NRUG
+real_gdp,ISL,2007,17.299,billion 2021 USD at constant national prices,measured,Penn World Table via FRED RGDPNAISA666NRUG https://fred.stlouisfed.org/data/RGDPNAISA666NRUG
+real_gdp,ISL,2008,17.681,billion 2021 USD at constant national prices,measured,Penn World Table via FRED RGDPNAISA666NRUG https://fred.stlouisfed.org/data/RGDPNAISA666NRUG
+real_gdp,ISL,2009,16.326,billion 2021 USD at constant national prices,measured,Penn World Table via FRED RGDPNAISA666NRUG https://fred.stlouisfed.org/data/RGDPNAISA666NRUG
+real_gdp,ISL,2010,15.864,billion 2021 USD at constant national prices,measured,Penn World Table via FRED RGDPNAISA666NRUG https://fred.stlouisfed.org/data/RGDPNAISA666NRUG
+real_gdp,ISL,2011,16.157,billion 2021 USD at constant national prices,measured,Penn World Table via FRED RGDPNAISA666NRUG https://fred.stlouisfed.org/data/RGDPNAISA666NRUG
+real_gdp,ISL,2012,16.328,billion 2021 USD at constant national prices,measured,Penn World Table via FRED RGDPNAISA666NRUG https://fred.stlouisfed.org/data/RGDPNAISA666NRUG
+real_gdp,ISL,2013,17.072,billion 2021 USD at constant national prices,measured,Penn World Table via FRED RGDPNAISA666NRUG https://fred.stlouisfed.org/data/RGDPNAISA666NRUG
+real_gdp,ISL,2014,17.36,billion 2021 USD at constant national prices,measured,Penn World Table via FRED RGDPNAISA666NRUG https://fred.stlouisfed.org/data/RGDPNAISA666NRUG
+real_gdp,GBR,2007,2955.805,billion 2021 USD at constant national prices,measured,Penn World Table via FRED RGDPNAGBA666NRUG https://fred.stlouisfed.org/data/RGDPNAGBA666NRUG
+real_gdp,GBR,2008,2948.451,billion 2021 USD at constant national prices,measured,Penn World Table via FRED RGDPNAGBA666NRUG https://fred.stlouisfed.org/data/RGDPNAGBA666NRUG
+real_gdp,GBR,2009,2812.216,billion 2021 USD at constant national prices,measured,Penn World Table via FRED RGDPNAGBA666NRUG https://fred.stlouisfed.org/data/RGDPNAGBA666NRUG
+real_gdp,GBR,2010,2875.022,billion 2021 USD at constant national prices,measured,Penn World Table via FRED RGDPNAGBA666NRUG https://fred.stlouisfed.org/data/RGDPNAGBA666NRUG
+real_gdp,GBR,2011,2907.75,billion 2021 USD at constant national prices,measured,Penn World Table via FRED RGDPNAGBA666NRUG https://fred.stlouisfed.org/data/RGDPNAGBA666NRUG
+real_gdp,GBR,2012,2951.628,billion 2021 USD at constant national prices,measured,Penn World Table via FRED RGDPNAGBA666NRUG https://fred.stlouisfed.org/data/RGDPNAGBA666NRUG
+real_gdp,GBR,2013,3004.755,billion 2021 USD at constant national prices,measured,Penn World Table via FRED RGDPNAGBA666NRUG https://fred.stlouisfed.org/data/RGDPNAGBA666NRUG
+real_gdp,GBR,2014,3100.746,billion 2021 USD at constant national prices,measured,Penn World Table via FRED RGDPNAGBA666NRUG https://fred.stlouisfed.org/data/RGDPNAGBA666NRUG
+unemployment,EUZ,2007,0.07633,fraction of labor force,measured,OECD via FRED LRHUTTTTEZA156S https://fred.stlouisfed.org/data/LRHUTTTTEZA156S
+unemployment,EUZ,2008,0.07692,fraction of labor force,measured,OECD via FRED LRHUTTTTEZA156S https://fred.stlouisfed.org/data/LRHUTTTTEZA156S
+unemployment,EUZ,2009,0.09658,fraction of labor force,measured,OECD via FRED LRHUTTTTEZA156S https://fred.stlouisfed.org/data/LRHUTTTTEZA156S
+unemployment,EUZ,2010,0.10283,fraction of labor force,measured,OECD via FRED LRHUTTTTEZA156S https://fred.stlouisfed.org/data/LRHUTTTTEZA156S
+unemployment,EUZ,2011,0.10292,fraction of labor force,measured,OECD via FRED LRHUTTTTEZA156S https://fred.stlouisfed.org/data/LRHUTTTTEZA156S
+unemployment,EUZ,2012,0.115,fraction of labor force,measured,OECD via FRED LRHUTTTTEZA156S https://fred.stlouisfed.org/data/LRHUTTTTEZA156S
+unemployment,EUZ,2013,0.12158,fraction of labor force,measured,OECD via FRED LRHUTTTTEZA156S https://fred.stlouisfed.org/data/LRHUTTTTEZA156S
+unemployment,EUZ,2014,0.11733,fraction of labor force,measured,OECD via FRED LRHUTTTTEZA156S https://fred.stlouisfed.org/data/LRHUTTTTEZA156S
+unemployment,GRC,2007,0.08417,fraction of labor force,measured,OECD via FRED LRHUTTTTGRA156S https://fred.stlouisfed.org/data/LRHUTTTTGRA156S
+unemployment,GRC,2008,0.07767,fraction of labor force,measured,OECD via FRED LRHUTTTTGRA156S https://fred.stlouisfed.org/data/LRHUTTTTGRA156S
+unemployment,GRC,2009,0.0975,fraction of labor force,measured,OECD via FRED LRHUTTTTGRA156S https://fred.stlouisfed.org/data/LRHUTTTTGRA156S
+unemployment,GRC,2010,0.12958,fraction of labor force,measured,OECD via FRED LRHUTTTTGRA156S https://fred.stlouisfed.org/data/LRHUTTTTGRA156S
+unemployment,GRC,2011,0.18092,fraction of labor force,measured,OECD via FRED LRHUTTTTGRA156S https://fred.stlouisfed.org/data/LRHUTTTTGRA156S
+unemployment,GRC,2012,0.24808,fraction of labor force,measured,OECD via FRED LRHUTTTTGRA156S https://fred.stlouisfed.org/data/LRHUTTTTGRA156S
+unemployment,GRC,2013,0.27825,fraction of labor force,measured,OECD via FRED LRHUTTTTGRA156S https://fred.stlouisfed.org/data/LRHUTTTTGRA156S
+unemployment,GRC,2014,0.2665,fraction of labor force,measured,OECD via FRED LRHUTTTTGRA156S https://fred.stlouisfed.org/data/LRHUTTTTGRA156S
+unemployment,ISL,2007,0.02492,fraction of labor force,measured,OECD via FRED LRHUTTTTISA156S https://fred.stlouisfed.org/data/LRHUTTTTISA156S
+unemployment,ISL,2008,0.034,fraction of labor force,measured,OECD via FRED LRHUTTTTISA156S https://fred.stlouisfed.org/data/LRHUTTTTISA156S
+unemployment,ISL,2009,0.08292,fraction of labor force,measured,OECD via FRED LRHUTTTTISA156S https://fred.stlouisfed.org/data/LRHUTTTTISA156S
+unemployment,ISL,2010,0.08667,fraction of labor force,measured,OECD via FRED LRHUTTTTISA156S https://fred.stlouisfed.org/data/LRHUTTTTISA156S
+unemployment,ISL,2011,0.07967,fraction of labor force,measured,OECD via FRED LRHUTTTTISA156S https://fred.stlouisfed.org/data/LRHUTTTTISA156S
+unemployment,ISL,2012,0.0685,fraction of labor force,measured,OECD via FRED LRHUTTTTISA156S https://fred.stlouisfed.org/data/LRHUTTTTISA156S
+unemployment,ISL,2013,0.06108,fraction of labor force,measured,OECD via FRED LRHUTTTTISA156S https://fred.stlouisfed.org/data/LRHUTTTTISA156S
+unemployment,ISL,2014,0.05525,fraction of labor force,measured,OECD via FRED LRHUTTTTISA156S https://fred.stlouisfed.org/data/LRHUTTTTISA156S
+unemployment,GBR,2007,0.05325,fraction of labor force,measured,OECD via FRED LRHUTTTTGBA156S https://fred.stlouisfed.org/data/LRHUTTTTGBA156S
+unemployment,GBR,2008,0.057,fraction of labor force,measured,OECD via FRED LRHUTTTTGBA156S https://fred.stlouisfed.org/data/LRHUTTTTGBA156S
+unemployment,GBR,2009,0.07625,fraction of labor force,measured,OECD via FRED LRHUTTTTGBA156S https://fred.stlouisfed.org/data/LRHUTTTTGBA156S
+unemployment,GBR,2010,0.07875,fraction of labor force,measured,OECD via FRED LRHUTTTTGBA156S https://fred.stlouisfed.org/data/LRHUTTTTGBA156S
+unemployment,GBR,2011,0.08125,fraction of labor force,measured,OECD via FRED LRHUTTTTGBA156S https://fred.stlouisfed.org/data/LRHUTTTTGBA156S
+unemployment,GBR,2012,0.07975,fraction of labor force,measured,OECD via FRED LRHUTTTTGBA156S https://fred.stlouisfed.org/data/LRHUTTTTGBA156S
+unemployment,GBR,2013,0.076,fraction of labor force,measured,OECD via FRED LRHUTTTTGBA156S https://fred.stlouisfed.org/data/LRHUTTTTGBA156S
+unemployment,GBR,2014,0.06175,fraction of labor force,measured,OECD via FRED LRHUTTTTGBA156S https://fred.stlouisfed.org/data/LRHUTTTTGBA156S
+debt_to_gdp,EUZ,2007,0.658,fraction (general government gross debt),measured,IMF WEO DataMapper GGXWDG_NGDP https://www.imf.org/external/datamapper/GGXWDG_NGDP
+debt_to_gdp,EUZ,2008,0.694,fraction (general government gross debt),measured,IMF WEO DataMapper GGXWDG_NGDP https://www.imf.org/external/datamapper/GGXWDG_NGDP
+debt_to_gdp,EUZ,2009,0.798,fraction (general government gross debt),measured,IMF WEO DataMapper GGXWDG_NGDP https://www.imf.org/external/datamapper/GGXWDG_NGDP
+debt_to_gdp,EUZ,2010,0.852,fraction (general government gross debt),measured,IMF WEO DataMapper GGXWDG_NGDP https://www.imf.org/external/datamapper/GGXWDG_NGDP
+debt_to_gdp,EUZ,2011,0.87,fraction (general government gross debt),measured,IMF WEO DataMapper GGXWDG_NGDP https://www.imf.org/external/datamapper/GGXWDG_NGDP
+debt_to_gdp,EUZ,2012,0.904,fraction (general government gross debt),measured,IMF WEO DataMapper GGXWDG_NGDP https://www.imf.org/external/datamapper/GGXWDG_NGDP
+debt_to_gdp,EUZ,2013,0.924,fraction (general government gross debt),measured,IMF WEO DataMapper GGXWDG_NGDP https://www.imf.org/external/datamapper/GGXWDG_NGDP
+debt_to_gdp,EUZ,2014,0.926,fraction (general government gross debt),measured,IMF WEO DataMapper GGXWDG_NGDP https://www.imf.org/external/datamapper/GGXWDG_NGDP
+debt_to_gdp,GRC,2007,1.046,fraction (general government gross debt),measured,IMF WEO DataMapper GGXWDG_NGDP https://www.imf.org/external/datamapper/GGXWDG_NGDP
+debt_to_gdp,GRC,2008,1.109,fraction (general government gross debt),measured,IMF WEO DataMapper GGXWDG_NGDP https://www.imf.org/external/datamapper/GGXWDG_NGDP
+debt_to_gdp,GRC,2009,1.285,fraction (general government gross debt),measured,IMF WEO DataMapper GGXWDG_NGDP https://www.imf.org/external/datamapper/GGXWDG_NGDP
+debt_to_gdp,GRC,2010,1.478,fraction (general government gross debt),measured,IMF WEO DataMapper GGXWDG_NGDP https://www.imf.org/external/datamapper/GGXWDG_NGDP
+debt_to_gdp,GRC,2011,1.751,fraction (general government gross debt),measured,IMF WEO DataMapper GGXWDG_NGDP https://www.imf.org/external/datamapper/GGXWDG_NGDP
+debt_to_gdp,GRC,2012,1.643,fraction (general government gross debt),measured,IMF WEO DataMapper GGXWDG_NGDP https://www.imf.org/external/datamapper/GGXWDG_NGDP
+debt_to_gdp,GRC,2013,1.805,fraction (general government gross debt),measured,IMF WEO DataMapper GGXWDG_NGDP https://www.imf.org/external/datamapper/GGXWDG_NGDP
+debt_to_gdp,GRC,2014,1.828,fraction (general government gross debt),measured,IMF WEO DataMapper GGXWDG_NGDP https://www.imf.org/external/datamapper/GGXWDG_NGDP
+debt_to_gdp,ISL,2007,0.674,fraction (general government gross debt),measured,IMF WEO DataMapper GGXWDG_NGDP https://www.imf.org/external/datamapper/GGXWDG_NGDP
+debt_to_gdp,ISL,2008,1.093,fraction (general government gross debt),measured,IMF WEO DataMapper GGXWDG_NGDP https://www.imf.org/external/datamapper/GGXWDG_NGDP
+debt_to_gdp,ISL,2009,1.282,fraction (general government gross debt),measured,IMF WEO DataMapper GGXWDG_NGDP https://www.imf.org/external/datamapper/GGXWDG_NGDP
+debt_to_gdp,ISL,2010,1.315,fraction (general government gross debt),measured,IMF WEO DataMapper GGXWDG_NGDP https://www.imf.org/external/datamapper/GGXWDG_NGDP
+debt_to_gdp,ISL,2011,1.366,fraction (general government gross debt),measured,IMF WEO DataMapper GGXWDG_NGDP https://www.imf.org/external/datamapper/GGXWDG_NGDP
+debt_to_gdp,ISL,2012,1.322,fraction (general government gross debt),measured,IMF WEO DataMapper GGXWDG_NGDP https://www.imf.org/external/datamapper/GGXWDG_NGDP
+debt_to_gdp,ISL,2013,1.211,fraction (general government gross debt),measured,IMF WEO DataMapper GGXWDG_NGDP https://www.imf.org/external/datamapper/GGXWDG_NGDP
+debt_to_gdp,ISL,2014,1.141,fraction (general government gross debt),measured,IMF WEO DataMapper GGXWDG_NGDP https://www.imf.org/external/datamapper/GGXWDG_NGDP
+debt_to_gdp,GBR,2007,0.431,fraction (general government gross debt),measured,IMF WEO DataMapper GGXWDG_NGDP https://www.imf.org/external/datamapper/GGXWDG_NGDP
+debt_to_gdp,GBR,2008,0.507,fraction (general government gross debt),measured,IMF WEO DataMapper GGXWDG_NGDP https://www.imf.org/external/datamapper/GGXWDG_NGDP
+debt_to_gdp,GBR,2009,0.646,fraction (general government gross debt),measured,IMF WEO DataMapper GGXWDG_NGDP https://www.imf.org/external/datamapper/GGXWDG_NGDP
+debt_to_gdp,GBR,2010,0.755,fraction (general government gross debt),measured,IMF WEO DataMapper GGXWDG_NGDP https://www.imf.org/external/datamapper/GGXWDG_NGDP
+debt_to_gdp,GBR,2011,0.81,fraction (general government gross debt),measured,IMF WEO DataMapper GGXWDG_NGDP https://www.imf.org/external/datamapper/GGXWDG_NGDP
+debt_to_gdp,GBR,2012,0.84,fraction (general government gross debt),measured,IMF WEO DataMapper GGXWDG_NGDP https://www.imf.org/external/datamapper/GGXWDG_NGDP
+debt_to_gdp,GBR,2013,0.848,fraction (general government gross debt),measured,IMF WEO DataMapper GGXWDG_NGDP https://www.imf.org/external/datamapper/GGXWDG_NGDP
+debt_to_gdp,GBR,2014,0.864,fraction (general government gross debt),measured,IMF WEO DataMapper GGXWDG_NGDP https://www.imf.org/external/datamapper/GGXWDG_NGDP

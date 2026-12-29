@@ -1,0 +1,62 @@
+series,country,year,value,unit,quality,source
+disaster_loss,USA,1985,23.2,billion 2026 USD per year; 1980s average,estimate,computed from cumulative totals at https://www.climatecentral.org/billion-dollar-disasters
+disaster_loss,USA,1995,35.0,billion 2026 USD per year; 1990s average,estimate,computed from cumulative totals at https://www.climatecentral.org/billion-dollar-disasters
+disaster_loss,USA,2005,64.5,billion 2026 USD per year; 2000s average,estimate,computed from cumulative totals at https://www.climatecentral.org/billion-dollar-disasters
+disaster_loss,USA,2015,104.3,billion 2026 USD per year; 2010s average,estimate,computed from cumulative totals at https://www.climatecentral.org/billion-dollar-disasters
+disaster_loss,USA,2023,154.7,billion 2026 USD per year; 2021 to 2025 average,estimate,computed from cumulative totals at https://www.climatecentral.org/billion-dollar-disasters
+disaster_loss,USA,2025,118.5,billion 2026 USD per year; single year,estimate,computed from cumulative totals at https://www.climatecentral.org/billion-dollar-disasters
+disaster_loss_to_gdp,USA,2023,0.0048,fraction of 2026 GDP; 2021 to 2025 average loss,estimate,computed: https://www.climatecentral.org/billion-dollar-disasters over sum of state GDP
+disaster_events,USA,2025,23,billion-dollar events,measured,Climate Central (search excerpt) https://www.climatecentral.org/report/us-billion-dollar-weather-and-climate-disasters-2025
+insurance_price_effect_on_house_price_top_risk,USA,2024,-0.11,fraction; most exposed zip codes; reinsurance shock,estimate,Keys and Mulder via Penn IUR (search excerpt) https://penniur.upenn.edu/publications/benjamin-keys-on-property-insurance-and-disaster-risk
+insurance_premium_per_sd_risk,USA,2018,250,USD per year per standard deviation of disaster risk,estimate,Keys and Mulder NBER Reporter 2025 no 2 (search excerpt)
+insurance_premium_per_sd_risk,USA,2024,425,USD per year per standard deviation of disaster risk; the paper abstract says 500 rise,estimate,Keys and Mulder NBER Reporter 2025 no 2 (search excerpt)
+insurance_nonrenewal_rate,USA,2023,0.0106,fraction of policies,measured,Resources for the Future issue brief (search excerpt)
+prob_recession_start,USA,2020,0.162,per year; 1945 to 2020 average,estimate,computed: 12 months over 64 month expansion plus 10 month recession; NBER dates in docs/research/policy_effects.md
+prob_global_oil_shock,USA,2026,0.093,per year; supply loss of 4% of world output or more,estimate,own count: 1973 1979 1980 1990 and 2026 in 54 years; not a published probability
+effect_oil_shock_15pct_growth,USA,2026,-0.3,points of annualized real GDP growth; one quarter closure of Hormuz,estimate,Dallas Fed https://www.dallasfed.org/research/economics/2026/0623
+effect_oil_shock_15pct_growth,USA,1980,-5.6,points of annualized real GDP growth; same shock in the 1980 economy,estimate,Dallas Fed https://www.dallasfed.org/research/economics/2026/0623
+effect_oil_shock_inflation,USA,2026,0.006,change in Q4 to Q4 headline inflation; one quarter closure,estimate,Dallas Fed April 2026 (search excerpt) https://www.dallasfed.org/research/economics/2026/0417
+effect_oil_shock_inflation_three_quarters,USA,2026,0.011,headline inflation Q4 to Q4; three quarter closure; excerpt unclear if level or change,estimate,Dallas Fed April 2026 (search excerpt) https://www.dallasfed.org/research/economics/2026/0417
+prob_pandemic_covid_scale,USA,2021,0.02,per year,estimate,Marani et al 2021 PNAS (search excerpt) https://pmc.ncbi.nlm.nih.gov/articles/PMC8536331
+prob_pandemic_covid_scale_high,USA,2050,0.06,per year; up to threefold rise in coming decades,projection,Marani et al 2021 PNAS (search excerpt) https://pmc.ncbi.nlm.nih.gov/articles/PMC8536331
+prob_pandemic_1918_scale_low,USA,2021,0.003,per year,estimate,Marani et al 2021 PNAS (search excerpt) https://pmc.ncbi.nlm.nih.gov/articles/PMC8536331
+prob_pandemic_1918_scale_high,USA,2021,0.019,per year,estimate,Marani et al 2021 PNAS (search excerpt) https://pmc.ncbi.nlm.nih.gov/articles/PMC8536331
+effect_taiwan_war_us_gdp,USA,2026,-0.066,fraction of GDP in year 1,projection,Bloomberg Economics February 2026 https://www.insurancejournal.com/news/international/2026/02/12/857770.htm
+effect_taiwan_war_world_gdp,USA,2026,-0.096,fraction of GDP in year 1,projection,Bloomberg Economics February 2026 https://www.insurancejournal.com/news/international/2026/02/12/857770.htm
+effect_taiwan_blockade_us_gdp,USA,2026,-0.032,fraction of GDP in year 1,projection,Bloomberg Economics February 2026 https://www.insurancejournal.com/news/international/2026/02/12/857770.htm
+effect_taiwan_blockade_world_gdp,USA,2026,-0.053,fraction of GDP in year 1,projection,Bloomberg Economics February 2026 https://www.insurancejournal.com/news/international/2026/02/12/857770.htm
+effect_taiwan_tension_us_gdp,USA,2026,-0.002,fraction of GDP in year 1,projection,Bloomberg Economics February 2026 https://www.insurancejournal.com/news/international/2026/02/12/857770.htm
+effect_taiwan_tension_world_gdp,USA,2026,-0.002,fraction of GDP in year 1,projection,Bloomberg Economics February 2026 https://www.insurancejournal.com/news/international/2026/02/12/857770.htm
+effect_taiwan_loss_leading_chips,USA,2026,-0.62,fraction of world supply,projection,Bloomberg Economics February 2026 https://www.insurancejournal.com/news/international/2026/02/12/857770.htm
+effect_taiwan_loss_older_chips,USA,2026,-0.31,fraction of world supply,projection,Bloomberg Economics February 2026 https://www.insurancejournal.com/news/international/2026/02/12/857770.htm
+prob_systemic_cyberattack_high,USA,2023,0.04,implied probability; expected loss 140bn over scenario loss 3500bn; read as per year,estimate,computed from Lloyds 2023 (search excerpt) https://www.lloyds.com/about-lloyds/media-centre/press-releases/lloyds-systemic-risk-scenario-reveals-global-economy-exposed-to-3.5trn-from-major-cyber-attack
+prob_systemic_cyberattack_low,USA,2023,0.008,per year if the implied 0.04 covers five years,estimate,computed from Lloyds 2023 (search excerpt) https://www.lloyds.com/about-lloyds/media-centre/press-releases/lloyds-systemic-risk-scenario-reveals-global-economy-exposed-to-3.5trn-from-major-cyber-attack
+effect_cyberattack_us_loss,USA,2023,1100,billion USD over five years,projection,computed from Lloyds 2023 (search excerpt) https://www.lloyds.com/about-lloyds/media-centre/press-releases/lloyds-systemic-risk-scenario-reveals-global-economy-exposed-to-3.5trn-from-major-cyber-attack
+effect_cyberattack_us_gdp,USA,2026,-0.0068,fraction of GDP per year for five years; 220bn over 2026 GDP,projection,computed from Lloyds 2023 (search excerpt) https://www.lloyds.com/about-lloyds/media-centre/press-releases/lloyds-systemic-risk-scenario-reveals-global-economy-exposed-to-3.5trn-from-major-cyber-attack
+effect_financial_crisis_cumulative_loss,USA,2015,-0.2,fraction of one year of output; summed over the recession and recovery,estimate,Jorda Schularick and Taylor The Great Mortgaging (search excerpt); baseline of the comparison not seen
+effect_public_rd_return_low,USA,2024,1.4,gross social return as fraction; nondefense,estimate,Fieldhouse and Mertens AER (search excerpt) https://www.aeaweb.org/doi/10.1257/aer.20231684
+effect_public_rd_return_high,USA,2024,2.1,gross social return as fraction; nondefense,estimate,Fieldhouse and Mertens AER (search excerpt) https://www.aeaweb.org/doi/10.1257/aer.20231684
+effect_public_rd_lag,USA,2024,8,years before TFP rises clearly,estimate,Dallas Fed https://www.dallasfed.org/research/economics/2024/0213
+rd_to_gdp,USA,2022,0.0343,fraction of GDP,measured,NCSES (search excerpt) https://ncses.nsf.gov/pubs/nsf25335
+federal_rd_to_gdp,USA,2024,0.0063,fraction of GDP,estimate,NCSES (search excerpt) https://ncses.nsf.gov/pubs/nsf25334
+top1_net_worth_share,USA,1990,0.224,fraction; Q3,measured,Fed Distributional Financial Accounts via FRED WFRBST01134 (search excerpt)
+top1_net_worth_share,USA,2026,0.325,fraction; Q2,measured,Fed Distributional Financial Accounts via FRED WFRBST01134 (search excerpt)
+bottom50_net_worth_share,USA,2026,0.023,fraction; Q2,measured,Fed Distributional Financial Accounts via 24/7 Wall St (search excerpt)
+top1_equity_to_bottom50_equity,USA,2026,87.9,ratio; Q2,measured,Fed Distributional Financial Accounts via 24/7 Wall St (search excerpt)
+overdose_deaths,USA,2024,81313,deaths; provisional,measured,CDC NCHS (search excerpt) https://cdc.gov/nchs/pressroom/releases/20260513.html
+overdose_deaths,USA,2025,69391,deaths; final count,measured,CDC NCHS via Psychiatric Times (search excerpt)
+effect_learning_loss_lifetime_earnings,USA,2025,-0.08,fraction; current pupils against 2013 achievement,projection,Hanushek Hoover September 2025 (search excerpt) https://www.hoover.org/research/pandemic-perspective-us-learning-losses-twenty-first-century
+effect_learning_loss_gdp,USA,2025,-0.06,fraction of annual GDP averaged over the rest of the century,projection,Hanushek Hoover September 2025 (search excerpt) https://www.hoover.org/research/pandemic-perspective-us-learning-losses-twenty-first-century
+effect_police_on_murder_elasticity,USA,2018,-0.67,elasticity; standard error 0.47,estimate,Chalfin and McCrary (search excerpt) https://eml.berkeley.edu/~jmccrary/chalfin_mccrary2015.pdf
+effect_police_officer_homicides_low,USA,2022,-0.06,homicides per added officer,estimate,Chalfin Hansen Weisburst and Williams (search excerpt)
+effect_police_officer_homicides_high,USA,2022,-0.1,homicides per added officer,estimate,Chalfin Hansen Weisburst and Williams (search excerpt)
+data_center_share_electricity_low,USA,2030,0.09,fraction of US electricity,projection,EPRI February 2026 (search excerpt)
+data_center_share_electricity_central,USA,2030,0.118,fraction of US electricity,projection,LBNL June 2026 (search excerpt)
+data_center_share_electricity_high,USA,2030,0.17,fraction of US electricity,projection,EPRI February 2026 (search excerpt)
+states_with_data_center_moratorium,USA,2026,6,states with an active pause on permits or tax breaks; 2 December,measured,Ballotpedia https://news.ballotpedia.org/2026/12/03/five-states-have-active-moratoriums-on-data-center-permitting-or-tax-incentives/
+local_data_center_moratoria,USA,2026,100,adopted; more than this by mid year,estimate,DLA Piper July 2026 (search excerpt)
+effect_ai_on_gdp_growth_cbo,USA,2026,0.001,added to annual growth,projection,CBO February 2026 via KfW (search excerpt)
+effect_ai_on_gdp_growth_dallas_fed,USA,2026,0.003,added to annual growth,projection,Dallas Fed via KfW (search excerpt)
+effect_ai_on_tfp_growth_acemoglu,USA,2024,0.00064,added to annual growth,projection,Acemoglu 2024 via KfW (search excerpt)
+defense_authorization,USA,2027,1140,billion USD; authorization not appropriation,measured,compromise NDAA December 2026 (search excerpt) https://thedefensepost.com/2026/12/09/us-defense-bill-iran-limits/
+infrastructure_gap,USA,2024,3700,billion USD over 2024 to 2033,projection,ASCE 2025 report card (search excerpt)

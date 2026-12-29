@@ -1,0 +1,444 @@
+series,country,year,value,unit,quality,source
+housing_starts,USA,2000,1568.6,thousand units,measured,Census via FRED HOUSTNSA sum of months; https://fred.stlouisfed.org/data/HOUSTNSA
+housing_starts,USA,2001,1602.9,thousand units,measured,Census via FRED HOUSTNSA sum of months; https://fred.stlouisfed.org/data/HOUSTNSA
+housing_starts,USA,2002,1705.0,thousand units,measured,Census via FRED HOUSTNSA sum of months; https://fred.stlouisfed.org/data/HOUSTNSA
+housing_starts,USA,2003,1847.7,thousand units,measured,Census via FRED HOUSTNSA sum of months; https://fred.stlouisfed.org/data/HOUSTNSA
+housing_starts,USA,2004,1955.6,thousand units,measured,Census via FRED HOUSTNSA sum of months; https://fred.stlouisfed.org/data/HOUSTNSA
+housing_starts,USA,2005,2068.1,thousand units,measured,Census via FRED HOUSTNSA sum of months; https://fred.stlouisfed.org/data/HOUSTNSA
+housing_starts,USA,2006,1800.9,thousand units,measured,Census via FRED HOUSTNSA sum of months; https://fred.stlouisfed.org/data/HOUSTNSA
+housing_starts,USA,2007,1355.1,thousand units,measured,Census via FRED HOUSTNSA sum of months; https://fred.stlouisfed.org/data/HOUSTNSA
+housing_starts,USA,2008,905.5,thousand units,measured,Census via FRED HOUSTNSA sum of months; https://fred.stlouisfed.org/data/HOUSTNSA
+housing_starts,USA,2009,553.9,thousand units,measured,Census via FRED HOUSTNSA sum of months; https://fred.stlouisfed.org/data/HOUSTNSA
+housing_starts,USA,2010,586.9,thousand units,measured,Census via FRED HOUSTNSA sum of months; https://fred.stlouisfed.org/data/HOUSTNSA
+housing_starts,USA,2011,608.8,thousand units,measured,Census via FRED HOUSTNSA sum of months; https://fred.stlouisfed.org/data/HOUSTNSA
+housing_starts,USA,2012,780.6,thousand units,measured,Census via FRED HOUSTNSA sum of months; https://fred.stlouisfed.org/data/HOUSTNSA
+housing_starts,USA,2013,924.9,thousand units,measured,Census via FRED HOUSTNSA sum of months; https://fred.stlouisfed.org/data/HOUSTNSA
+housing_starts,USA,2014,1003.3,thousand units,measured,Census via FRED HOUSTNSA sum of months; https://fred.stlouisfed.org/data/HOUSTNSA
+housing_starts,USA,2015,1111.9,thousand units,measured,Census via FRED HOUSTNSA sum of months; https://fred.stlouisfed.org/data/HOUSTNSA
+housing_starts,USA,2016,1173.7,thousand units,measured,Census via FRED HOUSTNSA sum of months; https://fred.stlouisfed.org/data/HOUSTNSA
+housing_starts,USA,2017,1202.9,thousand units,measured,Census via FRED HOUSTNSA sum of months; https://fred.stlouisfed.org/data/HOUSTNSA
+housing_starts,USA,2018,1250.0,thousand units,measured,Census via FRED HOUSTNSA sum of months; https://fred.stlouisfed.org/data/HOUSTNSA
+housing_starts,USA,2019,1289.9,thousand units,measured,Census via FRED HOUSTNSA sum of months; https://fred.stlouisfed.org/data/HOUSTNSA
+housing_starts,USA,2020,1379.6,thousand units,measured,Census via FRED HOUSTNSA sum of months; https://fred.stlouisfed.org/data/HOUSTNSA
+housing_starts,USA,2021,1601.1,thousand units,measured,Census via FRED HOUSTNSA sum of months; https://fred.stlouisfed.org/data/HOUSTNSA
+housing_starts,USA,2022,1552.6,thousand units,measured,Census via FRED HOUSTNSA sum of months; https://fred.stlouisfed.org/data/HOUSTNSA
+housing_starts,USA,2023,1419.9,thousand units,measured,Census via FRED HOUSTNSA sum of months; https://fred.stlouisfed.org/data/HOUSTNSA
+housing_starts,USA,2024,1367.1,thousand units,measured,Census via FRED HOUSTNSA sum of months; https://fred.stlouisfed.org/data/HOUSTNSA
+housing_starts,USA,2025,1355.7,thousand units,measured,Census via FRED HOUSTNSA sum of months; https://fred.stlouisfed.org/data/HOUSTNSA
+housing_starts_jan_nov,USA,2026,1232.3,thousand units; January to November only,measured,Census via FRED HOUSTNSA sum of 11 months; https://fred.stlouisfed.org/data/HOUSTNSA
+housing_starts_jan_nov,USA,2025,1256.3,thousand units; January to November only,measured,Census via FRED HOUSTNSA sum of 11 months; https://fred.stlouisfed.org/data/HOUSTNSA
+housing_completions,USA,2000,1573.6,thousand units,measured,Census via FRED COMPUTNSA sum of months; https://fred.stlouisfed.org/data/COMPUTNSA
+housing_completions,USA,2001,1570.9,thousand units,measured,Census via FRED COMPUTNSA sum of months; https://fred.stlouisfed.org/data/COMPUTNSA
+housing_completions,USA,2002,1648.4,thousand units,measured,Census via FRED COMPUTNSA sum of months; https://fred.stlouisfed.org/data/COMPUTNSA
+housing_completions,USA,2003,1678.6,thousand units,measured,Census via FRED COMPUTNSA sum of months; https://fred.stlouisfed.org/data/COMPUTNSA
+housing_completions,USA,2004,1842.1,thousand units,measured,Census via FRED COMPUTNSA sum of months; https://fred.stlouisfed.org/data/COMPUTNSA
+housing_completions,USA,2005,1931.4,thousand units,measured,Census via FRED COMPUTNSA sum of months; https://fred.stlouisfed.org/data/COMPUTNSA
+housing_completions,USA,2006,1979.4,thousand units,measured,Census via FRED COMPUTNSA sum of months; https://fred.stlouisfed.org/data/COMPUTNSA
+housing_completions,USA,2007,1502.8,thousand units,measured,Census via FRED COMPUTNSA sum of months; https://fred.stlouisfed.org/data/COMPUTNSA
+housing_completions,USA,2008,1119.7,thousand units,measured,Census via FRED COMPUTNSA sum of months; https://fred.stlouisfed.org/data/COMPUTNSA
+housing_completions,USA,2009,794.3,thousand units,measured,Census via FRED COMPUTNSA sum of months; https://fred.stlouisfed.org/data/COMPUTNSA
+housing_completions,USA,2010,651.7,thousand units,measured,Census via FRED COMPUTNSA sum of months; https://fred.stlouisfed.org/data/COMPUTNSA
+housing_completions,USA,2011,585.0,thousand units,measured,Census via FRED COMPUTNSA sum of months; https://fred.stlouisfed.org/data/COMPUTNSA
+housing_completions,USA,2012,649.2,thousand units,measured,Census via FRED COMPUTNSA sum of months; https://fred.stlouisfed.org/data/COMPUTNSA
+housing_completions,USA,2013,764.4,thousand units,measured,Census via FRED COMPUTNSA sum of months; https://fred.stlouisfed.org/data/COMPUTNSA
+housing_completions,USA,2014,883.9,thousand units,measured,Census via FRED COMPUTNSA sum of months; https://fred.stlouisfed.org/data/COMPUTNSA
+housing_completions,USA,2015,968.3,thousand units,measured,Census via FRED COMPUTNSA sum of months; https://fred.stlouisfed.org/data/COMPUTNSA
+housing_completions,USA,2016,1059.6,thousand units,measured,Census via FRED COMPUTNSA sum of months; https://fred.stlouisfed.org/data/COMPUTNSA
+housing_completions,USA,2017,1152.8,thousand units,measured,Census via FRED COMPUTNSA sum of months; https://fred.stlouisfed.org/data/COMPUTNSA
+housing_completions,USA,2018,1184.9,thousand units,measured,Census via FRED COMPUTNSA sum of months; https://fred.stlouisfed.org/data/COMPUTNSA
+housing_completions,USA,2019,1255.0,thousand units,measured,Census via FRED COMPUTNSA sum of months; https://fred.stlouisfed.org/data/COMPUTNSA
+housing_completions,USA,2020,1287.0,thousand units,measured,Census via FRED COMPUTNSA sum of months; https://fred.stlouisfed.org/data/COMPUTNSA
+housing_completions,USA,2021,1340.9,thousand units,measured,Census via FRED COMPUTNSA sum of months; https://fred.stlouisfed.org/data/COMPUTNSA
+housing_completions,USA,2022,1390.4,thousand units,measured,Census via FRED COMPUTNSA sum of months; https://fred.stlouisfed.org/data/COMPUTNSA
+housing_completions,USA,2023,1448.8,thousand units,measured,Census via FRED COMPUTNSA sum of months; https://fred.stlouisfed.org/data/COMPUTNSA
+housing_completions,USA,2024,1626.8,thousand units,measured,Census via FRED COMPUTNSA sum of months; https://fred.stlouisfed.org/data/COMPUTNSA
+housing_completions,USA,2025,1488.7,thousand units,measured,Census via FRED COMPUTNSA sum of months; https://fred.stlouisfed.org/data/COMPUTNSA
+housing_stock,USA,2000,116914,thousand units; fourth quarter,measured,Census HVS via FRED ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_stock,USA,2001,118635,thousand units; fourth quarter,measured,Census HVS via FRED ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_stock,USA,2002,120350,thousand units; fourth quarter,measured,Census HVS via FRED ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_stock,USA,2003,122159,thousand units; fourth quarter,measured,Census HVS via FRED ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_stock,USA,2004,124096,thousand units; fourth quarter,measured,Census HVS via FRED ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_stock,USA,2005,126104,thousand units; fourth quarter,measured,Census HVS via FRED ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_stock,USA,2006,127991,thousand units; fourth quarter,measured,Census HVS via FRED ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_stock,USA,2007,129634,thousand units; fourth quarter,measured,Census HVS via FRED ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_stock,USA,2008,130797,thousand units; fourth quarter,measured,Census HVS via FRED ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_stock,USA,2009,131490,thousand units; fourth quarter,measured,Census HVS via FRED ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_stock,USA,2010,131995,thousand units; fourth quarter,measured,Census HVS via FRED ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_stock,USA,2011,132491,thousand units; fourth quarter,measured,Census HVS via FRED ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_stock,USA,2012,133062,thousand units; fourth quarter,measured,Census HVS via FRED ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_stock,USA,2013,133799,thousand units; fourth quarter,measured,Census HVS via FRED ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_stock,USA,2014,134642,thousand units; fourth quarter,measured,Census HVS via FRED ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_stock,USA,2015,135552,thousand units; fourth quarter,measured,Census HVS via FRED ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_stock,USA,2016,136554,thousand units; fourth quarter,measured,Census HVS via FRED ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_stock,USA,2017,137637,thousand units; fourth quarter,measured,Census HVS via FRED ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_stock,USA,2018,138778,thousand units; fourth quarter,measured,Census HVS via FRED ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_stock,USA,2019,139961,thousand units; fourth quarter,measured,Census HVS via FRED ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_stock,USA,2020,141265,thousand units; fourth quarter,measured,Census HVS via FRED ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_stock,USA,2021,142714,thousand units; fourth quarter,measured,Census HVS via FRED ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_stock,USA,2022,144319,thousand units; fourth quarter,measured,Census HVS via FRED ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_stock,USA,2023,145830,thousand units; fourth quarter,measured,Census HVS via FRED ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_stock,USA,2024,147241,thousand units; fourth quarter,measured,Census HVS via FRED ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_stock,USA,2025,148712,thousand units; fourth quarter,measured,Census HVS via FRED ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_starts_to_stock,USA,2000,0.01342,starts as fraction of fourth quarter stock,estimate,Computed: HOUSTNSA over ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_starts_to_stock,USA,2001,0.01351,starts as fraction of fourth quarter stock,estimate,Computed: HOUSTNSA over ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_starts_to_stock,USA,2002,0.01417,starts as fraction of fourth quarter stock,estimate,Computed: HOUSTNSA over ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_starts_to_stock,USA,2003,0.01513,starts as fraction of fourth quarter stock,estimate,Computed: HOUSTNSA over ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_starts_to_stock,USA,2004,0.01576,starts as fraction of fourth quarter stock,estimate,Computed: HOUSTNSA over ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_starts_to_stock,USA,2005,0.0164,starts as fraction of fourth quarter stock,estimate,Computed: HOUSTNSA over ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_starts_to_stock,USA,2006,0.01407,starts as fraction of fourth quarter stock,estimate,Computed: HOUSTNSA over ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_starts_to_stock,USA,2007,0.01045,starts as fraction of fourth quarter stock,estimate,Computed: HOUSTNSA over ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_starts_to_stock,USA,2008,0.00692,starts as fraction of fourth quarter stock,estimate,Computed: HOUSTNSA over ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_starts_to_stock,USA,2009,0.00421,starts as fraction of fourth quarter stock,estimate,Computed: HOUSTNSA over ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_starts_to_stock,USA,2010,0.00445,starts as fraction of fourth quarter stock,estimate,Computed: HOUSTNSA over ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_starts_to_stock,USA,2011,0.0046,starts as fraction of fourth quarter stock,estimate,Computed: HOUSTNSA over ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_starts_to_stock,USA,2012,0.00587,starts as fraction of fourth quarter stock,estimate,Computed: HOUSTNSA over ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_starts_to_stock,USA,2013,0.00691,starts as fraction of fourth quarter stock,estimate,Computed: HOUSTNSA over ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_starts_to_stock,USA,2014,0.00745,starts as fraction of fourth quarter stock,estimate,Computed: HOUSTNSA over ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_starts_to_stock,USA,2015,0.0082,starts as fraction of fourth quarter stock,estimate,Computed: HOUSTNSA over ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_starts_to_stock,USA,2016,0.0086,starts as fraction of fourth quarter stock,estimate,Computed: HOUSTNSA over ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_starts_to_stock,USA,2017,0.00874,starts as fraction of fourth quarter stock,estimate,Computed: HOUSTNSA over ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_starts_to_stock,USA,2018,0.00901,starts as fraction of fourth quarter stock,estimate,Computed: HOUSTNSA over ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_starts_to_stock,USA,2019,0.00922,starts as fraction of fourth quarter stock,estimate,Computed: HOUSTNSA over ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_starts_to_stock,USA,2020,0.00977,starts as fraction of fourth quarter stock,estimate,Computed: HOUSTNSA over ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_starts_to_stock,USA,2021,0.01122,starts as fraction of fourth quarter stock,estimate,Computed: HOUSTNSA over ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_starts_to_stock,USA,2022,0.01076,starts as fraction of fourth quarter stock,estimate,Computed: HOUSTNSA over ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_starts_to_stock,USA,2023,0.00974,starts as fraction of fourth quarter stock,estimate,Computed: HOUSTNSA over ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_starts_to_stock,USA,2024,0.00928,starts as fraction of fourth quarter stock,estimate,Computed: HOUSTNSA over ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+housing_starts_to_stock,USA,2025,0.00912,starts as fraction of fourth quarter stock,estimate,Computed: HOUSTNSA over ETOTALUSQ176N; https://fred.stlouisfed.org/data/ETOTALUSQ176N
+real_house_price,USA,2000,97.24,index 2010=100 CPI deflated,measured,BIS via FRED QUSR628BIS quarterly mean; https://fred.stlouisfed.org/data/QUSR628BIS
+real_house_price,USA,2001,102.87,index 2010=100 CPI deflated,measured,BIS via FRED QUSR628BIS quarterly mean; https://fred.stlouisfed.org/data/QUSR628BIS
+real_house_price,USA,2002,109.81,index 2010=100 CPI deflated,measured,BIS via FRED QUSR628BIS quarterly mean; https://fred.stlouisfed.org/data/QUSR628BIS
+real_house_price,USA,2003,117.8,index 2010=100 CPI deflated,measured,BIS via FRED QUSR628BIS quarterly mean; https://fred.stlouisfed.org/data/QUSR628BIS
+real_house_price,USA,2004,130.98,index 2010=100 CPI deflated,measured,BIS via FRED QUSR628BIS quarterly mean; https://fred.stlouisfed.org/data/QUSR628BIS
+real_house_price,USA,2005,146.78,index 2010=100 CPI deflated,measured,BIS via FRED QUSR628BIS quarterly mean; https://fred.stlouisfed.org/data/QUSR628BIS
+real_house_price,USA,2006,150.45,index 2010=100 CPI deflated,measured,BIS via FRED QUSR628BIS quarterly mean; https://fred.stlouisfed.org/data/QUSR628BIS
+real_house_price,USA,2007,137.89,index 2010=100 CPI deflated,measured,BIS via FRED QUSR628BIS quarterly mean; https://fred.stlouisfed.org/data/QUSR628BIS
+real_house_price,USA,2008,113.7,index 2010=100 CPI deflated,measured,BIS via FRED QUSR628BIS quarterly mean; https://fred.stlouisfed.org/data/QUSR628BIS
+real_house_price,USA,2009,103.04,index 2010=100 CPI deflated,measured,BIS via FRED QUSR628BIS quarterly mean; https://fred.stlouisfed.org/data/QUSR628BIS
+real_house_price,USA,2010,100.0,index 2010=100 CPI deflated,measured,BIS via FRED QUSR628BIS quarterly mean; https://fred.stlouisfed.org/data/QUSR628BIS
+real_house_price,USA,2011,94.27,index 2010=100 CPI deflated,measured,BIS via FRED QUSR628BIS quarterly mean; https://fred.stlouisfed.org/data/QUSR628BIS
+real_house_price,USA,2012,96.69,index 2010=100 CPI deflated,measured,BIS via FRED QUSR628BIS quarterly mean; https://fred.stlouisfed.org/data/QUSR628BIS
+real_house_price,USA,2013,104.66,index 2010=100 CPI deflated,measured,BIS via FRED QUSR628BIS quarterly mean; https://fred.stlouisfed.org/data/QUSR628BIS
+real_house_price,USA,2014,109.48,index 2010=100 CPI deflated,measured,BIS via FRED QUSR628BIS quarterly mean; https://fred.stlouisfed.org/data/QUSR628BIS
+real_house_price,USA,2015,115.13,index 2010=100 CPI deflated,measured,BIS via FRED QUSR628BIS quarterly mean; https://fred.stlouisfed.org/data/QUSR628BIS
+real_house_price,USA,2016,119.78,index 2010=100 CPI deflated,measured,BIS via FRED QUSR628BIS quarterly mean; https://fred.stlouisfed.org/data/QUSR628BIS
+real_house_price,USA,2017,124.15,index 2010=100 CPI deflated,measured,BIS via FRED QUSR628BIS quarterly mean; https://fred.stlouisfed.org/data/QUSR628BIS
+real_house_price,USA,2018,127.92,index 2010=100 CPI deflated,measured,BIS via FRED QUSR628BIS quarterly mean; https://fred.stlouisfed.org/data/QUSR628BIS
+real_house_price,USA,2019,130.61,index 2010=100 CPI deflated,measured,BIS via FRED QUSR628BIS quarterly mean; https://fred.stlouisfed.org/data/QUSR628BIS
+real_house_price,USA,2020,137.73,index 2010=100 CPI deflated,measured,BIS via FRED QUSR628BIS quarterly mean; https://fred.stlouisfed.org/data/QUSR628BIS
+real_house_price,USA,2021,151.41,index 2010=100 CPI deflated,measured,BIS via FRED QUSR628BIS quarterly mean; https://fred.stlouisfed.org/data/QUSR628BIS
+real_house_price,USA,2022,157.92,index 2010=100 CPI deflated,measured,BIS via FRED QUSR628BIS quarterly mean; https://fred.stlouisfed.org/data/QUSR628BIS
+real_house_price,USA,2023,157.57,index 2010=100 CPI deflated,measured,BIS via FRED QUSR628BIS quarterly mean; https://fred.stlouisfed.org/data/QUSR628BIS
+real_house_price,USA,2024,159.54,index 2010=100 CPI deflated,measured,BIS via FRED QUSR628BIS quarterly mean; https://fred.stlouisfed.org/data/QUSR628BIS
+real_house_price,USA,2025,158.28,index 2010=100 CPI deflated,measured,BIS via FRED QUSR628BIS quarterly mean; https://fred.stlouisfed.org/data/QUSR628BIS
+real_house_price,USA,2026,155.28,index 2010=100 CPI deflated; mean of first 3 quarters only,measured,BIS via FRED QUSR628BIS quarterly mean; https://fred.stlouisfed.org/data/QUSR628BIS
+homeownership_rate,USA,2000,0.6737,fraction of occupied units,measured,Census HVS via FRED RHORUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHORUSQ156N
+homeownership_rate,USA,2001,0.6783,fraction of occupied units,measured,Census HVS via FRED RHORUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHORUSQ156N
+homeownership_rate,USA,2002,0.6793,fraction of occupied units,measured,Census HVS via FRED RHORUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHORUSQ156N
+homeownership_rate,USA,2003,0.6825,fraction of occupied units,measured,Census HVS via FRED RHORUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHORUSQ156N
+homeownership_rate,USA,2004,0.69,fraction of occupied units,measured,Census HVS via FRED RHORUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHORUSQ156N
+homeownership_rate,USA,2005,0.6887,fraction of occupied units,measured,Census HVS via FRED RHORUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHORUSQ156N
+homeownership_rate,USA,2006,0.6878,fraction of occupied units,measured,Census HVS via FRED RHORUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHORUSQ156N
+homeownership_rate,USA,2007,0.6815,fraction of occupied units,measured,Census HVS via FRED RHORUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHORUSQ156N
+homeownership_rate,USA,2008,0.6783,fraction of occupied units,measured,Census HVS via FRED RHORUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHORUSQ156N
+homeownership_rate,USA,2009,0.6737,fraction of occupied units,measured,Census HVS via FRED RHORUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHORUSQ156N
+homeownership_rate,USA,2010,0.6685,fraction of occupied units,measured,Census HVS via FRED RHORUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHORUSQ156N
+homeownership_rate,USA,2011,0.6615,fraction of occupied units,measured,Census HVS via FRED RHORUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHORUSQ156N
+homeownership_rate,USA,2012,0.6545,fraction of occupied units,measured,Census HVS via FRED RHORUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHORUSQ156N
+homeownership_rate,USA,2013,0.6512,fraction of occupied units,measured,Census HVS via FRED RHORUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHORUSQ156N
+homeownership_rate,USA,2014,0.6447,fraction of occupied units,measured,Census HVS via FRED RHORUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHORUSQ156N
+homeownership_rate,USA,2015,0.6365,fraction of occupied units,measured,Census HVS via FRED RHORUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHORUSQ156N
+homeownership_rate,USA,2016,0.634,fraction of occupied units,measured,Census HVS via FRED RHORUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHORUSQ156N
+homeownership_rate,USA,2017,0.6385,fraction of occupied units,measured,Census HVS via FRED RHORUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHORUSQ156N
+homeownership_rate,USA,2018,0.6442,fraction of occupied units,measured,Census HVS via FRED RHORUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHORUSQ156N
+homeownership_rate,USA,2019,0.6455,fraction of occupied units,measured,Census HVS via FRED RHORUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHORUSQ156N
+homeownership_rate,USA,2020,0.666,fraction of occupied units,measured,Census HVS via FRED RHORUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHORUSQ156N
+homeownership_rate,USA,2021,0.6547,fraction of occupied units,measured,Census HVS via FRED RHORUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHORUSQ156N
+homeownership_rate,USA,2022,0.6578,fraction of occupied units,measured,Census HVS via FRED RHORUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHORUSQ156N
+homeownership_rate,USA,2023,0.659,fraction of occupied units,measured,Census HVS via FRED RHORUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHORUSQ156N
+homeownership_rate,USA,2024,0.6562,fraction of occupied units,measured,Census HVS via FRED RHORUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHORUSQ156N
+homeownership_rate,USA,2025,0.6528,fraction of occupied units,measured,Census HVS via FRED RHORUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHORUSQ156N
+homeownership_rate,USA,2026,0.6527,fraction of occupied units; mean of first 3 quarters only,measured,Census HVS via FRED RHORUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHORUSQ156N
+rental_vacancy_rate,USA,2000,0.0798,fraction of rental units,measured,Census HVS via FRED RRVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RRVRUSQ156N
+rental_vacancy_rate,USA,2001,0.0843,fraction of rental units,measured,Census HVS via FRED RRVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RRVRUSQ156N
+rental_vacancy_rate,USA,2002,0.0895,fraction of rental units,measured,Census HVS via FRED RRVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RRVRUSQ156N
+rental_vacancy_rate,USA,2003,0.0978,fraction of rental units,measured,Census HVS via FRED RRVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RRVRUSQ156N
+rental_vacancy_rate,USA,2004,0.1018,fraction of rental units,measured,Census HVS via FRED RRVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RRVRUSQ156N
+rental_vacancy_rate,USA,2005,0.0985,fraction of rental units,measured,Census HVS via FRED RRVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RRVRUSQ156N
+rental_vacancy_rate,USA,2006,0.097,fraction of rental units,measured,Census HVS via FRED RRVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RRVRUSQ156N
+rental_vacancy_rate,USA,2007,0.0975,fraction of rental units,measured,Census HVS via FRED RRVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RRVRUSQ156N
+rental_vacancy_rate,USA,2008,0.1003,fraction of rental units,measured,Census HVS via FRED RRVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RRVRUSQ156N
+rental_vacancy_rate,USA,2009,0.1062,fraction of rental units,measured,Census HVS via FRED RRVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RRVRUSQ156N
+rental_vacancy_rate,USA,2010,0.1022,fraction of rental units,measured,Census HVS via FRED RRVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RRVRUSQ156N
+rental_vacancy_rate,USA,2011,0.0953,fraction of rental units,measured,Census HVS via FRED RRVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RRVRUSQ156N
+rental_vacancy_rate,USA,2012,0.0868,fraction of rental units,measured,Census HVS via FRED RRVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RRVRUSQ156N
+rental_vacancy_rate,USA,2013,0.0832,fraction of rental units,measured,Census HVS via FRED RRVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RRVRUSQ156N
+rental_vacancy_rate,USA,2014,0.0755,fraction of rental units,measured,Census HVS via FRED RRVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RRVRUSQ156N
+rental_vacancy_rate,USA,2015,0.0705,fraction of rental units,measured,Census HVS via FRED RRVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RRVRUSQ156N
+rental_vacancy_rate,USA,2016,0.0685,fraction of rental units,measured,Census HVS via FRED RRVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RRVRUSQ156N
+rental_vacancy_rate,USA,2017,0.0717,fraction of rental units,measured,Census HVS via FRED RRVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RRVRUSQ156N
+rental_vacancy_rate,USA,2018,0.0688,fraction of rental units,measured,Census HVS via FRED RRVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RRVRUSQ156N
+rental_vacancy_rate,USA,2019,0.0675,fraction of rental units,measured,Census HVS via FRED RRVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RRVRUSQ156N
+rental_vacancy_rate,USA,2020,0.063,fraction of rental units,measured,Census HVS via FRED RRVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RRVRUSQ156N
+rental_vacancy_rate,USA,2021,0.061,fraction of rental units,measured,Census HVS via FRED RRVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RRVRUSQ156N
+rental_vacancy_rate,USA,2022,0.058,fraction of rental units,measured,Census HVS via FRED RRVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RRVRUSQ156N
+rental_vacancy_rate,USA,2023,0.0648,fraction of rental units,measured,Census HVS via FRED RRVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RRVRUSQ156N
+rental_vacancy_rate,USA,2024,0.0675,fraction of rental units,measured,Census HVS via FRED RRVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RRVRUSQ156N
+rental_vacancy_rate,USA,2025,0.071,fraction of rental units,measured,Census HVS via FRED RRVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RRVRUSQ156N
+rental_vacancy_rate,USA,2026,0.074,fraction of rental units; mean of first 3 quarters only,measured,Census HVS via FRED RRVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RRVRUSQ156N
+homeowner_vacancy_rate,USA,2000,0.0158,fraction of owner units,measured,Census HVS via FRED RHVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHVRUSQ156N
+homeowner_vacancy_rate,USA,2001,0.0175,fraction of owner units,measured,Census HVS via FRED RHVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHVRUSQ156N
+homeowner_vacancy_rate,USA,2002,0.017,fraction of owner units,measured,Census HVS via FRED RHVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHVRUSQ156N
+homeowner_vacancy_rate,USA,2003,0.0177,fraction of owner units,measured,Census HVS via FRED RHVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHVRUSQ156N
+homeowner_vacancy_rate,USA,2004,0.0173,fraction of owner units,measured,Census HVS via FRED RHVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHVRUSQ156N
+homeowner_vacancy_rate,USA,2005,0.0187,fraction of owner units,measured,Census HVS via FRED RHVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHVRUSQ156N
+homeowner_vacancy_rate,USA,2006,0.0238,fraction of owner units,measured,Census HVS via FRED RHVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHVRUSQ156N
+homeowner_vacancy_rate,USA,2007,0.0272,fraction of owner units,measured,Census HVS via FRED RHVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHVRUSQ156N
+homeowner_vacancy_rate,USA,2008,0.0285,fraction of owner units,measured,Census HVS via FRED RHVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHVRUSQ156N
+homeowner_vacancy_rate,USA,2009,0.0262,fraction of owner units,measured,Census HVS via FRED RHVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHVRUSQ156N
+homeowner_vacancy_rate,USA,2010,0.0258,fraction of owner units,measured,Census HVS via FRED RHVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHVRUSQ156N
+homeowner_vacancy_rate,USA,2011,0.0245,fraction of owner units,measured,Census HVS via FRED RHVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHVRUSQ156N
+homeowner_vacancy_rate,USA,2012,0.0203,fraction of owner units,measured,Census HVS via FRED RHVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHVRUSQ156N
+homeowner_vacancy_rate,USA,2013,0.02,fraction of owner units,measured,Census HVS via FRED RHVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHVRUSQ156N
+homeowner_vacancy_rate,USA,2014,0.019,fraction of owner units,measured,Census HVS via FRED RHVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHVRUSQ156N
+homeowner_vacancy_rate,USA,2015,0.0187,fraction of owner units,measured,Census HVS via FRED RHVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHVRUSQ156N
+homeowner_vacancy_rate,USA,2016,0.0175,fraction of owner units,measured,Census HVS via FRED RHVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHVRUSQ156N
+homeowner_vacancy_rate,USA,2017,0.016,fraction of owner units,measured,Census HVS via FRED RHVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHVRUSQ156N
+homeowner_vacancy_rate,USA,2018,0.0152,fraction of owner units,measured,Census HVS via FRED RHVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHVRUSQ156N
+homeowner_vacancy_rate,USA,2019,0.0138,fraction of owner units,measured,Census HVS via FRED RHVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHVRUSQ156N
+homeowner_vacancy_rate,USA,2020,0.0098,fraction of owner units,measured,Census HVS via FRED RHVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHVRUSQ156N
+homeowner_vacancy_rate,USA,2021,0.009,fraction of owner units,measured,Census HVS via FRED RHVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHVRUSQ156N
+homeowner_vacancy_rate,USA,2022,0.0083,fraction of owner units,measured,Census HVS via FRED RHVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHVRUSQ156N
+homeowner_vacancy_rate,USA,2023,0.008,fraction of owner units,measured,Census HVS via FRED RHVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHVRUSQ156N
+homeowner_vacancy_rate,USA,2024,0.0095,fraction of owner units,measured,Census HVS via FRED RHVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHVRUSQ156N
+homeowner_vacancy_rate,USA,2025,0.0115,fraction of owner units,measured,Census HVS via FRED RHVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHVRUSQ156N
+homeowner_vacancy_rate,USA,2026,0.0117,fraction of owner units; mean of first 3 quarters only,measured,Census HVS via FRED RHVRUSQ156N quarterly mean; https://fred.stlouisfed.org/data/RHVRUSQ156N
+rent_cpi,USA,2000,183.2,index 1982-84=100; June value,measured,BLS via FRED CUUR0000SEHA; https://fred.stlouisfed.org/data/CUUR0000SEHA
+rent_cpi,USA,2001,191.6,index 1982-84=100; June value,measured,BLS via FRED CUUR0000SEHA; https://fred.stlouisfed.org/data/CUUR0000SEHA
+rent_cpi,USA,2002,199.3,index 1982-84=100; June value,measured,BLS via FRED CUUR0000SEHA; https://fred.stlouisfed.org/data/CUUR0000SEHA
+rent_cpi,USA,2003,205.1,index 1982-84=100; June value,measured,BLS via FRED CUUR0000SEHA; https://fred.stlouisfed.org/data/CUUR0000SEHA
+rent_cpi,USA,2004,210.7,index 1982-84=100; June value,measured,BLS via FRED CUUR0000SEHA; https://fred.stlouisfed.org/data/CUUR0000SEHA
+rent_cpi,USA,2005,216.8,index 1982-84=100; June value,measured,BLS via FRED CUUR0000SEHA; https://fred.stlouisfed.org/data/CUUR0000SEHA
+rent_cpi,USA,2006,224.4,index 1982-84=100; June value,measured,BLS via FRED CUUR0000SEHA; https://fred.stlouisfed.org/data/CUUR0000SEHA
+rent_cpi,USA,2007,234.071,index 1982-84=100; June value,measured,BLS via FRED CUUR0000SEHA; https://fred.stlouisfed.org/data/CUUR0000SEHA
+rent_cpi,USA,2008,242.64,index 1982-84=100; June value,measured,BLS via FRED CUUR0000SEHA; https://fred.stlouisfed.org/data/CUUR0000SEHA
+rent_cpi,USA,2009,249.092,index 1982-84=100; June value,measured,BLS via FRED CUUR0000SEHA; https://fred.stlouisfed.org/data/CUUR0000SEHA
+rent_cpi,USA,2010,248.999,index 1982-84=100; June value,measured,BLS via FRED CUUR0000SEHA; https://fred.stlouisfed.org/data/CUUR0000SEHA
+rent_cpi,USA,2011,252.592,index 1982-84=100; June value,measured,BLS via FRED CUUR0000SEHA; https://fred.stlouisfed.org/data/CUUR0000SEHA
+rent_cpi,USA,2012,259.407,index 1982-84=100; June value,measured,BLS via FRED CUUR0000SEHA; https://fred.stlouisfed.org/data/CUUR0000SEHA
+rent_cpi,USA,2013,266.905,index 1982-84=100; June value,measured,BLS via FRED CUUR0000SEHA; https://fred.stlouisfed.org/data/CUUR0000SEHA
+rent_cpi,USA,2014,275.321,index 1982-84=100; June value,measured,BLS via FRED CUUR0000SEHA; https://fred.stlouisfed.org/data/CUUR0000SEHA
+rent_cpi,USA,2015,285.031,index 1982-84=100; June value,measured,BLS via FRED CUUR0000SEHA; https://fred.stlouisfed.org/data/CUUR0000SEHA
+rent_cpi,USA,2016,295.902,index 1982-84=100; June value,measured,BLS via FRED CUUR0000SEHA; https://fred.stlouisfed.org/data/CUUR0000SEHA
+rent_cpi,USA,2017,307.314,index 1982-84=100; June value,measured,BLS via FRED CUUR0000SEHA; https://fred.stlouisfed.org/data/CUUR0000SEHA
+rent_cpi,USA,2018,318.318,index 1982-84=100; June value,measured,BLS via FRED CUUR0000SEHA; https://fred.stlouisfed.org/data/CUUR0000SEHA
+rent_cpi,USA,2019,330.648,index 1982-84=100; June value,measured,BLS via FRED CUUR0000SEHA; https://fred.stlouisfed.org/data/CUUR0000SEHA
+rent_cpi,USA,2020,341.294,index 1982-84=100; June value,measured,BLS via FRED CUUR0000SEHA; https://fred.stlouisfed.org/data/CUUR0000SEHA
+rent_cpi,USA,2021,347.833,index 1982-84=100; June value,measured,BLS via FRED CUUR0000SEHA; https://fred.stlouisfed.org/data/CUUR0000SEHA
+rent_cpi,USA,2022,367.927,index 1982-84=100; June value,measured,BLS via FRED CUUR0000SEHA; https://fred.stlouisfed.org/data/CUUR0000SEHA
+rent_cpi,USA,2023,398.593,index 1982-84=100; June value,measured,BLS via FRED CUUR0000SEHA; https://fred.stlouisfed.org/data/CUUR0000SEHA
+rent_cpi,USA,2024,418.82,index 1982-84=100; June value,measured,BLS via FRED CUUR0000SEHA; https://fred.stlouisfed.org/data/CUUR0000SEHA
+rent_cpi,USA,2025,434.594,index 1982-84=100; June value,measured,BLS via FRED CUUR0000SEHA; https://fred.stlouisfed.org/data/CUUR0000SEHA
+rent_cpi,USA,2026,446.945,index 1982-84=100; June value,measured,BLS via FRED CUUR0000SEHA; https://fred.stlouisfed.org/data/CUUR0000SEHA
+real_rent,USA,2000,92.8,index 2010=100; June rent CPI over June all-items CPI,estimate,Computed: CUUR0000SEHA over CPIAUCSL; https://fred.stlouisfed.org/data/CPIAUCSL
+real_rent,USA,2001,94.05,index 2010=100; June rent CPI over June all-items CPI,estimate,Computed: CUUR0000SEHA over CPIAUCSL; https://fred.stlouisfed.org/data/CPIAUCSL
+real_rent,USA,2002,96.8,index 2010=100; June rent CPI over June all-items CPI,estimate,Computed: CUUR0000SEHA over CPIAUCSL; https://fred.stlouisfed.org/data/CPIAUCSL
+real_rent,USA,2003,97.71,index 2010=100; June rent CPI over June all-items CPI,estimate,Computed: CUUR0000SEHA over CPIAUCSL; https://fred.stlouisfed.org/data/CPIAUCSL
+real_rent,USA,2004,97.3,index 2010=100; June rent CPI over June all-items CPI,estimate,Computed: CUUR0000SEHA over CPIAUCSL; https://fred.stlouisfed.org/data/CPIAUCSL
+real_rent,USA,2005,97.63,index 2010=100; June rent CPI over June all-items CPI,estimate,Computed: CUUR0000SEHA over CPIAUCSL; https://fred.stlouisfed.org/data/CPIAUCSL
+real_rent,USA,2006,97.0,index 2010=100; June rent CPI over June all-items CPI,estimate,Computed: CUUR0000SEHA over CPIAUCSL; https://fred.stlouisfed.org/data/CPIAUCSL
+real_rent,USA,2007,98.53,index 2010=100; June rent CPI over June all-items CPI,estimate,Computed: CUUR0000SEHA over CPIAUCSL; https://fred.stlouisfed.org/data/CPIAUCSL
+real_rent,USA,2008,97.33,index 2010=100; June rent CPI over June all-items CPI,estimate,Computed: CUUR0000SEHA over CPIAUCSL; https://fred.stlouisfed.org/data/CPIAUCSL
+real_rent,USA,2009,101.16,index 2010=100; June rent CPI over June all-items CPI,estimate,Computed: CUUR0000SEHA over CPIAUCSL; https://fred.stlouisfed.org/data/CPIAUCSL
+real_rent,USA,2010,100.0,index 2010=100; June rent CPI over June all-items CPI,estimate,Computed: CUUR0000SEHA over CPIAUCSL; https://fred.stlouisfed.org/data/CPIAUCSL
+real_rent,USA,2011,98.01,index 2010=100; June rent CPI over June all-items CPI,estimate,Computed: CUUR0000SEHA over CPIAUCSL; https://fred.stlouisfed.org/data/CPIAUCSL
+real_rent,USA,2012,99.02,index 2010=100; June rent CPI over June all-items CPI,estimate,Computed: CUUR0000SEHA over CPIAUCSL; https://fred.stlouisfed.org/data/CPIAUCSL
+real_rent,USA,2013,100.16,index 2010=100; June rent CPI over June all-items CPI,estimate,Computed: CUUR0000SEHA over CPIAUCSL; https://fred.stlouisfed.org/data/CPIAUCSL
+real_rent,USA,2014,101.23,index 2010=100; June rent CPI over June all-items CPI,estimate,Computed: CUUR0000SEHA over CPIAUCSL; https://fred.stlouisfed.org/data/CPIAUCSL
+real_rent,USA,2015,104.62,index 2010=100; June rent CPI over June all-items CPI,estimate,Computed: CUUR0000SEHA over CPIAUCSL; https://fred.stlouisfed.org/data/CPIAUCSL
+real_rent,USA,2016,107.45,index 2010=100; June rent CPI over June all-items CPI,estimate,Computed: CUUR0000SEHA over CPIAUCSL; https://fred.stlouisfed.org/data/CPIAUCSL
+real_rent,USA,2017,109.79,index 2010=100; June rent CPI over June all-items CPI,estimate,Computed: CUUR0000SEHA over CPIAUCSL; https://fred.stlouisfed.org/data/CPIAUCSL
+real_rent,USA,2018,110.62,index 2010=100; June rent CPI over June all-items CPI,estimate,Computed: CUUR0000SEHA over CPIAUCSL; https://fred.stlouisfed.org/data/CPIAUCSL
+real_rent,USA,2019,113.01,index 2010=100; June rent CPI over June all-items CPI,estimate,Computed: CUUR0000SEHA over CPIAUCSL; https://fred.stlouisfed.org/data/CPIAUCSL
+real_rent,USA,2020,115.82,index 2010=100; June rent CPI over June all-items CPI,estimate,Computed: CUUR0000SEHA over CPIAUCSL; https://fred.stlouisfed.org/data/CPIAUCSL
+real_rent,USA,2021,112.1,index 2010=100; June rent CPI over June all-items CPI,estimate,Computed: CUUR0000SEHA over CPIAUCSL; https://fred.stlouisfed.org/data/CPIAUCSL
+real_rent,USA,2022,108.81,index 2010=100; June rent CPI over June all-items CPI,estimate,Computed: CUUR0000SEHA over CPIAUCSL; https://fred.stlouisfed.org/data/CPIAUCSL
+real_rent,USA,2023,114.37,index 2010=100; June rent CPI over June all-items CPI,estimate,Computed: CUUR0000SEHA over CPIAUCSL; https://fred.stlouisfed.org/data/CPIAUCSL
+real_rent,USA,2024,116.7,index 2010=100; June rent CPI over June all-items CPI,estimate,Computed: CUUR0000SEHA over CPIAUCSL; https://fred.stlouisfed.org/data/CPIAUCSL
+real_rent,USA,2025,117.94,index 2010=100; June rent CPI over June all-items CPI,estimate,Computed: CUUR0000SEHA over CPIAUCSL; https://fred.stlouisfed.org/data/CPIAUCSL
+real_rent,USA,2026,117.23,index 2010=100; June rent CPI over June all-items CPI,estimate,Computed: CUUR0000SEHA over CPIAUCSL; https://fred.stlouisfed.org/data/CPIAUCSL
+median_new_home_price,USA,2000,167550,nominal USD; new homes sold,measured,Census and HUD via FRED MSPUS quarterly mean; https://fred.stlouisfed.org/data/MSPUS
+median_new_home_price,USA,2001,173100,nominal USD; new homes sold,measured,Census and HUD via FRED MSPUS quarterly mean; https://fred.stlouisfed.org/data/MSPUS
+median_new_home_price,USA,2002,186025,nominal USD; new homes sold,measured,Census and HUD via FRED MSPUS quarterly mean; https://fred.stlouisfed.org/data/MSPUS
+median_new_home_price,USA,2003,192125,nominal USD; new homes sold,measured,Census and HUD via FRED MSPUS quarterly mean; https://fred.stlouisfed.org/data/MSPUS
+median_new_home_price,USA,2004,218150,nominal USD; new homes sold,measured,Census and HUD via FRED MSPUS quarterly mean; https://fred.stlouisfed.org/data/MSPUS
+median_new_home_price,USA,2005,236550,nominal USD; new homes sold,measured,Census and HUD via FRED MSPUS quarterly mean; https://fred.stlouisfed.org/data/MSPUS
+median_new_home_price,USA,2006,243750,nominal USD; new homes sold,measured,Census and HUD via FRED MSPUS quarterly mean; https://fred.stlouisfed.org/data/MSPUS
+median_new_home_price,USA,2007,244950,nominal USD; new homes sold,measured,Census and HUD via FRED MSPUS quarterly mean; https://fred.stlouisfed.org/data/MSPUS
+median_new_home_price,USA,2008,229550,nominal USD; new homes sold,measured,Census and HUD via FRED MSPUS quarterly mean; https://fred.stlouisfed.org/data/MSPUS
+median_new_home_price,USA,2009,215650,nominal USD; new homes sold,measured,Census and HUD via FRED MSPUS quarterly mean; https://fred.stlouisfed.org/data/MSPUS
+median_new_home_price,USA,2010,222700,nominal USD; new homes sold,measured,Census and HUD via FRED MSPUS quarterly mean; https://fred.stlouisfed.org/data/MSPUS
+median_new_home_price,USA,2011,224900,nominal USD; new homes sold,measured,Census and HUD via FRED MSPUS quarterly mean; https://fred.stlouisfed.org/data/MSPUS
+median_new_home_price,USA,2012,244400,nominal USD; new homes sold,measured,Census and HUD via FRED MSPUS quarterly mean; https://fred.stlouisfed.org/data/MSPUS
+median_new_home_price,USA,2013,266225,nominal USD; new homes sold,measured,Census and HUD via FRED MSPUS quarterly mean; https://fred.stlouisfed.org/data/MSPUS
+median_new_home_price,USA,2014,285775,nominal USD; new homes sold,measured,Census and HUD via FRED MSPUS quarterly mean; https://fred.stlouisfed.org/data/MSPUS
+median_new_home_price,USA,2015,294150,nominal USD; new homes sold,measured,Census and HUD via FRED MSPUS quarterly mean; https://fred.stlouisfed.org/data/MSPUS
+median_new_home_price,USA,2016,305125,nominal USD; new homes sold,measured,Census and HUD via FRED MSPUS quarterly mean; https://fred.stlouisfed.org/data/MSPUS
+median_new_home_price,USA,2017,322425,nominal USD; new homes sold,measured,Census and HUD via FRED MSPUS quarterly mean; https://fred.stlouisfed.org/data/MSPUS
+median_new_home_price,USA,2018,325275,nominal USD; new homes sold,measured,Census and HUD via FRED MSPUS quarterly mean; https://fred.stlouisfed.org/data/MSPUS
+median_new_home_price,USA,2019,320250,nominal USD; new homes sold,measured,Census and HUD via FRED MSPUS quarterly mean; https://fred.stlouisfed.org/data/MSPUS
+median_new_home_price,USA,2020,328150,nominal USD; new homes sold,measured,Census and HUD via FRED MSPUS quarterly mean; https://fred.stlouisfed.org/data/MSPUS
+median_new_home_price,USA,2021,383000,nominal USD; new homes sold,measured,Census and HUD via FRED MSPUS quarterly mean; https://fred.stlouisfed.org/data/MSPUS
+median_new_home_price,USA,2022,432950,nominal USD; new homes sold,measured,Census and HUD via FRED MSPUS quarterly mean; https://fred.stlouisfed.org/data/MSPUS
+median_new_home_price,USA,2023,426525,nominal USD; new homes sold,measured,Census and HUD via FRED MSPUS quarterly mean; https://fred.stlouisfed.org/data/MSPUS
+median_new_home_price,USA,2024,418975,nominal USD; new homes sold,measured,Census and HUD via FRED MSPUS quarterly mean; https://fred.stlouisfed.org/data/MSPUS
+median_new_home_price,USA,2025,415400,nominal USD; new homes sold,measured,Census and HUD via FRED MSPUS quarterly mean; https://fred.stlouisfed.org/data/MSPUS
+median_household_income,USA,2000,41990,nominal USD,measured,Census via FRED MEHOINUSA646N; https://fred.stlouisfed.org/data/MEHOINUSA646N
+median_household_income,USA,2001,42230,nominal USD,measured,Census via FRED MEHOINUSA646N; https://fred.stlouisfed.org/data/MEHOINUSA646N
+median_household_income,USA,2002,42410,nominal USD,measured,Census via FRED MEHOINUSA646N; https://fred.stlouisfed.org/data/MEHOINUSA646N
+median_household_income,USA,2003,43320,nominal USD,measured,Census via FRED MEHOINUSA646N; https://fred.stlouisfed.org/data/MEHOINUSA646N
+median_household_income,USA,2004,44330,nominal USD,measured,Census via FRED MEHOINUSA646N; https://fred.stlouisfed.org/data/MEHOINUSA646N
+median_household_income,USA,2005,46330,nominal USD,measured,Census via FRED MEHOINUSA646N; https://fred.stlouisfed.org/data/MEHOINUSA646N
+median_household_income,USA,2006,48200,nominal USD,measured,Census via FRED MEHOINUSA646N; https://fred.stlouisfed.org/data/MEHOINUSA646N
+median_household_income,USA,2007,50230,nominal USD,measured,Census via FRED MEHOINUSA646N; https://fred.stlouisfed.org/data/MEHOINUSA646N
+median_household_income,USA,2008,50300,nominal USD,measured,Census via FRED MEHOINUSA646N; https://fred.stlouisfed.org/data/MEHOINUSA646N
+median_household_income,USA,2009,49780,nominal USD,measured,Census via FRED MEHOINUSA646N; https://fred.stlouisfed.org/data/MEHOINUSA646N
+median_household_income,USA,2010,49280,nominal USD,measured,Census via FRED MEHOINUSA646N; https://fred.stlouisfed.org/data/MEHOINUSA646N
+median_household_income,USA,2011,50050,nominal USD,measured,Census via FRED MEHOINUSA646N; https://fred.stlouisfed.org/data/MEHOINUSA646N
+median_household_income,USA,2012,51020,nominal USD,measured,Census via FRED MEHOINUSA646N; https://fred.stlouisfed.org/data/MEHOINUSA646N
+median_household_income,USA,2013,53590,nominal USD,measured,Census via FRED MEHOINUSA646N; https://fred.stlouisfed.org/data/MEHOINUSA646N
+median_household_income,USA,2014,53660,nominal USD,measured,Census via FRED MEHOINUSA646N; https://fred.stlouisfed.org/data/MEHOINUSA646N
+median_household_income,USA,2015,56520,nominal USD,measured,Census via FRED MEHOINUSA646N; https://fred.stlouisfed.org/data/MEHOINUSA646N
+median_household_income,USA,2016,59040,nominal USD,measured,Census via FRED MEHOINUSA646N; https://fred.stlouisfed.org/data/MEHOINUSA646N
+median_household_income,USA,2017,61140,nominal USD,measured,Census via FRED MEHOINUSA646N; https://fred.stlouisfed.org/data/MEHOINUSA646N
+median_household_income,USA,2018,63180,nominal USD,measured,Census via FRED MEHOINUSA646N; https://fred.stlouisfed.org/data/MEHOINUSA646N
+median_household_income,USA,2019,68700,nominal USD,measured,Census via FRED MEHOINUSA646N; https://fred.stlouisfed.org/data/MEHOINUSA646N
+median_household_income,USA,2020,68010,nominal USD,measured,Census via FRED MEHOINUSA646N; https://fred.stlouisfed.org/data/MEHOINUSA646N
+median_household_income,USA,2021,70780,nominal USD,measured,Census via FRED MEHOINUSA646N; https://fred.stlouisfed.org/data/MEHOINUSA646N
+median_household_income,USA,2022,74580,nominal USD,measured,Census via FRED MEHOINUSA646N; https://fred.stlouisfed.org/data/MEHOINUSA646N
+median_household_income,USA,2023,80610,nominal USD,measured,Census via FRED MEHOINUSA646N; https://fred.stlouisfed.org/data/MEHOINUSA646N
+median_household_income,USA,2024,83160,nominal USD,measured,Census via FRED MEHOINUSA646N; https://fred.stlouisfed.org/data/MEHOINUSA646N
+median_household_income,USA,2025,87460,nominal USD,measured,Census via FRED MEHOINUSA646N; https://fred.stlouisfed.org/data/MEHOINUSA646N
+price_to_income,USA,2000,3.99,median new home price over median household income,estimate,Computed: MSPUS over MEHOINUSA646N; https://fred.stlouisfed.org/data/MSPUS
+price_to_income,USA,2001,4.099,median new home price over median household income,estimate,Computed: MSPUS over MEHOINUSA646N; https://fred.stlouisfed.org/data/MSPUS
+price_to_income,USA,2002,4.386,median new home price over median household income,estimate,Computed: MSPUS over MEHOINUSA646N; https://fred.stlouisfed.org/data/MSPUS
+price_to_income,USA,2003,4.435,median new home price over median household income,estimate,Computed: MSPUS over MEHOINUSA646N; https://fred.stlouisfed.org/data/MSPUS
+price_to_income,USA,2004,4.921,median new home price over median household income,estimate,Computed: MSPUS over MEHOINUSA646N; https://fred.stlouisfed.org/data/MSPUS
+price_to_income,USA,2005,5.106,median new home price over median household income,estimate,Computed: MSPUS over MEHOINUSA646N; https://fred.stlouisfed.org/data/MSPUS
+price_to_income,USA,2006,5.057,median new home price over median household income,estimate,Computed: MSPUS over MEHOINUSA646N; https://fred.stlouisfed.org/data/MSPUS
+price_to_income,USA,2007,4.877,median new home price over median household income,estimate,Computed: MSPUS over MEHOINUSA646N; https://fred.stlouisfed.org/data/MSPUS
+price_to_income,USA,2008,4.564,median new home price over median household income,estimate,Computed: MSPUS over MEHOINUSA646N; https://fred.stlouisfed.org/data/MSPUS
+price_to_income,USA,2009,4.332,median new home price over median household income,estimate,Computed: MSPUS over MEHOINUSA646N; https://fred.stlouisfed.org/data/MSPUS
+price_to_income,USA,2010,4.519,median new home price over median household income,estimate,Computed: MSPUS over MEHOINUSA646N; https://fred.stlouisfed.org/data/MSPUS
+price_to_income,USA,2011,4.494,median new home price over median household income,estimate,Computed: MSPUS over MEHOINUSA646N; https://fred.stlouisfed.org/data/MSPUS
+price_to_income,USA,2012,4.79,median new home price over median household income,estimate,Computed: MSPUS over MEHOINUSA646N; https://fred.stlouisfed.org/data/MSPUS
+price_to_income,USA,2013,4.968,median new home price over median household income,estimate,Computed: MSPUS over MEHOINUSA646N; https://fred.stlouisfed.org/data/MSPUS
+price_to_income,USA,2014,5.326,median new home price over median household income,estimate,Computed: MSPUS over MEHOINUSA646N; https://fred.stlouisfed.org/data/MSPUS
+price_to_income,USA,2015,5.204,median new home price over median household income,estimate,Computed: MSPUS over MEHOINUSA646N; https://fred.stlouisfed.org/data/MSPUS
+price_to_income,USA,2016,5.168,median new home price over median household income,estimate,Computed: MSPUS over MEHOINUSA646N; https://fred.stlouisfed.org/data/MSPUS
+price_to_income,USA,2017,5.274,median new home price over median household income,estimate,Computed: MSPUS over MEHOINUSA646N; https://fred.stlouisfed.org/data/MSPUS
+price_to_income,USA,2018,5.148,median new home price over median household income,estimate,Computed: MSPUS over MEHOINUSA646N; https://fred.stlouisfed.org/data/MSPUS
+price_to_income,USA,2019,4.662,median new home price over median household income,estimate,Computed: MSPUS over MEHOINUSA646N; https://fred.stlouisfed.org/data/MSPUS
+price_to_income,USA,2020,4.825,median new home price over median household income,estimate,Computed: MSPUS over MEHOINUSA646N; https://fred.stlouisfed.org/data/MSPUS
+price_to_income,USA,2021,5.411,median new home price over median household income,estimate,Computed: MSPUS over MEHOINUSA646N; https://fred.stlouisfed.org/data/MSPUS
+price_to_income,USA,2022,5.805,median new home price over median household income,estimate,Computed: MSPUS over MEHOINUSA646N; https://fred.stlouisfed.org/data/MSPUS
+price_to_income,USA,2023,5.291,median new home price over median household income,estimate,Computed: MSPUS over MEHOINUSA646N; https://fred.stlouisfed.org/data/MSPUS
+price_to_income,USA,2024,5.038,median new home price over median household income,estimate,Computed: MSPUS over MEHOINUSA646N; https://fred.stlouisfed.org/data/MSPUS
+price_to_income,USA,2025,4.75,median new home price over median household income,estimate,Computed: MSPUS over MEHOINUSA646N; https://fred.stlouisfed.org/data/MSPUS
+supply_elasticity_avg_weighted,USA,2000,1.75,percent housing per percent price; long run; population weighted metros,estimate,Saiz 2010 QJE; https://www.almendron.com/tribuna/wp-content/uploads/2017/07/the-quarterly-journal-of-economics-2010-saiz-1253-96.pdf
+supply_elasticity_avg_unweighted,USA,2000,2.5,percent housing per percent price; long run; metros,estimate,Saiz 2010 QJE; https://www.almendron.com/tribuna/wp-content/uploads/2017/07/the-quarterly-journal-of-economics-2010-saiz-1253-96.pdf
+supply_elasticity_miami,USA,2000,0.6,percent housing per percent price; long run,estimate,Saiz 2010 QJE; https://www.almendron.com/tribuna/wp-content/uploads/2017/07/the-quarterly-journal-of-economics-2010-saiz-1253-96.pdf
+supply_elasticity_los_angeles,USA,2000,0.63,percent housing per percent price; long run,estimate,Saiz 2010 QJE; https://www.almendron.com/tribuna/wp-content/uploads/2017/07/the-quarterly-journal-of-economics-2010-saiz-1253-96.pdf
+supply_elasticity_san_francisco,USA,2000,0.66,percent housing per percent price; long run,estimate,Saiz 2010 QJE; https://www.almendron.com/tribuna/wp-content/uploads/2017/07/the-quarterly-journal-of-economics-2010-saiz-1253-96.pdf
+supply_elasticity_san_diego,USA,2000,0.67,percent housing per percent price; long run,estimate,Saiz 2010 QJE; https://www.almendron.com/tribuna/wp-content/uploads/2017/07/the-quarterly-journal-of-economics-2010-saiz-1253-96.pdf
+supply_elasticity_new_york,USA,2000,0.76,percent housing per percent price; long run,estimate,Saiz 2010 QJE; https://www.almendron.com/tribuna/wp-content/uploads/2017/07/the-quarterly-journal-of-economics-2010-saiz-1253-96.pdf
+supply_elasticity_chicago,USA,2000,0.81,percent housing per percent price; long run,estimate,Saiz 2010 QJE; https://www.almendron.com/tribuna/wp-content/uploads/2017/07/the-quarterly-journal-of-economics-2010-saiz-1253-96.pdf
+supply_elasticity_boston,USA,2000,0.86,percent housing per percent price; long run,estimate,Saiz 2010 QJE; https://www.almendron.com/tribuna/wp-content/uploads/2017/07/the-quarterly-journal-of-economics-2010-saiz-1253-96.pdf
+supply_elasticity_seattle,USA,2000,0.88,percent housing per percent price; long run,estimate,Saiz 2010 QJE; https://www.almendron.com/tribuna/wp-content/uploads/2017/07/the-quarterly-journal-of-economics-2010-saiz-1253-96.pdf
+supply_elasticity_portland,USA,2000,1.07,percent housing per percent price; long run,estimate,Saiz 2010 QJE; https://www.almendron.com/tribuna/wp-content/uploads/2017/07/the-quarterly-journal-of-economics-2010-saiz-1253-96.pdf
+supply_elasticity_minneapolis,USA,2000,1.45,percent housing per percent price; long run,estimate,Saiz 2010 QJE; https://www.almendron.com/tribuna/wp-content/uploads/2017/07/the-quarterly-journal-of-economics-2010-saiz-1253-96.pdf
+supply_elasticity_denver,USA,2000,1.53,percent housing per percent price; long run,estimate,Saiz 2010 QJE; https://www.almendron.com/tribuna/wp-content/uploads/2017/07/the-quarterly-journal-of-economics-2010-saiz-1253-96.pdf
+supply_elasticity_washington_dc,USA,2000,1.61,percent housing per percent price; long run,estimate,Saiz 2010 QJE; https://www.almendron.com/tribuna/wp-content/uploads/2017/07/the-quarterly-journal-of-economics-2010-saiz-1253-96.pdf
+supply_elasticity_phoenix,USA,2000,1.61,percent housing per percent price; long run,estimate,Saiz 2010 QJE; https://www.almendron.com/tribuna/wp-content/uploads/2017/07/the-quarterly-journal-of-economics-2010-saiz-1253-96.pdf
+supply_elasticity_dallas,USA,2000,2.18,percent housing per percent price; long run,estimate,Saiz 2010 QJE; https://www.almendron.com/tribuna/wp-content/uploads/2017/07/the-quarterly-journal-of-economics-2010-saiz-1253-96.pdf
+supply_elasticity_houston,USA,2000,2.3,percent housing per percent price; long run,estimate,Saiz 2010 QJE; https://www.almendron.com/tribuna/wp-content/uploads/2017/07/the-quarterly-journal-of-economics-2010-saiz-1253-96.pdf
+supply_elasticity_atlanta,USA,2000,2.55,percent housing per percent price; long run,estimate,Saiz 2010 QJE; https://www.almendron.com/tribuna/wp-content/uploads/2017/07/the-quarterly-journal-of-economics-2010-saiz-1253-96.pdf
+supply_elasticity_austin,USA,2000,3.0,percent housing per percent price; long run,estimate,Saiz 2010 QJE; https://www.almendron.com/tribuna/wp-content/uploads/2017/07/the-quarterly-journal-of-economics-2010-saiz-1253-96.pdf
+supply_elasticity_charlotte,USA,2000,3.09,percent housing per percent price; long run,estimate,Saiz 2010 QJE; https://www.almendron.com/tribuna/wp-content/uploads/2017/07/the-quarterly-journal-of-economics-2010-saiz-1253-96.pdf
+supply_elasticity_indianapolis,USA,2000,4.0,percent housing per percent price; long run,estimate,Saiz 2010 QJE; https://www.almendron.com/tribuna/wp-content/uploads/2017/07/the-quarterly-journal-of-economics-2010-saiz-1253-96.pdf
+supply_elasticity_low_regulation,USA,2000,1.76,25th percentile Wharton index; 1 million people; average land,estimate,Saiz 2010 QJE; https://www.almendron.com/tribuna/wp-content/uploads/2017/07/the-quarterly-journal-of-economics-2010-saiz-1253-96.pdf
+supply_elasticity_high_regulation,USA,2000,1.38,75th percentile Wharton index; 1 million people; average land,estimate,Saiz 2010 QJE; https://www.almendron.com/tribuna/wp-content/uploads/2017/07/the-quarterly-journal-of-economics-2010-saiz-1253-96.pdf
+supply_elasticity_easy_land,USA,2000,2.45,25th percentile unavailable land; average regulation,estimate,Saiz 2010 QJE; https://www.almendron.com/tribuna/wp-content/uploads/2017/07/the-quarterly-journal-of-economics-2010-saiz-1253-96.pdf
+supply_elasticity_scarce_land,USA,2000,1.25,75th percentile unavailable land; average regulation,estimate,Saiz 2010 QJE; https://www.almendron.com/tribuna/wp-content/uploads/2017/07/the-quarterly-journal-of-economics-2010-saiz-1253-96.pdf
+tract_floorspace_supply_elasticity,USA,2024,0.5,percent floor space per percent price; urban tract average; year of publication,estimate,Baum-Snow and Han 2024 JPE; https://ideas.repec.org/a/ucp/jpolec/doi10.1086-728110.html
+tract_unit_supply_elasticity,USA,2024,0.3,percent units per percent price; urban tract average; year of publication,estimate,Baum-Snow and Han 2024 JPE; https://ideas.repec.org/a/ucp/jpolec/doi10.1086-728110.html
+regulation_share_new_home_price_total,USA,2026,0.264,fraction of new single-family price; industry survey,estimate,NAHB 2026 builder and developer survey; https://www.nahb.org/news-and-economics/housing-economics-plus/special-studies/special-studies-pages/government-regulation-in-the-price-of-new-homes-2026
+regulation_share_new_home_price_development,USA,2026,0.094,fraction of new single-family price; industry survey,estimate,NAHB 2026 builder and developer survey; https://www.nahb.org/news-and-economics/housing-economics-plus/special-studies/special-studies-pages/government-regulation-in-the-price-of-new-homes-2026
+regulation_share_new_home_price_construction,USA,2026,0.17,fraction of new single-family price; industry survey,estimate,NAHB 2026 builder and developer survey; https://www.nahb.org/news-and-economics/housing-economics-plus/special-studies/special-studies-pages/government-regulation-in-the-price-of-new-homes-2026
+regulation_share_new_home_price_zoning_application,USA,2026,0.014,fraction of new single-family price; industry survey,estimate,NAHB 2026 builder and developer survey; https://www.nahb.org/news-and-economics/housing-economics-plus/special-studies/special-studies-pages/government-regulation-in-the-price-of-new-homes-2026
+regulation_share_new_home_price_development_fees_studies,USA,2026,0.022,fraction of new single-family price; industry survey,estimate,NAHB 2026 builder and developer survey; https://www.nahb.org/news-and-economics/housing-economics-plus/special-studies/special-studies-pages/government-regulation-in-the-price-of-new-homes-2026
+regulation_share_new_home_price_land_dedication,USA,2026,0.027,fraction of new single-family price; industry survey,estimate,NAHB 2026 builder and developer survey; https://www.nahb.org/news-and-economics/housing-economics-plus/special-studies/special-studies-pages/government-regulation-in-the-price-of-new-homes-2026
+regulation_share_new_home_price_development_design_standards,USA,2026,0.021,fraction of new single-family price; industry survey,estimate,NAHB 2026 builder and developer survey; https://www.nahb.org/news-and-economics/housing-economics-plus/special-studies/special-studies-pages/government-regulation-in-the-price-of-new-homes-2026
+regulation_share_new_home_price_development_labor_rules,USA,2026,0.005,fraction of new single-family price; industry survey,estimate,NAHB 2026 builder and developer survey; https://www.nahb.org/news-and-economics/housing-economics-plus/special-studies/special-studies-pages/government-regulation-in-the-price-of-new-homes-2026
+regulation_share_new_home_price_development_delay,USA,2026,0.005,fraction of new single-family price; industry survey,estimate,NAHB 2026 builder and developer survey; https://www.nahb.org/news-and-economics/housing-economics-plus/special-studies/special-studies-pages/government-regulation-in-the-price-of-new-homes-2026
+regulation_share_new_home_price_construction_fees,USA,2026,0.04,fraction of new single-family price; industry survey,estimate,NAHB 2026 builder and developer survey; https://www.nahb.org/news-and-economics/housing-economics-plus/special-studies/special-studies-pages/government-regulation-in-the-price-of-new-homes-2026
+regulation_share_new_home_price_code_changes_10_years,USA,2026,0.081,fraction of new single-family price; industry survey,estimate,NAHB 2026 builder and developer survey; https://www.nahb.org/news-and-economics/housing-economics-plus/special-studies/special-studies-pages/government-regulation-in-the-price-of-new-homes-2026
+regulation_share_new_home_price_architectural_standards,USA,2026,0.032,fraction of new single-family price; industry survey,estimate,NAHB 2026 builder and developer survey; https://www.nahb.org/news-and-economics/housing-economics-plus/special-studies/special-studies-pages/government-regulation-in-the-price-of-new-homes-2026
+regulation_share_new_home_price_construction_labor_rules,USA,2026,0.014,fraction of new single-family price; industry survey,estimate,NAHB 2026 builder and developer survey; https://www.nahb.org/news-and-economics/housing-economics-plus/special-studies/special-studies-pages/government-regulation-in-the-price-of-new-homes-2026
+regulation_share_new_home_price_construction_delay,USA,2026,0.003,fraction of new single-family price; industry survey,estimate,NAHB 2026 builder and developer survey; https://www.nahb.org/news-and-economics/housing-economics-plus/special-studies/special-studies-pages/government-regulation-in-the-price-of-new-homes-2026
+regulation_cost_per_new_home,USA,2011,65224,nominal USD per new single-family home; industry survey,estimate,NAHB 2026 builder and developer survey; https://www.nahb.org/news-and-economics/housing-economics-plus/special-studies/special-studies-pages/government-regulation-in-the-price-of-new-homes-2026
+regulation_cost_per_new_home,USA,2016,84671,nominal USD per new single-family home; industry survey,estimate,NAHB 2026 builder and developer survey; https://www.nahb.org/news-and-economics/housing-economics-plus/special-studies/special-studies-pages/government-regulation-in-the-price-of-new-homes-2026
+regulation_cost_per_new_home,USA,2021,93870,nominal USD per new single-family home; industry survey,estimate,NAHB 2026 builder and developer survey; https://www.nahb.org/news-and-economics/housing-economics-plus/special-studies/special-studies-pages/government-regulation-in-the-price-of-new-homes-2026
+regulation_cost_per_new_home,USA,2026,131734,nominal USD per new single-family home; industry survey,estimate,NAHB 2026 builder and developer survey; https://www.nahb.org/news-and-economics/housing-economics-plus/special-studies/special-studies-pages/government-regulation-in-the-price-of-new-homes-2026
+permit_ready_land_premium_la,USA,2026,0.5,fraction over unpermitted land price; Los Angeles; year of paper,estimate,Soltas and Gruber 2026; https://gceps.princeton.edu/wp-content/uploads/2026/07/wp352_Soltas-Gruber_PermittingHousing.pdf
+permit_ready_completion_gain_la,USA,2026,0.1,added probability of completion in 4 years; Los Angeles,estimate,Soltas and Gruber 2026; https://gceps.princeton.edu/wp-content/uploads/2026/07/wp352_Soltas-Gruber_PermittingHousing.pdf
+permitting_share_price_cost_gap_la,USA,2026,0.333,fraction of gap between home price and construction cost; Los Angeles,estimate,Soltas and Gruber 2026; https://gceps.princeton.edu/wp-content/uploads/2026/07/wp352_Soltas-Gruber_PermittingHousing.pdf
+output_gain_25pct_faster_approval_la,USA,2022,0.127,fraction more multifamily units 2010-2022; Los Angeles,estimate,Gabriel and Kung via search excerpt; https://anderson.ucla.edu/sites/default/files/document/2024-06/2024-10wp-sg-ec.pdf
+housing_shortage_freddie_mac,USA,2024,3.7,million units,estimate,CRS Insight IN12628; https://www.congress.gov/crs_external_products/IN/PDF/IN12628/IN12628.1.pdf
+housing_shortage_zillow,USA,2023,4.7,million units,estimate,CRS Insight IN12628; https://www.congress.gov/crs_external_products/IN/PDF/IN12628/IN12628.1.pdf
+housing_shortage_brookings,USA,2023,4.9,million units,estimate,CRS Insight IN12628; https://www.congress.gov/crs_external_products/IN/PDF/IN12628/IN12628.1.pdf
+housing_shortage_up_for_growth,USA,2022,3.85,million units,estimate,CRS Insight IN12628; https://www.congress.gov/crs_external_products/IN/PDF/IN12628/IN12628.1.pdf
+housing_shortage_nar,USA,2020,5.5,million units,estimate,CRS Insight IN12628; https://www.congress.gov/crs_external_products/IN/PDF/IN12628/IN12628.1.pdf
+housing_shortage_nahb,USA,2026,1.2,million units,estimate,NAHB 2026 builder and developer survey; https://www.nahb.org/news-and-economics/housing-economics-plus/special-studies/special-studies-pages/government-regulation-in-the-price-of-new-homes-2026
+rent_control_supply_effect_sf,USA,2019,-0.15,fraction change in rental supply by treated landlords; year of publication,estimate,Diamond McQuade Qian 2019 via search excerpt; https://www.nber.org/papers/w24181.pdf
+rent_control_citywide_rent_effect_sf,USA,2019,0.051,fraction change in citywide rent; year of publication,estimate,Diamond McQuade Qian 2019 via search excerpt; https://www.nber.org/papers/w24181.pdf
+rent_control_property_value_effect_st_paul,USA,2022,-0.065,fraction change; midpoint of 0.06 to 0.07,estimate,Ahern and Giacoletti 2022 via search excerpt; https://www.nber.org/system/files/working_papers/w30083/w30083.pdf
+rent_control_rental_property_value_effect_st_paul,USA,2022,-0.12,fraction change; rental properties,estimate,Ahern and Giacoletti 2022 via search excerpt; https://www.nber.org/system/files/working_papers/w30083/w30083.pdf
+upzoning_rent_effect_auckland_small,NZL,2022,-0.22,fraction vs synthetic control; three bedroom rents about six years after 2016; low end,estimate,Greenaway-McGrevy and So 2024 via search excerpt; https://cdn.auckland.ac.nz/assets/business/about/our-research/research-institutes-and-centres/Economic-Policy-Centre--EPC-/WP016.pdf
+upzoning_rent_effect_auckland_large,NZL,2022,-0.35,fraction vs synthetic control; three bedroom rents about six years after 2016; high end,estimate,Greenaway-McGrevy and So 2024 via search excerpt; https://cdn.auckland.ac.nz/assets/business/about/our-research/research-institutes-and-centres/Economic-Policy-Centre--EPC-/WP016.pdf
+upzoning_permit_multiplier_auckland,NZL,2021,2.0,ratio of permits per head to counterfactual within five years,estimate,Greenaway-McGrevy WP017 via search excerpt; https://www.auckland.ac.nz/assets/business/our-research/docs/economic-policy-centre/EPC-WP017.pdf
+housing_stock_growth_austin,USA,2024,0.3,fraction growth 2015 to 2024,measured,Pew 2026 via search excerpt; https://pew.org/en/research-and-analysis/articles/2026/03/18/austins-surge-of-new-housing-construction-drove-down-rents-
+housing_stock_growth_us_pew,USA,2024,0.09,fraction growth 2015 to 2024,measured,Pew 2026 via search excerpt; https://pew.org/en/research-and-analysis/articles/2026/03/18/austins-surge-of-new-housing-construction-drove-down-rents-
+nominal_rent_change_austin,USA,2025,-0.04,fraction change in asking rent 2021 to 2025,measured,Pew 2026 via search excerpt; https://pew.org/en/research-and-analysis/articles/2026/03/18/austins-surge-of-new-housing-construction-drove-down-rents-
+real_rent_change_austin,USA,2025,-0.19,fraction change in asking rent 2021 to 2025 after inflation,measured,Pew 2026 via search excerpt; https://pew.org/en/research-and-analysis/articles/2026/03/18/austins-surge-of-new-housing-construction-drove-down-rents-
+multifamily_permits_minneapolis,USA,2019,4646,units permitted in buildings of 5 or more,measured,Minneapolis Fed 2026; https://www.minneapolisfed.org/article/2026/minneapolis-2040-plan-indicators-point-to-stable-rents-stalled-development
+multifamily_permits_minneapolis,USA,2023,1043,units permitted in buildings of 5 or more,measured,Minneapolis Fed 2026; https://www.minneapolisfed.org/article/2026/minneapolis-2040-plan-indicators-point-to-stable-rents-stalled-development
+multifamily_permits_minneapolis,USA,2024,351,units permitted in buildings of 5 or more,measured,Minneapolis Fed 2026; https://www.minneapolisfed.org/article/2026/minneapolis-2040-plan-indicators-point-to-stable-rents-stalled-development
+multifamily_permits_minneapolis,USA,2025,300,units permitted in buildings of 5 or more,measured,Minneapolis Fed 2026; https://www.minneapolisfed.org/article/2026/minneapolis-2040-plan-indicators-point-to-stable-rents-stalled-development
+missing_middle_units_minneapolis,USA,2025,317,units in 2 to 4 unit buildings permitted 2020 to 2025,measured,Minneapolis Fed 2026; https://www.minneapolisfed.org/article/2026/minneapolis-2040-plan-indicators-point-to-stable-rents-stalled-development
+real_rent_change_minneapolis,USA,2026,-0.19,fraction change January 2020 to August 2026; computed from 1777 and 1436 USD,estimate,Minneapolis Fed 2026; https://www.minneapolisfed.org/article/2026/minneapolis-2040-plan-indicators-point-to-stable-rents-stalled-development
+adu_permits_california,USA,2018,8908,permits; another source gives 9003,measured,HCD via search excerpt; https://labusinessjournal.com/real-estate/l-a-leads-state-in-adu-development/
+adu_permits_california,USA,2025,32265,permits,measured,HCD via search excerpt; https://labusinessjournal.com/real-estate/l-a-leads-state-in-adu-development/
+adu_share_permits_california,USA,2025,0.26,fraction of statewide housing permits,measured,State data via search excerpt; https://www.thecooldown.com/green-home/los-angeles-backyard-home-permits-california/
+middle_housing_share_portland,USA,2025,0.26,fraction of new units approved within three years of legalization,measured,Sightline 2025 via search excerpt; https://www.sightline.org/2025/06/04/oregons-zoning-reforms-are-working-but-they-need-some-upgrades/
+townhouses_built_houston,USA,2020,34000,units built 2007 to 2020; at least,measured,Pew 2023 via search excerpt; https://www.pew.org/zh/research-and-analysis/issue-briefs/2023/09/lot-size-reform-unlocks-affordable-homeownership-in-houston
+new_building_nearby_rent_effect,USA,2023,-0.06,fraction change in nearby rents; midpoint of 0.05 to 0.07; year of publication,estimate,Asquith Mast Reed via search excerpt; https://research.upjohn.org/up_workingpapers/316
+airbnb_rent_elasticity,USA,2020,0.018,percent rent per percent more listings,estimate,Barron Kung Proserpio via search excerpt; https://papers.ssrn.com/abstract=3006832
+airbnb_house_price_elasticity,USA,2020,0.026,percent price per percent more listings,estimate,Barron Kung Proserpio via search excerpt; https://papers.ssrn.com/abstract=3006832
+parking_cost_underground,USA,2026,73000,USD per space; mean of 17 US cities,estimate,UCLA ITS 2026 via search excerpt; https://www.its.ucla.edu/2026/02/19/no-such-thing-as-free-parking
+parking_cost_structure,USA,2026,52000,USD per space; mean of 17 US cities,estimate,UCLA ITS 2026 via search excerpt; https://www.its.ucla.edu/2026/02/19/no-such-thing-as-free-parking
+zoning_tax_san_francisco,USA,2018,400000,USD per quarter acre; approximate data year,estimate,Gyourko and Krimmel 2021 via search excerpt; https://www.nber.org/papers/w28993
+zoning_tax_la_ny_seattle,USA,2018,175000,USD per quarter acre; midpoint of 150000 to 200000; approximate data year,estimate,Gyourko and Krimmel 2021 via search excerpt; https://www.nber.org/papers/w28993
+construction_productivity_growth,USA,2020,-0.01,annual labor productivity growth 1970 to 2020,estimate,Goolsbee and Syverson via search excerpt; https://chicagobooth.edu/review/us-construction-has-productivity-problem
+construction_productivity_change_1970_2020,USA,2020,-0.4,fraction change in value added per worker,estimate,Goolsbee and Syverson via search excerpt; https://chicagobooth.edu/review/us-construction-has-productivity-problem
+inclusionary_zoning_price_effect,USA,2005,0.025,fraction faster price growth; midpoint of 0.02 to 0.03; California 1988 to 2005,estimate,Bento et al 2009 via search excerpt; https://www.huduser.gov/periodicals/cityscpe/vol11num2/ch1.pdf
+mid_repeal_house_price_effect,USA,2018,-0.042,fraction change in steady state; year of publication,estimate,Sommer and Sullivan via search excerpt; https://www.aeaweb.org/research/mortgage-interest-tax-deduction-implications-housing-prices
+mid_repeal_homeownership_effect,USA,2018,0.05,change in homeownership share; 0.65 to 0.70,estimate,Sommer and Sullivan via search excerpt; https://www.aeaweb.org/research/mortgage-interest-tax-deduction-implications-housing-prices
+public_housing_crowd_out,USA,1990,0.6,private units lost per subsidized unit; midpoint of 0.50 to 0.70,estimate,Eriksen slides via search excerpt; https://conference.nber.org/conf_papers/f240610/f240610.slides.pdf
+lihtc_crowd_out_soltas,USA,2024,0.75,private units lost per subsidized unit; own definition; year of paper,estimate,Eriksen slides via search excerpt; https://conference.nber.org/conf_papers/f240610/f240610.slides.pdf
+lihtc_crowd_out_baum_snow_marion,USA,2009,0.2,private rental units lost per subsidized unit; year of paper,estimate,Eriksen slides via search excerpt; https://conference.nber.org/conf_papers/f240610/f240610.slides.pdf
+prop13_owner_tenure_effect,USA,2000,1.04,extra years of average owner tenure 1970 to 2000; California,estimate,Wasi and White 2005 via search excerpt; https://nber.org/papers/w11108
+homeless_count,USA,2024,771480,people on one night in January,measured,HUD AHAR via search excerpt; https://nlihc.org/resource/hud-2025-annual-homelessness-assessment-report-finds-first-reduction-overall-homelessness
+homeless_count,USA,2025,745652,people on one night in January,measured,HUD AHAR via search excerpt; https://nlihc.org/resource/hud-2025-annual-homelessness-assessment-report-finds-first-reduction-overall-homelessness
+nonprofit_housing_private_rent_effect,AUT,2023,-0.05,fraction change in unregulated private rents; year of publication,estimate,WIFO via search excerpt; https://www.wifo.ac.at/wp-content/uploads/upload-2157/rb_2023_006_.pdf
+land_tax_new_units_effect_pittsburgh,USA,1987,0.14,fraction more units after a 5 percent building tax cut; year of publication,estimate,Bourassa 1987 secondary summary; https://www.progress.org/wiki/bourassa-pittsburgh-lvt-housing/

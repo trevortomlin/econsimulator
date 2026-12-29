@@ -1,0 +1,591 @@
+series,country,year,value,unit,quality,source
+us_generation_other_renewables,USA,2000,14.09,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_other_renewables,USA,2001,14.89,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_other_renewables,USA,2002,16.14,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_other_renewables,USA,2003,16.85,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_other_renewables,USA,2004,16.95,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_other_renewables,USA,2005,16.64,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_other_renewables,USA,2006,16.51,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_other_renewables,USA,2007,16.7,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_other_renewables,USA,2008,17.32,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_other_renewables,USA,2009,17.47,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_other_renewables,USA,2010,17.83,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_other_renewables,USA,2011,18.14,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_other_renewables,USA,2012,18.26,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_other_renewables,USA,2013,18.76,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_other_renewables,USA,2014,19.08,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_other_renewables,USA,2015,19.12,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_other_renewables,USA,2016,19.16,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_other_renewables,USA,2017,19.04,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_other_renewables,USA,2018,18.69,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_other_renewables,USA,2019,17.87,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_other_renewables,USA,2020,18.09,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_other_renewables,USA,2021,18.24,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_other_renewables,USA,2022,18.16,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_other_renewables,USA,2023,18.45,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_other_renewables,USA,2024,17.52,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_other_renewables,USA,2025,17.7,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_bioenergy,USA,2000,60.73,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_bioenergy,USA,2001,49.75,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_bioenergy,USA,2002,53.71,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_bioenergy,USA,2003,53.34,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_bioenergy,USA,2004,53.54,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_bioenergy,USA,2005,54.28,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_bioenergy,USA,2006,54.86,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_bioenergy,USA,2007,55.54,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_bioenergy,USA,2008,55.03,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_bioenergy,USA,2009,54.49,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_bioenergy,USA,2010,56.09,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_bioenergy,USA,2011,56.67,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_bioenergy,USA,2012,57.62,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_bioenergy,USA,2013,60.86,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_bioenergy,USA,2014,63.99,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_bioenergy,USA,2015,63.63,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_bioenergy,USA,2016,62.76,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_bioenergy,USA,2017,62.73,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_bioenergy,USA,2018,61.83,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_bioenergy,USA,2019,57.51,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_bioenergy,USA,2020,54.7,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_bioenergy,USA,2021,54.25,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_bioenergy,USA,2022,51.85,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_bioenergy,USA,2023,47.2,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_bioenergy,USA,2024,46.42,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_bioenergy,USA,2025,46.19,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_solar,USA,2000,0.49,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_solar,USA,2001,0.54,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_solar,USA,2002,0.55,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_solar,USA,2003,0.53,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_solar,USA,2004,0.58,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_solar,USA,2005,0.55,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_solar,USA,2006,0.51,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_solar,USA,2007,0.61,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_solar,USA,2008,0.86,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_solar,USA,2009,0.89,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_solar,USA,2010,1.21,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_solar,USA,2011,1.82,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_solar,USA,2012,4.33,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_solar,USA,2013,9.04,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_solar,USA,2014,28.92,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_solar,USA,2015,39.03,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_solar,USA,2016,54.87,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_solar,USA,2017,77.28,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_solar,USA,2018,93.36,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_solar,USA,2019,106.89,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_solar,USA,2020,130.72,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_solar,USA,2021,164.42,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_solar,USA,2022,205.07,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_solar,USA,2023,238.94,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_solar,USA,2024,303.75,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_solar,USA,2025,388.82,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_wind,USA,2000,5.59,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_wind,USA,2001,6.74,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_wind,USA,2002,10.35,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_wind,USA,2003,11.19,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_wind,USA,2004,14.14,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_wind,USA,2005,17.81,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_wind,USA,2006,26.59,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_wind,USA,2007,34.45,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_wind,USA,2008,55.36,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_wind,USA,2009,73.89,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_wind,USA,2010,94.65,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_wind,USA,2011,120.18,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_wind,USA,2012,140.82,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_wind,USA,2013,167.84,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_wind,USA,2014,181.65,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_wind,USA,2015,190.72,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_wind,USA,2016,226.99,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_wind,USA,2017,254.3,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_wind,USA,2018,272.67,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_wind,USA,2019,295.88,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_wind,USA,2020,337.94,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_wind,USA,2021,378.2,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_wind,USA,2022,434.3,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_wind,USA,2023,421.14,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_wind,USA,2024,451.9,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_wind,USA,2025,464.39,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_hydro,USA,2000,270.03,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_hydro,USA,2001,208.14,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_hydro,USA,2002,255.59,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_hydro,USA,2003,267.27,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_hydro,USA,2004,259.93,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_hydro,USA,2005,263.76,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_hydro,USA,2006,282.69,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_hydro,USA,2007,240.61,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_hydro,USA,2008,248.54,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_hydro,USA,2009,268.82,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_hydro,USA,2010,254.7,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_hydro,USA,2011,312.93,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_hydro,USA,2012,271.29,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_hydro,USA,2013,263.88,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_hydro,USA,2014,253.19,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_hydro,USA,2015,243.99,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_hydro,USA,2016,261.13,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_hydro,USA,2017,293.84,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_hydro,USA,2018,286.62,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_hydro,USA,2019,282.61,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_hydro,USA,2020,279.95,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_hydro,USA,2021,246.47,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_hydro,USA,2022,248.76,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_hydro,USA,2023,239.01,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_hydro,USA,2024,237.04,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_hydro,USA,2025,241.7,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_nuclear,USA,2000,753.89,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_nuclear,USA,2001,768.83,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_nuclear,USA,2002,780.06,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_nuclear,USA,2003,763.73,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_nuclear,USA,2004,788.53,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_nuclear,USA,2005,781.99,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_nuclear,USA,2006,787.22,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_nuclear,USA,2007,806.42,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_nuclear,USA,2008,806.21,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_nuclear,USA,2009,798.85,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_nuclear,USA,2010,806.97,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_nuclear,USA,2011,790.2,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_nuclear,USA,2012,769.33,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_nuclear,USA,2013,789.02,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_nuclear,USA,2014,797.17,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_nuclear,USA,2015,797.18,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_nuclear,USA,2016,805.69,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_nuclear,USA,2017,804.95,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_nuclear,USA,2018,807.08,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_nuclear,USA,2019,809.41,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_nuclear,USA,2020,789.88,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_nuclear,USA,2021,779.65,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_nuclear,USA,2022,771.54,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_nuclear,USA,2023,774.87,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_nuclear,USA,2024,781.86,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_nuclear,USA,2025,784.78,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_gas,USA,2000,614.99,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_gas,USA,2001,639.13,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_gas,USA,2002,691.01,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_gas,USA,2003,649.91,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_gas,USA,2004,710.1,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_gas,USA,2005,760.96,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_gas,USA,2006,816.44,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_gas,USA,2007,896.59,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_gas,USA,2008,882.98,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_gas,USA,2009,920.98,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_gas,USA,2010,987.7,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_gas,USA,2011,1013.69,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_gas,USA,2012,1225.89,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_gas,USA,2013,1124.84,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_gas,USA,2014,1126.61,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_gas,USA,2015,1333.48,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_gas,USA,2016,1378.31,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_gas,USA,2017,1296.44,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_gas,USA,2018,1469.13,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_gas,USA,2019,1585.81,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_gas,USA,2020,1624.17,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_gas,USA,2021,1579.19,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_gas,USA,2022,1687.06,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_gas,USA,2023,1806.06,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_gas,USA,2024,1869.9,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_gas,USA,2025,1807.34,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_oil,USA,2000,116.02,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_oil,USA,2001,135.59,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_oil,USA,2002,103.69,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_oil,USA,2003,132.38,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_oil,USA,2004,129.88,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_oil,USA,2005,126.13,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_oil,USA,2006,71.61,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_oil,USA,2007,75.19,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_oil,USA,2008,55.43,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_oil,USA,2009,48.53,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_oil,USA,2010,47.5,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_oil,USA,2011,41.81,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_oil,USA,2012,39.09,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_oil,USA,2013,40.26,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_oil,USA,2014,43.69,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_oil,USA,2015,44.44,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_oil,USA,2016,39.5,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_oil,USA,2017,37.89,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_oil,USA,2018,42.68,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_oil,USA,2019,37.44,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_oil,USA,2020,34.34,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_oil,USA,2021,35.2,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_oil,USA,2022,38.64,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_oil,USA,2023,33.13,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_oil,USA,2024,30.47,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_oil,USA,2025,31.72,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_coal,USA,2000,1966.27,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_coal,USA,2001,1903.96,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_coal,USA,2002,1933.13,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_coal,USA,2003,1973.74,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_coal,USA,2004,1978.3,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_coal,USA,2005,2012.87,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_coal,USA,2006,1990.51,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_coal,USA,2007,2016.46,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_coal,USA,2008,1985.8,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_coal,USA,2009,1755.9,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_coal,USA,2010,1847.29,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_coal,USA,2011,1733.43,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_coal,USA,2012,1514.04,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_coal,USA,2013,1581.11,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_coal,USA,2014,1581.71,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_coal,USA,2015,1352.4,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_coal,USA,2016,1239.15,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_coal,USA,2017,1205.84,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_coal,USA,2018,1149.49,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_coal,USA,2019,964.96,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_coal,USA,2020,773.39,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_coal,USA,2021,898.0,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_coal,USA,2022,831.51,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_coal,USA,2023,675.11,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_coal,USA,2024,652.16,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_generation_coal,USA,2025,737.15,TWh,measured,Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_wind_solar_share,USA,2000,0.0016,share of generation,estimate,Own arithmetic from Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_wind_solar_share,USA,2001,0.002,share of generation,estimate,Own arithmetic from Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_wind_solar_share,USA,2002,0.0028,share of generation,estimate,Own arithmetic from Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_wind_solar_share,USA,2003,0.003,share of generation,estimate,Own arithmetic from Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_wind_solar_share,USA,2004,0.0037,share of generation,estimate,Own arithmetic from Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_wind_solar_share,USA,2005,0.0046,share of generation,estimate,Own arithmetic from Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_wind_solar_share,USA,2006,0.0067,share of generation,estimate,Own arithmetic from Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_wind_solar_share,USA,2007,0.0085,share of generation,estimate,Own arithmetic from Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_wind_solar_share,USA,2008,0.0137,share of generation,estimate,Own arithmetic from Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_wind_solar_share,USA,2009,0.019,share of generation,estimate,Own arithmetic from Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_wind_solar_share,USA,2010,0.0233,share of generation,estimate,Own arithmetic from Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_wind_solar_share,USA,2011,0.0298,share of generation,estimate,Own arithmetic from Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_wind_solar_share,USA,2012,0.0359,share of generation,estimate,Own arithmetic from Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_wind_solar_share,USA,2013,0.0436,share of generation,estimate,Own arithmetic from Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_wind_solar_share,USA,2014,0.0514,share of generation,estimate,Own arithmetic from Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_wind_solar_share,USA,2015,0.0563,share of generation,estimate,Own arithmetic from Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_wind_solar_share,USA,2016,0.069,share of generation,estimate,Own arithmetic from Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_wind_solar_share,USA,2017,0.0818,share of generation,estimate,Own arithmetic from Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_wind_solar_share,USA,2018,0.0871,share of generation,estimate,Own arithmetic from Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_wind_solar_share,USA,2019,0.0969,share of generation,estimate,Own arithmetic from Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_wind_solar_share,USA,2020,0.1159,share of generation,estimate,Own arithmetic from Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_wind_solar_share,USA,2021,0.1306,share of generation,estimate,Own arithmetic from Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_wind_solar_share,USA,2022,0.1491,share of generation,estimate,Own arithmetic from Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_wind_solar_share,USA,2023,0.1552,share of generation,estimate,Own arithmetic from Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_wind_solar_share,USA,2024,0.1721,share of generation,estimate,Own arithmetic from Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_wind_solar_share,USA,2025,0.1888,share of generation,estimate,Own arithmetic from Ember and Energy Institute via OWID https://ourworldindata.org/grapher/electricity-prod-source-stacked
+us_utility_scale_generation_total,USA,2016,4077.574,TWh,measured,EIA Electric Power Monthly table 1.1 https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01
+us_utility_scale_generation_total,USA,2017,4035.443,TWh,measured,EIA Electric Power Monthly table 1.1 https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01
+us_utility_scale_generation_total,USA,2018,4180.988,TWh,measured,EIA Electric Power Monthly table 1.1 https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01
+us_utility_scale_generation_total,USA,2019,4130.574,TWh,measured,EIA Electric Power Monthly table 1.1 https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01
+us_utility_scale_generation_total,USA,2020,4009.767,TWh,measured,EIA Electric Power Monthly table 1.1 https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01
+us_utility_scale_generation_total,USA,2021,4109.699,TWh,measured,EIA Electric Power Monthly table 1.1 https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01
+us_utility_scale_generation_total,USA,2022,4230.668,TWh,measured,EIA Electric Power Monthly table 1.1 https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01
+us_utility_scale_generation_total,USA,2023,4183.27,TWh,measured,EIA Electric Power Monthly table 1.1 https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01
+us_utility_scale_generation_total,USA,2024,4308.634,TWh,measured,EIA Electric Power Monthly table 1.1 https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01
+us_utility_scale_generation_total,USA,2025,4425.029,TWh,measured,EIA Electric Power Monthly table 1.1 https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01
+us_generation_ytd_oct_coal,USA,2026,574.526,TWh January to October preliminary,measured,EIA Electric Power Monthly table 1.1 https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01
+us_generation_ytd_oct_gas,USA,2026,1579.677,TWh January to October preliminary,measured,EIA Electric Power Monthly table 1.1 https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01
+us_generation_ytd_oct_nuclear,USA,2026,656.324,TWh January to October preliminary,measured,EIA Electric Power Monthly table 1.1 https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01
+us_generation_ytd_oct_hydro,USA,2026,211.866,TWh January to October preliminary,measured,EIA Electric Power Monthly table 1.1 https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01
+us_generation_ytd_oct_solar_all,USA,2026,408.19,TWh January to October preliminary,measured,EIA Electric Power Monthly table 1.1 https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01
+us_generation_ytd_oct_utility_total,USA,2026,3820.783,TWh January to October preliminary,measured,EIA Electric Power Monthly table 1.1 https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01
+retail_price_residential,USA,2015,12.65,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_residential,USA,2016,12.55,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_residential,USA,2017,12.89,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_residential,USA,2018,12.87,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_residential,USA,2019,13.01,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_residential,USA,2020,13.15,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_residential,USA,2021,13.66,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_residential,USA,2022,15.04,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_residential,USA,2023,16.00,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_residential,USA,2024,16.48,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_residential,USA,2025,17.23,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_commercial,USA,2015,10.64,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_commercial,USA,2016,10.43,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_commercial,USA,2017,10.66,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_commercial,USA,2018,10.67,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_commercial,USA,2019,10.68,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_commercial,USA,2020,10.59,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_commercial,USA,2021,11.22,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_commercial,USA,2022,12.41,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_commercial,USA,2023,12.59,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_commercial,USA,2024,12.75,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_commercial,USA,2025,13.37,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_industrial,USA,2015,6.91,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_industrial,USA,2016,6.76,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_industrial,USA,2017,6.88,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_industrial,USA,2018,6.92,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_industrial,USA,2019,6.81,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_industrial,USA,2020,6.67,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_industrial,USA,2021,7.18,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_industrial,USA,2022,8.32,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_industrial,USA,2023,8.04,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_industrial,USA,2024,8.13,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_industrial,USA,2025,8.51,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_all_sectors,USA,2015,10.41,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_all_sectors,USA,2016,10.27,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_all_sectors,USA,2017,10.48,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_all_sectors,USA,2018,10.53,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_all_sectors,USA,2019,10.54,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_all_sectors,USA,2020,10.59,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_all_sectors,USA,2021,11.10,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_all_sectors,USA,2022,12.36,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_all_sectors,USA,2023,12.68,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_all_sectors,USA,2024,12.94,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+retail_price_all_sectors,USA,2025,13.56,US cents nominal per kWh,measured,EIA Electric Power Annual table 2.4 https://www.eia.gov/electricity/annual/html/epa_02_04.html
+state_retail_price_residential_ytd_oct,USA-Alabama,2026,16.55,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Alaska,2026,27.48,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Arizona,2026,15.32,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Arkansas,2026,13.85,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-California,2026,32.40,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Colorado,2026,16.93,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Connecticut,2026,27.27,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Delaware,2026,18.21,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-District of Columbia,2026,25.09,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Florida,2026,15.26,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Georgia,2026,15.54,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Hawaii,2026,46.97,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Idaho,2026,13.15,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Illinois,2026,19.28,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Indiana,2026,17.13,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Iowa,2026,14.58,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Kansas,2026,15.34,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Kentucky,2026,14.12,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Louisiana,2026,13.30,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Maine,2026,30.34,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Maryland,2026,21.40,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Massachusetts,2026,30.33,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Michigan,2026,21.95,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Minnesota,2026,16.48,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Mississippi,2026,15.01,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Missouri,2026,14.41,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Montana,2026,14.35,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Nebraska,2026,13.08,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Nevada,2026,13.38,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-New Hampshire,2026,27.28,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-New Jersey,2026,24.09,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-New Mexico,2026,15.59,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-New York,2026,29.12,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-North Carolina,2026,15.14,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-North Dakota,2026,12.68,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Ohio,2026,18.91,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Oklahoma,2026,14.06,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Oregon,2026,15.56,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Pennsylvania,2026,21.31,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Rhode Island,2026,29.54,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-South Carolina,2026,16.05,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-South Dakota,2026,14.83,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Tennessee,2026,13.68,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Texas,2026,16.03,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Utah,2026,13.18,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Vermont,2026,24.17,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Virginia,2026,17.09,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Washington,2026,14.52,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-West Virginia,2026,15.72,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Wisconsin,2026,19.08,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Wyoming,2026,14.22,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Alabama,2025,16.10,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Alaska,2025,26.21,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Arizona,2025,15.22,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Arkansas,2025,12.89,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-California,2025,31.43,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Colorado,2025,15.63,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Connecticut,2025,30.03,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Delaware,2025,17.02,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-District of Columbia,2025,21.63,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Florida,2025,15.18,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Georgia,2025,14.88,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Hawaii,2025,40.29,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Idaho,2025,11.79,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Illinois,2025,17.69,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Indiana,2025,15.90,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Iowa,2025,13.77,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Kansas,2025,14.41,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Kentucky,2025,13.10,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Louisiana,2025,12.50,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Maine,2025,27.43,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Maryland,2025,19.36,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Massachusetts,2025,30.31,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Michigan,2025,20.09,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Minnesota,2025,15.94,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Mississippi,2025,13.93,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Missouri,2025,13.49,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Montana,2025,13.04,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Nebraska,2025,12.14,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Nevada,2025,13.17,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-New Hampshire,2025,24.06,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-New Jersey,2025,22.42,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-New Mexico,2025,14.84,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-New York,2025,26.28,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-North Carolina,2025,14.01,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-North Dakota,2025,11.92,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Ohio,2025,16.80,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Oklahoma,2025,13.27,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Oregon,2025,15.50,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Pennsylvania,2025,19.12,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Rhode Island,2025,29.19,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-South Carolina,2025,15.09,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-South Dakota,2025,13.39,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Tennessee,2025,13.23,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Texas,2025,15.33,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Utah,2025,13.02,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Vermont,2025,22.62,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Virginia,2025,15.23,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Washington,2025,13.08,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-West Virginia,2025,15.48,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Wisconsin,2025,18.10,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_residential_ytd_oct,USA-Wyoming,2025,13.38,US cents nominal per kWh January to October,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Alabama,2026,12.98,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Alaska,2026,24.64,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Arizona,2026,12.87,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Arkansas,2026,10.51,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-California,2026,28.21,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Colorado,2026,13.71,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Connecticut,2026,23.91,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Delaware,2026,15.49,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-District of Columbia,2026,23.66,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Florida,2026,13.52,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Georgia,2026,12.71,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Hawaii,2026,42.52,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Idaho,2026,10.44,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Illinois,2026,14.84,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Indiana,2026,12.99,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Iowa,2026,10.27,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Kansas,2026,12.08,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Kentucky,2026,11.24,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Louisiana,2026,10.03,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Maine,2026,24.15,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Maryland,2026,18.96,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Massachusetts,2026,26.24,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Michigan,2026,16.06,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Minnesota,2026,13.09,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Mississippi,2026,12.22,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Missouri,2026,12.29,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Montana,2026,11.80,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Nebraska,2026,9.95,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Nevada,2026,10.65,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-New Hampshire,2026,23.45,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-New Jersey,2026,20.16,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-New Mexico,2026,9.29,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-New York,2026,23.84,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-North Carolina,2026,12.28,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-North Dakota,2026,8.74,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Ohio,2026,14.21,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Oklahoma,2026,10.37,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Oregon,2026,11.45,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Pennsylvania,2026,15.74,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Rhode Island,2026,26.03,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-South Carolina,2026,12.40,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-South Dakota,2026,12.34,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Tennessee,2026,11.98,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Texas,2026,10.57,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Utah,2026,10.96,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Vermont,2026,20.49,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Virginia,2026,13.01,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Washington,2026,12.06,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-West Virginia,2026,11.51,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Wisconsin,2026,13.99,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+state_retail_price_all_sectors_ytd_oct,USA-Wyoming,2026,9.97,US cents nominal per kWh January to October preliminary,measured,EIA Electric Power Monthly table 5.6.B https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_b
+eis_median_time,USA,2019,3.6,years from notice of intent to final EIS,measured,CEQ EIS Timelines Report January 2025 (search extract) https://ceq.doe.gov/docs/nepa-practice/CEQ_EIS_Timeline_Report_2025-1-13.pdf
+eis_share_done_within_2_years,USA,2019,0.24,share of final EISs,measured,CEQ EIS Timelines Report January 2025 (search extract) https://ceq.doe.gov/docs/nepa-practice/CEQ_EIS_Timeline_Report_2025-1-13.pdf
+eis_median_time,USA,2020,3.0,years from notice of intent to final EIS,measured,CEQ EIS Timelines Report January 2025 (search extract) https://ceq.doe.gov/docs/nepa-practice/CEQ_EIS_Timeline_Report_2025-1-13.pdf
+eis_share_done_within_2_years,USA,2020,0.3,share of final EISs,measured,CEQ EIS Timelines Report January 2025 (search extract) https://ceq.doe.gov/docs/nepa-practice/CEQ_EIS_Timeline_Report_2025-1-13.pdf
+eis_median_time,USA,2021,2.5,years from notice of intent to final EIS,measured,CEQ EIS Timelines Report January 2025 (search extract) https://ceq.doe.gov/docs/nepa-practice/CEQ_EIS_Timeline_Report_2025-1-13.pdf
+eis_share_done_within_2_years,USA,2021,0.39,share of final EISs,measured,CEQ EIS Timelines Report January 2025 (search extract) https://ceq.doe.gov/docs/nepa-practice/CEQ_EIS_Timeline_Report_2025-1-13.pdf
+eis_median_time,USA,2022,2.8,years from notice of intent to final EIS,measured,CEQ EIS Timelines Report January 2025 (search extract) https://ceq.doe.gov/docs/nepa-practice/CEQ_EIS_Timeline_Report_2025-1-13.pdf
+eis_share_done_within_2_years,USA,2022,0.41,share of final EISs,measured,CEQ EIS Timelines Report January 2025 (search extract) https://ceq.doe.gov/docs/nepa-practice/CEQ_EIS_Timeline_Report_2025-1-13.pdf
+eis_median_time,USA,2023,2.5,years from notice of intent to final EIS,measured,CEQ EIS Timelines Report January 2025 (search extract) https://ceq.doe.gov/docs/nepa-practice/CEQ_EIS_Timeline_Report_2025-1-13.pdf
+eis_share_done_within_2_years,USA,2023,0.33,share of final EISs,measured,CEQ EIS Timelines Report January 2025 (search extract) https://ceq.doe.gov/docs/nepa-practice/CEQ_EIS_Timeline_Report_2025-1-13.pdf
+eis_median_time,USA,2024,2.2,years from notice of intent to final EIS,measured,CEQ EIS Timelines Report January 2025 (search extract) https://ceq.doe.gov/docs/nepa-practice/CEQ_EIS_Timeline_Report_2025-1-13.pdf
+eis_share_done_within_2_years,USA,2024,0.41,share of final EISs,measured,CEQ EIS Timelines Report January 2025 (search extract) https://ceq.doe.gov/docs/nepa-practice/CEQ_EIS_Timeline_Report_2025-1-13.pdf
+queue_generation,USA,2025,1312,GW active at year end,measured,LBNL Queued Up 2026 (search extract) https://emp.lbl.gov/publications/queued-2026-edition-characteristics
+queue_storage,USA,2025,749,GW active at year end,measured,LBNL Queued Up 2026 (search extract) https://emp.lbl.gov/publications/queued-2026-edition-characteristics
+queue_projects,USA,2025,8200,projects approx,measured,LBNL Queued Up 2026 (search extract) https://emp.lbl.gov/publications/queued-2026-edition-characteristics
+queue_median_time_to_operation,USA,2025,61,months from request to operation,measured,LBNL Queued Up 2026 (search extract) https://emp.lbl.gov/publications/queued-2026-edition-characteristics
+queue_completion_share_requests_2000_2020,USA,2025,0.13,share of capacity operating by end 2025,measured,LBNL Queued Up 2026 (search extract) https://emp.lbl.gov/publications/queued-2026-edition-characteristics
+queue_withdrawn_in_year,USA,2025,750,GW lower bound,measured,LBNL Queued Up 2026 (search extract) https://emp.lbl.gov/publications/queued-2026-edition-characteristics
+transmission_345kv_plus_built,USA,2024,322,miles,measured,ACEG and Grid Strategies July 2025 (search extract) https://cleanenergygrid.org/wp-content/uploads/2025/07/ACEG_Grid-Strategies_Fewer-New-Miles-2025.pdf
+transmission_345kv_plus_built_ferc_revision,USA,2024,888,miles,measured,FERC update as reported by ACEG (search extract) https://cleanenergygrid.org/?p=14494
+nuclear_overnight_cost_vogtle_2024usd,USA,2024,15000,US$2024 per kW,estimate,INL AP1000 report April 2025 https://www.osti.gov/servlets/purl/2571083 citing Shirvan 2024
+nuclear_overnight_cost_vogtle_nominal,USA,2024,11000,US$ mixed years per kW,estimate,INL AP1000 report April 2025 https://www.osti.gov/servlets/purl/2571083
+nuclear_total_cost_vogtle,USA,2024,15700,US$ mixed years per kW including financing,estimate,World Nuclear Association https://world-nuclear.org/information-library/economic-aspects/economics-of-nuclear-power derived from 35 billion US$ and 2234 MW
+nuclear_overnight_cost_us_pwr_better_experience,USA,1985,5830,US$2024 per kW historical average; year is nominal label,estimate,INL AP1000 report April 2025 https://www.osti.gov/servlets/purl/2571083 citing Ganda 2017
+nuclear_overnight_cost_early,USA,1962,1500,US$2002 per kW early 1960s,estimate,World Nuclear Association https://world-nuclear.org/information-library/economic-aspects/economics-of-nuclear-power citing EIA
+nuclear_overnight_cost_early,USA,1975,4000,US$2002 per kW mid 1970s,estimate,World Nuclear Association https://world-nuclear.org/information-library/economic-aspects/economics-of-nuclear-power citing EIA
+nuclear_overnight_cost_next_ap1000_second_pair,USA,2025,10000,US$2024 per kW moderate scenario; year is publication,projection,INL AP1000 report April 2025 https://www.osti.gov/servlets/purl/2571083
+nuclear_overnight_cost_next_ap1000_third_pair,USA,2025,7800,US$2024 per kW moderate scenario; year is publication,projection,INL AP1000 report April 2025 https://www.osti.gov/servlets/purl/2571083
+nuclear_overnight_cost_next_ap1000_fourth_pair,USA,2025,6200,US$2024 per kW moderate scenario; year is publication,projection,INL AP1000 report April 2025 https://www.osti.gov/servlets/purl/2571083
+nuclear_overnight_cost_aeo2026,USA,2026,8255,US$2025 per kW,estimate,World Nuclear Association https://world-nuclear.org/information-library/economic-aspects/economics-of-nuclear-power citing EIA AEO 2026
+nuclear_overnight_cost_eia2024,USA,2024,7821,US$2023 per kW,estimate,World Nuclear Association https://world-nuclear.org/information-library/economic-aspects/economics-of-nuclear-power citing EIA 2024
+nuclear_overnight_cost_sanmen_ap1000,CHN,2018,2440,US$2018 per kW,estimate,INL AP1000 report April 2025 https://www.osti.gov/servlets/purl/2571083
+nuclear_overnight_cost_cap1400,CHN,2016,3100,US$2016 per kW,estimate,INL AP1000 report April 2025 https://www.osti.gov/servlets/purl/2571083
+nuclear_overnight_cost_programme_average,FRA,2010,1335,EUR2010 per kW 63 GW programme,estimate,World Nuclear Association https://world-nuclear.org/information-library/economic-aspects/economics-of-nuclear-power
+nuclear_overnight_cost_fessenheim,FRA,1977,1070,EUR2010 per kW; year from memory,estimate,World Nuclear Association https://world-nuclear.org/information-library/economic-aspects/economics-of-nuclear-power
+nuclear_overnight_cost_chooz_b,FRA,2000,2060,EUR2010 per kW,estimate,World Nuclear Association https://world-nuclear.org/information-library/economic-aspects/economics-of-nuclear-power
+nuclear_overnight_cost_flamanville3,FRA,2024,12600,EUR per kW basis not stated,estimate,Search extract citing official cost; basis not checked
+nuclear_overnight_cost_epr2_planned,FRA,2019,5700,EUR per kW approx,projection,World Nuclear Association https://world-nuclear.org/information-library/economic-aspects/economics-of-nuclear-power citing EDF
+nuclear_overnight_cost_recent_units_low,KOR,2019,1762,US$2010 per kW; year is approximate,estimate,Search extract of arXiv 2302.14515 https://arxiv.org/html/2302.14515v3 attribution uncertain
+nuclear_overnight_cost_recent_units_high,KOR,2019,2061,US$2010 per kW; year is approximate,estimate,Search extract of arXiv 2302.14515 https://arxiv.org/html/2302.14515v3 attribution uncertain
+nuclear_overnight_cost_noak_nea,KOR,2025,2487,US$ per kW,estimate,World Nuclear Association https://world-nuclear.org/information-library/economic-aspects/economics-of-nuclear-power citing NEA 2025
+nuclear_overnight_cost_near_term_nea_median,OECD,2025,11188,US$ per kW,estimate,World Nuclear Association https://world-nuclear.org/information-library/economic-aspects/economics-of-nuclear-power citing NEA 2025
+nuclear_overnight_cost_noak_nea_median,OECD,2025,5502,US$ per kW,projection,World Nuclear Association https://world-nuclear.org/information-library/economic-aspects/economics-of-nuclear-power citing NEA 2025
+nuclear_total_cost_hinkley,GBR,2025,10600,GBP2015 per kW approx,estimate,World Nuclear Association https://world-nuclear.org/information-library/economic-aspects/economics-of-nuclear-power derived
+nuclear_build_time_vogtle,USA,2024,130,months,measured,INL AP1000 report April 2025 https://www.osti.gov/servlets/purl/2571083
+nuclear_build_time_next_ap1000_second_pair,USA,2025,7,years moderate scenario; year is publication,projection,INL AP1000 report April 2025 https://www.osti.gov/servlets/purl/2571083
+nuclear_build_time_next_ap1000_third_pair,USA,2025,6,years moderate scenario; year is publication,projection,INL AP1000 report April 2025 https://www.osti.gov/servlets/purl/2571083
+nuclear_build_time_next_ap1000_fourth_pair,USA,2025,5.5,years moderate scenario; year is publication,projection,INL AP1000 report April 2025 https://www.osti.gov/servlets/purl/2571083
+nuclear_lcoe_nea_near_term,USA,2025,134.4,US$ per MWh at 5% real and 85% capacity factor,estimate,World Nuclear Association https://world-nuclear.org/information-library/economic-aspects/economics-of-nuclear-power citing NEA 2025
+nuclear_lcoe_nea_noak,USA,2025,71.1,US$ per MWh at 5% real and 85% capacity factor,projection,World Nuclear Association https://world-nuclear.org/information-library/economic-aspects/economics-of-nuclear-power citing NEA 2025
+nuclear_lcoe_nea_near_term,FRA,2025,140.7,US$ per MWh at 5% real and 85% capacity factor,estimate,World Nuclear Association https://world-nuclear.org/information-library/economic-aspects/economics-of-nuclear-power citing NEA 2025
+nuclear_lcoe_nea_noak,FRA,2025,86.2,US$ per MWh at 5% real and 85% capacity factor,projection,World Nuclear Association https://world-nuclear.org/information-library/economic-aspects/economics-of-nuclear-power citing NEA 2025
+nuclear_lcoe_nea_noak,KOR,2025,55.5,US$ per MWh at 5% real and 85% capacity factor,projection,World Nuclear Association https://world-nuclear.org/information-library/economic-aspects/economics-of-nuclear-power citing NEA 2025
+nuclear_lcoe_nea_noak,JPN,2025,68.6,US$ per MWh at 5% real and 85% capacity factor,projection,World Nuclear Association https://world-nuclear.org/information-library/economic-aspects/economics-of-nuclear-power citing NEA 2025
+nuclear_lcoe_nea_near_term,OECD,2025,141,US$ per MWh at 5% real and 85% capacity factor,estimate,World Nuclear Association https://world-nuclear.org/information-library/economic-aspects/economics-of-nuclear-power citing NEA 2025
+nuclear_lcoe_nea_noak,OECD,2025,81,US$ per MWh at 5% real and 85% capacity factor,projection,World Nuclear Association https://world-nuclear.org/information-library/economic-aspects/economics-of-nuclear-power citing NEA 2025
+nuclear_lcoe_nea_smr_near_term,OECD,2025,146,US$ per MWh at 5% real and 85% capacity factor,estimate,World Nuclear Association https://world-nuclear.org/information-library/economic-aspects/economics-of-nuclear-power citing NEA 2025
+nuclear_lcoe_nea_smr_noak,OECD,2025,84,US$ per MWh at 5% real and 85% capacity factor,projection,World Nuclear Association https://world-nuclear.org/information-library/economic-aspects/economics-of-nuclear-power citing NEA 2025
+nuclear_lcoe_nea_life_extension,OECD,2025,44,US$ per MWh at 5% real and 85% capacity factor,estimate,World Nuclear Association https://world-nuclear.org/information-library/economic-aspects/economics-of-nuclear-power citing NEA 2025
+deaths_per_twh_coal,WORLD,2021,24.62,deaths per TWh,estimate,OWID https://ourworldindata.org/safest-sources-of-energy
+deaths_per_twh_oil,WORLD,2021,18.43,deaths per TWh,estimate,OWID https://ourworldindata.org/safest-sources-of-energy
+deaths_per_twh_gas,WORLD,2021,2.82,deaths per TWh,estimate,OWID https://ourworldindata.org/safest-sources-of-energy
+deaths_per_twh_hydro_excl_banqiao,WORLD,2021,0.04,deaths per TWh,estimate,OWID https://ourworldindata.org/safest-sources-of-energy
+deaths_per_twh_hydro_incl_banqiao,WORLD,2021,1.3,deaths per TWh,estimate,OWID https://ourworldindata.org/safest-sources-of-energy
+deaths_per_twh_wind,WORLD,2021,0.04,deaths per TWh,estimate,OWID https://ourworldindata.org/safest-sources-of-energy
+deaths_per_twh_nuclear,WORLD,2021,0.03,deaths per TWh rounded,estimate,OWID https://ourworldindata.org/safest-sources-of-energy derived from the article example
+deaths_per_twh_solar,WORLD,2021,0.02,deaths per TWh rounded,estimate,OWID https://ourworldindata.org/safest-sources-of-energy derived from the article example
+clean_air_act_1990_amendments_cost,USA,2020,65,US$2006 billion per year,projection,EPA Second Prospective Study summary 2011 https://www.epa.gov/sites/default/files/2015-07/documents/summaryreport.pdf
+clean_air_act_1990_amendments_benefit,USA,2020,1951,US$2006 billion per year central,projection,EPA Second Prospective Study summary 2011 https://www.epa.gov/sites/default/files/2015-07/documents/summaryreport.pdf
+clean_air_act_adult_pm_deaths_avoided,USA,2020,230000,deaths per year,projection,EPA https://epa.gov/clean-air-act-overview/benefits-and-costs-clean-air-act-1990-2020-second-prospective-study
+local_renewable_restrictions,USA,2025,865,count in force or adopted,measured,Sabin Center September 2026 (search extract) https://climate.law.columbia.edu/content/opposition-renewable-energy-facilities-united-states-september-2026-edition
+state_renewable_restrictions,USA,2025,23,count,measured,Sabin Center September 2026 (search extract) https://climate.law.columbia.edu/content/opposition-renewable-energy-facilities-united-states-september-2026-edition
+contested_renewable_projects,USA,2025,567,count,measured,Sabin Center September 2026 (search extract) https://climate.law.columbia.edu/content/opposition-renewable-energy-facilities-united-states-september-2026-edition
+data_center_projects_disrupted,USA,2026,130,US$ billion first quarter,estimate,Data Center Watch (search extract) https://www.newsweek.com/data-center-projects-face-unprecedented-surge-in-blocks-and-delays-study-12240534
+data_center_projects_disrupted_q2,USA,2026,68,US$ billion second quarter,estimate,Data Center Watch (search extract) https://news.bgov.com/daily-tax-report/new-data-centers-worth-68-billion-disrupted-in-us-data-show
+data_center_electricity,USA,2024,192,TWh,estimate,LBNL (search extract of secondary page) https://datacenterscope.com/power/us-data-center-electricity-consumption/
+data_center_electricity_lbnl_low,USA,2030,521,TWh,projection,LBNL (search extract of secondary page) https://datacenterscope.com/power/us-data-center-electricity-consumption/
+data_center_electricity_lbnl_reference,USA,2030,649,TWh,projection,LBNL (search extract of secondary page) https://datacenterscope.com/power/us-data-center-electricity-consumption/
+data_center_electricity_lbnl_high,USA,2030,843,TWh,projection,LBNL (search extract of secondary page) https://datacenterscope.com/power/us-data-center-electricity-consumption/
+data_center_electricity_epri_low,USA,2030,383,TWh,projection,EPRI Powering Intelligence 2026 (search extract) https://powering-intelligence.epri.com/executive-summary.html
+data_center_electricity_epri_medium,USA,2030,596,TWh,projection,EPRI Powering Intelligence 2026 (search extract) https://powering-intelligence.epri.com/executive-summary.html
+data_center_electricity_epri_high,USA,2030,793,TWh,projection,EPRI Powering Intelligence 2026 (search extract) https://powering-intelligence.epri.com/executive-summary.html
+states_with_nuclear_restrictions,USA,2026,11,states full or partial,measured,NCSL April 2026 (search extract) https://www.ncsl.org/newsletter/details/news-reactor-april-2026-edition
+solar_module_import_price_floor,USA,2026,0.38,US$ per W plus 15% duty,measured,Section 232 action (search extract) https://www.whitecase.com/insight-alert/president-trump-orders-tariffs-and-price-floors-polysilicon-section-232-action
+retail_price_residential,USA,2000,8.24,US cents nominal per kWh,measured,EIA Monthly Energy Review table 9.8 https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T09.08
+retail_price_residential,USA,2001,8.58,US cents nominal per kWh,measured,EIA Monthly Energy Review table 9.8 https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T09.08
+retail_price_residential,USA,2002,8.44,US cents nominal per kWh,measured,EIA Monthly Energy Review table 9.8 https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T09.08
+retail_price_residential,USA,2003,8.72,US cents nominal per kWh,measured,EIA Monthly Energy Review table 9.8 https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T09.08
+retail_price_residential,USA,2004,8.95,US cents nominal per kWh,measured,EIA Monthly Energy Review table 9.8 https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T09.08
+retail_price_residential,USA,2005,9.45,US cents nominal per kWh,measured,EIA Monthly Energy Review table 9.8 https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T09.08
+retail_price_residential,USA,2006,10.4,US cents nominal per kWh,measured,EIA Monthly Energy Review table 9.8 https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T09.08
+retail_price_residential,USA,2007,10.65,US cents nominal per kWh,measured,EIA Monthly Energy Review table 9.8 https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T09.08
+retail_price_residential,USA,2008,11.26,US cents nominal per kWh,measured,EIA Monthly Energy Review table 9.8 https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T09.08
+retail_price_residential,USA,2009,11.51,US cents nominal per kWh,measured,EIA Monthly Energy Review table 9.8 https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T09.08
+retail_price_residential,USA,2010,11.54,US cents nominal per kWh,measured,EIA Monthly Energy Review table 9.8 https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T09.08
+retail_price_residential,USA,2011,11.72,US cents nominal per kWh,measured,EIA Monthly Energy Review table 9.8 https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T09.08
+retail_price_residential,USA,2012,11.88,US cents nominal per kWh,measured,EIA Monthly Energy Review table 9.8 https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T09.08
+retail_price_residential,USA,2013,12.13,US cents nominal per kWh,measured,EIA Monthly Energy Review table 9.8 https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T09.08
+retail_price_residential,USA,2014,12.52,US cents nominal per kWh,measured,EIA Monthly Energy Review table 9.8 https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T09.08
+queue_median_time_to_operation,USA,2008,22,months from request to operation,measured,LBNL Queued Up 2026 as reported by https://gigawattgap.com/grid-interconnection/grid-constraints/high-level-findings-berkeley-labs-queued-up-2026-edition-on-power-plants-seeking-transmission-interconnection/
+queue_median_time_to_operation,USA,2015,36,months from request to operation,measured,LBNL Queued Up 2026 as reported by https://gigawattgap.com/grid-interconnection/grid-constraints/high-level-findings-berkeley-labs-queued-up-2026-edition-on-power-plants-seeking-transmission-interconnection/
+queue_completion_share_projects_2000_2020,USA,2025,0.19,share of projects operating by end 2025,measured,LBNL Queued Up 2026 as reported by https://gigawattgap.com/grid-interconnection/grid-constraints/high-level-findings-berkeley-labs-queued-up-2026-edition-on-power-plants-seeking-transmission-interconnection/
+queue_new_requests,USA,2025,600,GW approx,measured,LBNL Queued Up 2026 as reported by https://gigawattgap.com/grid-interconnection/grid-constraints/high-level-findings-berkeley-labs-queued-up-2026-edition-on-power-plants-seeking-transmission-interconnection/
+lng_exports_gross,USA,2025,15.1,billion cubic feet per day,measured,EIA STEO December 2026 press release (search extract) https://www.eia.gov/pressroom/releases/press595.php
+henry_hub_gas_price,USA,2025,3.53,US$ nominal per million Btu,measured,EIA STEO December 2026 press release (search extract) https://www.eia.gov/pressroom/releases/press595.php
+lng_exports_gross,USA,2026,17.7,billion cubic feet per day,projection,EIA STEO December 2026 press release (search extract) https://www.eia.gov/pressroom/releases/press595.php
+henry_hub_gas_price,USA,2026,3.42,US$ nominal per million Btu,projection,EIA STEO December 2026 press release (search extract) https://www.eia.gov/pressroom/releases/press595.php
+lng_exports_gross,USA,2027,19.2,billion cubic feet per day,projection,EIA STEO December 2026 press release (search extract) https://www.eia.gov/pressroom/releases/press595.php
+henry_hub_gas_price,USA,2027,2.91,US$ nominal per million Btu,projection,EIA STEO December 2026 press release (search extract) https://www.eia.gov/pressroom/releases/press595.php
+nepa_appeals_agency_win_share,USA,2022,0.8,share of 2013-2022 appeals; approx,measured,Breakthrough Institute 2024 (search extract) https://thebreakthrough.org/issues/energy/understanding-nepa-litigation
+nepa_appeals_agency_win_share_energy,USA,2022,0.71,share of 2013-2022 energy appeals,measured,Breakthrough Institute 2024 (search extract) https://thebreakthrough.org/issues/energy/understanding-nepa-litigation
+nepa_litigation_delay_energy,USA,2022,3.9,years average 2013-2022,measured,Breakthrough Institute 2024 (search extract) https://thebreakthrough.org/issues/energy/understanding-nepa-litigation
+local_wind_ordinances,USA,2018,286,count,measured,Lopez et al 2023 (search extract) https://www.nature.com/articles/s41560-023-01319-3
+local_wind_ordinances,USA,2022,1853,count,measured,Lopez et al 2023 (search extract) https://www.nature.com/articles/s41560-023-01319-3
+wind_potential_loss_strict_setbacks,USA,2023,0.87,share of technical potential if applied nationwide,estimate,Lopez et al 2023 (search extract) https://www.nature.com/articles/s41560-023-01319-3
+solar_potential_loss_strict_setbacks,USA,2023,0.38,share of technical potential if applied nationwide,estimate,Lopez et al 2023 (search extract) https://www.nature.com/articles/s41560-023-01319-3
+coal_202c_orders_cost_cumulative,USA,2026,593,US$ million six plants,estimate,EDF tracker (search extract) https://coalcosts.edf.org/mechanisms/202c-orders/

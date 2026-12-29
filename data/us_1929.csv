@@ -1,0 +1,430 @@
+series,country,year,value,unit,quality,source
+real_gdp,USA,1929,1191.124,billion 2017 USD,measured,BEA via FRED GDPCA; https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,1930,1089.785,billion 2017 USD,measured,BEA via FRED GDPCA; https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,1931,1019.977,billion 2017 USD,measured,BEA via FRED GDPCA; https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,1932,888.414,billion 2017 USD,measured,BEA via FRED GDPCA; https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,1933,877.431,billion 2017 USD,measured,BEA via FRED GDPCA; https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,1934,972.263,billion 2017 USD,measured,BEA via FRED GDPCA; https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,1935,1058.836,billion 2017 USD,measured,BEA via FRED GDPCA; https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,1936,1195.251,billion 2017 USD,measured,BEA via FRED GDPCA; https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,1937,1256.503,billion 2017 USD,measured,BEA via FRED GDPCA; https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,1938,1214.869,billion 2017 USD,measured,BEA via FRED GDPCA; https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,1939,1312.365,billion 2017 USD,measured,BEA via FRED GDPCA; https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,1940,1428.075,billion 2017 USD,measured,BEA via FRED GDPCA; https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,1941,1681.049,billion 2017 USD,measured,BEA via FRED GDPCA; https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,1942,1998.542,billion 2017 USD,measured,BEA via FRED GDPCA; https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,1943,2338.761,billion 2017 USD,measured,BEA via FRED GDPCA; https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,1944,2524.752,billion 2017 USD,measured,BEA via FRED GDPCA; https://fred.stlouisfed.org/data/GDPCA
+real_gdp,USA,1945,2500.057,billion 2017 USD,measured,BEA via FRED GDPCA; https://fred.stlouisfed.org/data/GDPCA
+nominal_gdp,USA,1929,104.556,billion USD,measured,BEA via FRED GDPA; https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,1930,92.16,billion USD,measured,BEA via FRED GDPA; https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,1931,77.391,billion USD,measured,BEA via FRED GDPA; https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,1932,59.522,billion USD,measured,BEA via FRED GDPA; https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,1933,57.154,billion USD,measured,BEA via FRED GDPA; https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,1934,66.8,billion USD,measured,BEA via FRED GDPA; https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,1935,74.241,billion USD,measured,BEA via FRED GDPA; https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,1936,84.83,billion USD,measured,BEA via FRED GDPA; https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,1937,93.003,billion USD,measured,BEA via FRED GDPA; https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,1938,87.352,billion USD,measured,BEA via FRED GDPA; https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,1939,93.437,billion USD,measured,BEA via FRED GDPA; https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,1940,102.899,billion USD,measured,BEA via FRED GDPA; https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,1941,129.309,billion USD,measured,BEA via FRED GDPA; https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,1942,165.952,billion USD,measured,BEA via FRED GDPA; https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,1943,203.084,billion USD,measured,BEA via FRED GDPA; https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,1944,224.447,billion USD,measured,BEA via FRED GDPA; https://fred.stlouisfed.org/data/GDPA
+nominal_gdp,USA,1945,228.007,billion USD,measured,BEA via FRED GDPA; https://fred.stlouisfed.org/data/GDPA
+population,USA,1929,121878000,persons,measured,BEA via FRED B230RC0A052NBEA; https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,1930,123188000,persons,measured,BEA via FRED B230RC0A052NBEA; https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,1931,124149000,persons,measured,BEA via FRED B230RC0A052NBEA; https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,1932,124949000,persons,measured,BEA via FRED B230RC0A052NBEA; https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,1933,125690000,persons,measured,BEA via FRED B230RC0A052NBEA; https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,1934,126485000,persons,measured,BEA via FRED B230RC0A052NBEA; https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,1935,127362000,persons,measured,BEA via FRED B230RC0A052NBEA; https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,1936,128181000,persons,measured,BEA via FRED B230RC0A052NBEA; https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,1937,128961000,persons,measured,BEA via FRED B230RC0A052NBEA; https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,1938,129969000,persons,measured,BEA via FRED B230RC0A052NBEA; https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,1939,131028000,persons,measured,BEA via FRED B230RC0A052NBEA; https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,1940,132122000,persons,measured,BEA via FRED B230RC0A052NBEA; https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,1941,133402000,persons,measured,BEA via FRED B230RC0A052NBEA; https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,1942,134860000,persons,measured,BEA via FRED B230RC0A052NBEA; https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,1943,136739000,persons,measured,BEA via FRED B230RC0A052NBEA; https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,1944,138397000,persons,measured,BEA via FRED B230RC0A052NBEA; https://fred.stlouisfed.org/data/B230RC0A052NBEA
+population,USA,1945,139928000,persons,measured,BEA via FRED B230RC0A052NBEA; https://fred.stlouisfed.org/data/B230RC0A052NBEA
+real_gdp_per_head,USA,1929,9773,2017 USD per person,measured,Derived: FRED GDPCA / B230RC0A052NBEA; https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,1930,8847,2017 USD per person,measured,Derived: FRED GDPCA / B230RC0A052NBEA; https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,1931,8216,2017 USD per person,measured,Derived: FRED GDPCA / B230RC0A052NBEA; https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,1932,7110,2017 USD per person,measured,Derived: FRED GDPCA / B230RC0A052NBEA; https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,1933,6981,2017 USD per person,measured,Derived: FRED GDPCA / B230RC0A052NBEA; https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,1934,7687,2017 USD per person,measured,Derived: FRED GDPCA / B230RC0A052NBEA; https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,1935,8314,2017 USD per person,measured,Derived: FRED GDPCA / B230RC0A052NBEA; https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,1936,9325,2017 USD per person,measured,Derived: FRED GDPCA / B230RC0A052NBEA; https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,1937,9743,2017 USD per person,measured,Derived: FRED GDPCA / B230RC0A052NBEA; https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,1938,9347,2017 USD per person,measured,Derived: FRED GDPCA / B230RC0A052NBEA; https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,1939,10016,2017 USD per person,measured,Derived: FRED GDPCA / B230RC0A052NBEA; https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,1940,10809,2017 USD per person,measured,Derived: FRED GDPCA / B230RC0A052NBEA; https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,1941,12601,2017 USD per person,measured,Derived: FRED GDPCA / B230RC0A052NBEA; https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,1942,14819,2017 USD per person,measured,Derived: FRED GDPCA / B230RC0A052NBEA; https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,1943,17104,2017 USD per person,measured,Derived: FRED GDPCA / B230RC0A052NBEA; https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,1944,18243,2017 USD per person,measured,Derived: FRED GDPCA / B230RC0A052NBEA; https://fred.stlouisfed.org/data/GDPCA
+real_gdp_per_head,USA,1945,17867,2017 USD per person,measured,Derived: FRED GDPCA / B230RC0A052NBEA; https://fred.stlouisfed.org/data/GDPCA
+unemployment,USA,1925,0.0322,fraction of civilian labor force,estimate,Lebergott 1964 as printed in Romer 1986 Table 9; https://eml.berkeley.edu/~cromer/Reprints/Spurious%20Volatility.pdf
+unemployment,USA,1926,0.0176,fraction of civilian labor force,estimate,Lebergott 1964 as printed in Romer 1986 Table 9; https://eml.berkeley.edu/~cromer/Reprints/Spurious%20Volatility.pdf
+unemployment,USA,1927,0.0328,fraction of civilian labor force,estimate,Lebergott 1964 as printed in Romer 1986 Table 9; https://eml.berkeley.edu/~cromer/Reprints/Spurious%20Volatility.pdf
+unemployment,USA,1928,0.0421,fraction of civilian labor force,estimate,Lebergott 1964 as printed in Romer 1986 Table 9; https://eml.berkeley.edu/~cromer/Reprints/Spurious%20Volatility.pdf
+unemployment,USA,1929,0.032,fraction of civilian labor force,estimate,Lebergott / BLS as printed in Margo 1993 Table 1; https://fraser.stlouisfed.org/title/journal-economic-perspectives-1167/employment-unemployment-1930s-2391/fulltext
+unemployment,USA,1930,0.087,fraction of civilian labor force,estimate,Lebergott / BLS as printed in Margo 1993 Table 1; https://fraser.stlouisfed.org/title/journal-economic-perspectives-1167/employment-unemployment-1930s-2391/fulltext
+unemployment,USA,1931,0.159,fraction of civilian labor force,estimate,Lebergott / BLS as printed in Margo 1993 Table 1; https://fraser.stlouisfed.org/title/journal-economic-perspectives-1167/employment-unemployment-1930s-2391/fulltext
+unemployment,USA,1932,0.236,fraction of civilian labor force,estimate,Lebergott / BLS as printed in Margo 1993 Table 1; https://fraser.stlouisfed.org/title/journal-economic-perspectives-1167/employment-unemployment-1930s-2391/fulltext
+unemployment,USA,1933,0.249,fraction of civilian labor force,estimate,Lebergott / BLS as printed in Margo 1993 Table 1; https://fraser.stlouisfed.org/title/journal-economic-perspectives-1167/employment-unemployment-1930s-2391/fulltext
+unemployment,USA,1934,0.217,fraction of civilian labor force,estimate,Lebergott / BLS as printed in Margo 1993 Table 1; https://fraser.stlouisfed.org/title/journal-economic-perspectives-1167/employment-unemployment-1930s-2391/fulltext
+unemployment,USA,1935,0.201,fraction of civilian labor force,estimate,Lebergott / BLS as printed in Margo 1993 Table 1; https://fraser.stlouisfed.org/title/journal-economic-perspectives-1167/employment-unemployment-1930s-2391/fulltext
+unemployment,USA,1936,0.169,fraction of civilian labor force,estimate,Lebergott / BLS as printed in Margo 1993 Table 1; https://fraser.stlouisfed.org/title/journal-economic-perspectives-1167/employment-unemployment-1930s-2391/fulltext
+unemployment,USA,1937,0.143,fraction of civilian labor force,estimate,Lebergott / BLS as printed in Margo 1993 Table 1; https://fraser.stlouisfed.org/title/journal-economic-perspectives-1167/employment-unemployment-1930s-2391/fulltext
+unemployment,USA,1938,0.19,fraction of civilian labor force,estimate,Lebergott / BLS as printed in Margo 1993 Table 1; https://fraser.stlouisfed.org/title/journal-economic-perspectives-1167/employment-unemployment-1930s-2391/fulltext
+unemployment,USA,1939,0.172,fraction of civilian labor force,estimate,Lebergott / BLS as printed in Margo 1993 Table 1; https://fraser.stlouisfed.org/title/journal-economic-perspectives-1167/employment-unemployment-1930s-2391/fulltext
+unemployment,USA,1940,0.146,fraction of civilian labor force,estimate,Lebergott / BLS as printed in Margo 1993 Table 1; https://fraser.stlouisfed.org/title/journal-economic-perspectives-1167/employment-unemployment-1930s-2391/fulltext
+unemployment,USA,1941,0.099,fraction of civilian labor force aged 14+,measured,BLS CPS historical table; https://www.bls.gov/cps/prev_yrs.htm
+unemployment,USA,1942,0.047,fraction of civilian labor force aged 14+,unverified,From memory; not confirmed on any page read (BLS CPS table)
+unemployment,USA,1943,0.019,fraction of civilian labor force aged 14+,measured,BLS CPS historical table; https://www.bls.gov/cps/prev_yrs.htm
+unemployment,USA,1944,0.012,fraction of civilian labor force aged 14+,measured,BLS CPS historical table; https://www.bls.gov/cps/prev_yrs.htm
+unemployment,USA,1945,0.019,fraction of civilian labor force aged 14+,measured,BLS CPS historical table; https://www.bls.gov/cps/prev_yrs.htm
+unemployment_darby,USA,1929,0.032,fraction of civilian labor force,estimate,Darby 1976 as printed in Margo 1993 Table 1; https://fraser.stlouisfed.org/title/journal-economic-perspectives-1167/employment-unemployment-1930s-2391/fulltext
+unemployment_darby,USA,1930,0.087,fraction of civilian labor force,estimate,Darby 1976 as printed in Margo 1993 Table 1; https://fraser.stlouisfed.org/title/journal-economic-perspectives-1167/employment-unemployment-1930s-2391/fulltext
+unemployment_darby,USA,1931,0.153,fraction of civilian labor force,estimate,Darby 1976 as printed in Margo 1993 Table 1; https://fraser.stlouisfed.org/title/journal-economic-perspectives-1167/employment-unemployment-1930s-2391/fulltext
+unemployment_darby,USA,1932,0.229,fraction of civilian labor force,estimate,Darby 1976 as printed in Margo 1993 Table 1; https://fraser.stlouisfed.org/title/journal-economic-perspectives-1167/employment-unemployment-1930s-2391/fulltext
+unemployment_darby,USA,1933,0.206,fraction of civilian labor force,estimate,Darby 1976 as printed in Margo 1993 Table 1; https://fraser.stlouisfed.org/title/journal-economic-perspectives-1167/employment-unemployment-1930s-2391/fulltext
+unemployment_darby,USA,1934,0.16,fraction of civilian labor force,estimate,Darby 1976 as printed in Margo 1993 Table 1; https://fraser.stlouisfed.org/title/journal-economic-perspectives-1167/employment-unemployment-1930s-2391/fulltext
+unemployment_darby,USA,1935,0.142,fraction of civilian labor force,estimate,Darby 1976 as printed in Margo 1993 Table 1; https://fraser.stlouisfed.org/title/journal-economic-perspectives-1167/employment-unemployment-1930s-2391/fulltext
+unemployment_darby,USA,1936,0.099,fraction of civilian labor force,estimate,Darby 1976 as printed in Margo 1993 Table 1; https://fraser.stlouisfed.org/title/journal-economic-perspectives-1167/employment-unemployment-1930s-2391/fulltext
+unemployment_darby,USA,1937,0.091,fraction of civilian labor force,estimate,Darby 1976 as printed in Margo 1993 Table 1; https://fraser.stlouisfed.org/title/journal-economic-perspectives-1167/employment-unemployment-1930s-2391/fulltext
+unemployment_darby,USA,1938,0.125,fraction of civilian labor force,estimate,Darby 1976 as printed in Margo 1993 Table 1; https://fraser.stlouisfed.org/title/journal-economic-perspectives-1167/employment-unemployment-1930s-2391/fulltext
+unemployment_darby,USA,1939,0.113,fraction of civilian labor force,estimate,Darby 1976 as printed in Margo 1993 Table 1; https://fraser.stlouisfed.org/title/journal-economic-perspectives-1167/employment-unemployment-1930s-2391/fulltext
+unemployment_darby,USA,1940,0.095,fraction of civilian labor force,estimate,Darby 1976 as printed in Margo 1993 Table 1; https://fraser.stlouisfed.org/title/journal-economic-perspectives-1167/employment-unemployment-1930s-2391/fulltext
+unemployment_darby,USA,1941,0.06,fraction of civilian labor force,unverified,From memory; not confirmed on any page read (Darby 1976)
+unemployment_romer,USA,1925,0.0492,fraction of civilian labor force,estimate,Romer 1986 Table 9 filtered series; https://eml.berkeley.edu/~cromer/Reprints/Spurious%20Volatility.pdf
+unemployment_romer,USA,1926,0.0402,fraction of civilian labor force,estimate,Romer 1986 Table 9 filtered series; https://eml.berkeley.edu/~cromer/Reprints/Spurious%20Volatility.pdf
+unemployment_romer,USA,1927,0.0457,fraction of civilian labor force,estimate,Romer 1986 Table 9 filtered series; https://eml.berkeley.edu/~cromer/Reprints/Spurious%20Volatility.pdf
+unemployment_romer,USA,1928,0.0502,fraction of civilian labor force,estimate,Romer 1986 Table 9 filtered series; https://eml.berkeley.edu/~cromer/Reprints/Spurious%20Volatility.pdf
+unemployment_romer,USA,1929,0.0461,fraction of civilian labor force,estimate,Romer 1986 Table 9 filtered series; https://eml.berkeley.edu/~cromer/Reprints/Spurious%20Volatility.pdf
+unemployment_romer,USA,1930,0.0894,fraction of civilian labor force,estimate,Romer 1986 Table 9 filtered series; https://eml.berkeley.edu/~cromer/Reprints/Spurious%20Volatility.pdf
+cpi_inflation,USA,1925,0.024,fraction per year,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,1926,0.009,fraction per year,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,1927,-0.019,fraction per year,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,1928,-0.012,fraction per year,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,1929,0.0,fraction per year,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,1930,-0.027,fraction per year,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,1931,-0.089,fraction per year,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,1932,-0.103,fraction per year,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,1933,-0.052,fraction per year,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,1934,0.035,fraction per year,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,1935,0.026,fraction per year,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,1936,0.01,fraction per year,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,1937,0.037,fraction per year,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,1938,-0.02,fraction per year,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,1939,-0.013,fraction per year,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,1940,0.007,fraction per year,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,1941,0.051,fraction per year,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,1942,0.109,fraction per year,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,1943,0.06,fraction per year,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,1944,0.016,fraction per year,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+cpi_inflation,USA,1945,0.023,fraction per year,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,1925,17.5,CPI index 1983=100,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,1926,17.7,CPI index 1983=100,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,1927,17.4,CPI index 1983=100,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,1928,17.2,CPI index 1983=100,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,1929,17.2,CPI index 1983=100,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,1930,16.7,CPI index 1983=100,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,1931,15.2,CPI index 1983=100,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,1932,13.6,CPI index 1983=100,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,1933,12.9,CPI index 1983=100,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,1934,13.4,CPI index 1983=100,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,1935,13.7,CPI index 1983=100,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,1936,13.9,CPI index 1983=100,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,1937,14.4,CPI index 1983=100,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,1938,14.1,CPI index 1983=100,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,1939,13.9,CPI index 1983=100,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,1940,14.0,CPI index 1983=100,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,1941,14.7,CPI index 1983=100,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,1942,16.3,CPI index 1983=100,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,1943,17.3,CPI index 1983=100,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,1944,17.6,CPI index 1983=100,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+price_level,USA,1945,18.0,CPI index 1983=100,measured,BLS CPI via Minneapolis Fed; https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+money_supply,USA,1925,43.03,billion USD M2 in December,measured,Friedman and Schwartz 1970 via FRED M1444AUSM027SNBR; https://fred.stlouisfed.org/data/M1444AUSM027SNBR
+money_supply,USA,1926,43.01,billion USD M2 in December,measured,Friedman and Schwartz 1970 via FRED M1444AUSM027SNBR; https://fred.stlouisfed.org/data/M1444AUSM027SNBR
+money_supply,USA,1927,44.96,billion USD M2 in December,measured,Friedman and Schwartz 1970 via FRED M1444AUSM027SNBR; https://fred.stlouisfed.org/data/M1444AUSM027SNBR
+money_supply,USA,1928,46.57,billion USD M2 in December,measured,Friedman and Schwartz 1970 via FRED M1444AUSM027SNBR; https://fred.stlouisfed.org/data/M1444AUSM027SNBR
+money_supply,USA,1929,45.87,billion USD M2 in December,measured,Friedman and Schwartz 1970 via FRED M1444AUSM027SNBR; https://fred.stlouisfed.org/data/M1444AUSM027SNBR
+money_supply,USA,1930,44.05,billion USD M2 in December,measured,Friedman and Schwartz 1970 via FRED M1444AUSM027SNBR; https://fred.stlouisfed.org/data/M1444AUSM027SNBR
+money_supply,USA,1931,37.34,billion USD M2 in December,measured,Friedman and Schwartz 1970 via FRED M1444AUSM027SNBR; https://fred.stlouisfed.org/data/M1444AUSM027SNBR
+money_supply,USA,1932,34.03,billion USD M2 in December,measured,Friedman and Schwartz 1970 via FRED M1444AUSM027SNBR; https://fred.stlouisfed.org/data/M1444AUSM027SNBR
+money_supply,USA,1933,30.81,billion USD M2 in December,measured,Friedman and Schwartz 1970 via FRED M1444AUSM027SNBR; https://fred.stlouisfed.org/data/M1444AUSM027SNBR
+money_supply,USA,1934,35.06,billion USD M2 in December,measured,Friedman and Schwartz 1970 via FRED M1444AUSM027SNBR; https://fred.stlouisfed.org/data/M1444AUSM027SNBR
+money_supply,USA,1935,40.34,billion USD M2 in December,measured,Friedman and Schwartz 1970 via FRED M1444AUSM027SNBR; https://fred.stlouisfed.org/data/M1444AUSM027SNBR
+money_supply,USA,1936,44.98,billion USD M2 in December,measured,Friedman and Schwartz 1970 via FRED M1444AUSM027SNBR; https://fred.stlouisfed.org/data/M1444AUSM027SNBR
+money_supply,USA,1937,43.96,billion USD M2 in December,measured,Friedman and Schwartz 1970 via FRED M1444AUSM027SNBR; https://fred.stlouisfed.org/data/M1444AUSM027SNBR
+money_supply,USA,1938,46.58,billion USD M2 in December,measured,Friedman and Schwartz 1970 via FRED M1444AUSM027SNBR; https://fred.stlouisfed.org/data/M1444AUSM027SNBR
+money_supply,USA,1939,51.25,billion USD M2 in December,measured,Friedman and Schwartz 1970 via FRED M1444AUSM027SNBR; https://fred.stlouisfed.org/data/M1444AUSM027SNBR
+money_supply,USA,1940,57.68,billion USD M2 in December,measured,Friedman and Schwartz 1970 via FRED M1444AUSM027SNBR; https://fred.stlouisfed.org/data/M1444AUSM027SNBR
+money_supply,USA,1941,64.09,billion USD M2 in December,measured,Friedman and Schwartz 1970 via FRED M1444AUSM027SNBR; https://fred.stlouisfed.org/data/M1444AUSM027SNBR
+money_supply,USA,1942,78.87,billion USD M2 in December,measured,Friedman and Schwartz 1970 via FRED M1444AUSM027SNBR; https://fred.stlouisfed.org/data/M1444AUSM027SNBR
+money_supply,USA,1943,99.0,billion USD M2 in December,measured,Friedman and Schwartz 1970 via FRED M1444AUSM027SNBR; https://fred.stlouisfed.org/data/M1444AUSM027SNBR
+money_supply,USA,1944,114.95,billion USD M2 in December,measured,Friedman and Schwartz 1970 via FRED M1444AUSM027SNBR; https://fred.stlouisfed.org/data/M1444AUSM027SNBR
+money_supply,USA,1945,132.66,billion USD M2 in December,measured,Friedman and Schwartz 1970 via FRED M1444AUSM027SNBR; https://fred.stlouisfed.org/data/M1444AUSM027SNBR
+base_money,USA,1925,7.026,billion USD high-powered money,measured,Friedman and Schwartz via HSUS table Cj141; https://hsus.cambridge.org/HSUSWeb/toc/treeTablePathIdCj141.html
+base_money,USA,1926,7.123,billion USD high-powered money,measured,Friedman and Schwartz via HSUS table Cj141; https://hsus.cambridge.org/HSUSWeb/toc/treeTablePathIdCj141.html
+base_money,USA,1927,7.172,billion USD high-powered money,measured,Friedman and Schwartz via HSUS table Cj141; https://hsus.cambridge.org/HSUSWeb/toc/treeTablePathIdCj141.html
+base_money,USA,1928,7.123,billion USD high-powered money,measured,Friedman and Schwartz via HSUS table Cj141; https://hsus.cambridge.org/HSUSWeb/toc/treeTablePathIdCj141.html
+base_money,USA,1929,7.12,billion USD high-powered money,measured,Friedman and Schwartz via HSUS table Cj141; https://hsus.cambridge.org/HSUSWeb/toc/treeTablePathIdCj141.html
+base_money,USA,1930,6.937,billion USD high-powered money,measured,Friedman and Schwartz via HSUS table Cj141; https://hsus.cambridge.org/HSUSWeb/toc/treeTablePathIdCj141.html
+base_money,USA,1931,7.319,billion USD high-powered money,measured,Friedman and Schwartz via HSUS table Cj141; https://hsus.cambridge.org/HSUSWeb/toc/treeTablePathIdCj141.html
+base_money,USA,1932,7.786,billion USD high-powered money,measured,Friedman and Schwartz via HSUS table Cj141; https://hsus.cambridge.org/HSUSWeb/toc/treeTablePathIdCj141.html
+base_money,USA,1933,8.163,billion USD high-powered money,measured,Friedman and Schwartz via HSUS table Cj141; https://hsus.cambridge.org/HSUSWeb/toc/treeTablePathIdCj141.html
+base_money,USA,1934,9.132,billion USD high-powered money,measured,Friedman and Schwartz via HSUS table Cj141; https://hsus.cambridge.org/HSUSWeb/toc/treeTablePathIdCj141.html
+base_money,USA,1935,10.735,billion USD high-powered money,measured,Friedman and Schwartz via HSUS table Cj141; https://hsus.cambridge.org/HSUSWeb/toc/treeTablePathIdCj141.html
+base_money,USA,1936,12.244,billion USD high-powered money,measured,Friedman and Schwartz via HSUS table Cj141; https://hsus.cambridge.org/HSUSWeb/toc/treeTablePathIdCj141.html
+base_money,USA,1937,13.443,billion USD high-powered money,measured,Friedman and Schwartz via HSUS table Cj141; https://hsus.cambridge.org/HSUSWeb/toc/treeTablePathIdCj141.html
+base_money,USA,1938,14.618,billion USD high-powered money,measured,Friedman and Schwartz via HSUS table Cj141; https://hsus.cambridge.org/HSUSWeb/toc/treeTablePathIdCj141.html
+base_money,USA,1939,17.646,billion USD high-powered money,measured,Friedman and Schwartz via HSUS table Cj141; https://hsus.cambridge.org/HSUSWeb/toc/treeTablePathIdCj141.html
+base_money,USA,1940,21.48,billion USD high-powered money,measured,Friedman and Schwartz via HSUS table Cj141; https://hsus.cambridge.org/HSUSWeb/toc/treeTablePathIdCj141.html
+base_money,USA,1941,23.314,billion USD high-powered money,measured,Friedman and Schwartz via HSUS table Cj141; https://hsus.cambridge.org/HSUSWeb/toc/treeTablePathIdCj141.html
+base_money,USA,1942,25.466,billion USD high-powered money,measured,Friedman and Schwartz via HSUS table Cj141; https://hsus.cambridge.org/HSUSWeb/toc/treeTablePathIdCj141.html
+base_money,USA,1943,30.042,billion USD high-powered money,measured,Friedman and Schwartz via HSUS table Cj141; https://hsus.cambridge.org/HSUSWeb/toc/treeTablePathIdCj141.html
+base_money,USA,1944,35.692,billion USD high-powered money,measured,Friedman and Schwartz via HSUS table Cj141; https://hsus.cambridge.org/HSUSWeb/toc/treeTablePathIdCj141.html
+base_money,USA,1945,41.75,billion USD high-powered money,measured,Friedman and Schwartz via HSUS table Cj141; https://hsus.cambridge.org/HSUSWeb/toc/treeTablePathIdCj141.html
+bank_failures,USA,1925,579,commercial bank suspensions per year,measured,Fed Banking and Monetary Statistics via FRED X14AICBS; https://fred.stlouisfed.org/data/X14AICBS
+bank_failures,USA,1926,924,commercial bank suspensions per year,measured,Fed Banking and Monetary Statistics via FRED X14AICBS; https://fred.stlouisfed.org/data/X14AICBS
+bank_failures,USA,1927,636,commercial bank suspensions per year,measured,Fed Banking and Monetary Statistics via FRED X14AICBS; https://fred.stlouisfed.org/data/X14AICBS
+bank_failures,USA,1928,479,commercial bank suspensions per year,measured,Fed Banking and Monetary Statistics via FRED X14AICBS; https://fred.stlouisfed.org/data/X14AICBS
+bank_failures,USA,1929,628,commercial bank suspensions per year,measured,Fed Banking and Monetary Statistics via FRED X14AICBS; https://fred.stlouisfed.org/data/X14AICBS
+bank_failures,USA,1930,1292,commercial bank suspensions per year,measured,Fed Banking and Monetary Statistics via FRED X14AICBS; https://fred.stlouisfed.org/data/X14AICBS
+bank_failures,USA,1931,2213,commercial bank suspensions per year,measured,Fed Banking and Monetary Statistics via FRED X14AICBS; https://fred.stlouisfed.org/data/X14AICBS
+bank_failures,USA,1932,1416,commercial bank suspensions per year,measured,Fed Banking and Monetary Statistics via FRED X14AICBS; https://fred.stlouisfed.org/data/X14AICBS
+bank_failures,USA,1933,3891,commercial bank suspensions per year,measured,Fed Banking and Monetary Statistics via FRED X14AICBS; https://fred.stlouisfed.org/data/X14AICBS
+bank_failures,USA,1934,44,commercial bank suspensions per year,measured,Fed Banking and Monetary Statistics via FRED X14AICBS; https://fred.stlouisfed.org/data/X14AICBS
+bank_failures,USA,1935,34,commercial bank suspensions per year,measured,Fed Banking and Monetary Statistics via FRED X14AICBS; https://fred.stlouisfed.org/data/X14AICBS
+bank_failures,USA,1936,43,commercial bank suspensions per year,measured,Fed Banking and Monetary Statistics via FRED X14AICBS; https://fred.stlouisfed.org/data/X14AICBS
+bank_failures,USA,1937,58,commercial bank suspensions per year,measured,Fed Banking and Monetary Statistics via FRED X14AICBS; https://fred.stlouisfed.org/data/X14AICBS
+bank_failures,USA,1938,52,commercial bank suspensions per year,measured,Fed Banking and Monetary Statistics via FRED X14AICBS; https://fred.stlouisfed.org/data/X14AICBS
+bank_failures,USA,1939,41,commercial bank suspensions per year,measured,Fed Banking and Monetary Statistics via FRED X14AICBS; https://fred.stlouisfed.org/data/X14AICBS
+bank_failures,USA,1940,22,commercial bank suspensions per year,measured,Fed Banking and Monetary Statistics via FRED X14AICBS; https://fred.stlouisfed.org/data/X14AICBS
+bank_failures,USA,1941,8,commercial bank suspensions per year,measured,Fed Banking and Monetary Statistics via FRED X14AICBS; https://fred.stlouisfed.org/data/X14AICBS
+bank_count,USA,1925,27223,incorporated commercial banks at year end,measured,Fed Banking and Monetary Statistics via FRED X14AICBNEY; https://fred.stlouisfed.org/data/X14AICBNEY
+bank_count,USA,1926,26280,incorporated commercial banks at year end,measured,Fed Banking and Monetary Statistics via FRED X14AICBNEY; https://fred.stlouisfed.org/data/X14AICBNEY
+bank_count,USA,1927,25468,incorporated commercial banks at year end,measured,Fed Banking and Monetary Statistics via FRED X14AICBNEY; https://fred.stlouisfed.org/data/X14AICBNEY
+bank_count,USA,1928,24703,incorporated commercial banks at year end,measured,Fed Banking and Monetary Statistics via FRED X14AICBNEY; https://fred.stlouisfed.org/data/X14AICBNEY
+bank_count,USA,1929,23695,incorporated commercial banks at year end,measured,Fed Banking and Monetary Statistics via FRED X14AICBNEY; https://fred.stlouisfed.org/data/X14AICBNEY
+bank_count,USA,1930,21877,incorporated commercial banks at year end,measured,Fed Banking and Monetary Statistics via FRED X14AICBNEY; https://fred.stlouisfed.org/data/X14AICBNEY
+bank_count,USA,1931,19149,incorporated commercial banks at year end,measured,Fed Banking and Monetary Statistics via FRED X14AICBNEY; https://fred.stlouisfed.org/data/X14AICBNEY
+bank_count,USA,1932,17578,incorporated commercial banks at year end,measured,Fed Banking and Monetary Statistics via FRED X14AICBNEY; https://fred.stlouisfed.org/data/X14AICBNEY
+bank_count,USA,1933,14352,incorporated commercial banks at year end,measured,Fed Banking and Monetary Statistics via FRED X14AICBNEY; https://fred.stlouisfed.org/data/X14AICBNEY
+bank_count,USA,1934,15243,incorporated commercial banks at year end,measured,Fed Banking and Monetary Statistics via FRED X14AICBNEY; https://fred.stlouisfed.org/data/X14AICBNEY
+bank_count,USA,1935,15161,incorporated commercial banks at year end,measured,Fed Banking and Monetary Statistics via FRED X14AICBNEY; https://fred.stlouisfed.org/data/X14AICBNEY
+bank_count,USA,1936,14968,incorporated commercial banks at year end,measured,Fed Banking and Monetary Statistics via FRED X14AICBNEY; https://fred.stlouisfed.org/data/X14AICBNEY
+bank_count,USA,1937,14750,incorporated commercial banks at year end,measured,Fed Banking and Monetary Statistics via FRED X14AICBNEY; https://fred.stlouisfed.org/data/X14AICBNEY
+bank_count,USA,1938,14571,incorporated commercial banks at year end,measured,Fed Banking and Monetary Statistics via FRED X14AICBNEY; https://fred.stlouisfed.org/data/X14AICBNEY
+bank_count,USA,1939,14420,incorporated commercial banks at year end,measured,Fed Banking and Monetary Statistics via FRED X14AICBNEY; https://fred.stlouisfed.org/data/X14AICBNEY
+bank_count,USA,1940,14288,incorporated commercial banks at year end,measured,Fed Banking and Monetary Statistics via FRED X14AICBNEY; https://fred.stlouisfed.org/data/X14AICBNEY
+bank_count,USA,1941,14225,incorporated commercial banks at year end,measured,Fed Banking and Monetary Statistics via FRED X14AICBNEY; https://fred.stlouisfed.org/data/X14AICBNEY
+debt_to_gdp,USA,1929,0.1619,gross federal debt at 30 June / calendar year GDP,estimate,Derived: Treasury Historical Debt Outstanding / FRED GDPA; https://fiscaldata.treasury.gov/datasets/historical-debt-outstanding/
+debt_to_gdp,USA,1930,0.1756,gross federal debt at 30 June / calendar year GDP,estimate,Derived: Treasury Historical Debt Outstanding / FRED GDPA; https://fiscaldata.treasury.gov/datasets/historical-debt-outstanding/
+debt_to_gdp,USA,1931,0.2171,gross federal debt at 30 June / calendar year GDP,estimate,Derived: Treasury Historical Debt Outstanding / FRED GDPA; https://fiscaldata.treasury.gov/datasets/historical-debt-outstanding/
+debt_to_gdp,USA,1932,0.3274,gross federal debt at 30 June / calendar year GDP,estimate,Derived: Treasury Historical Debt Outstanding / FRED GDPA; https://fiscaldata.treasury.gov/datasets/historical-debt-outstanding/
+debt_to_gdp,USA,1933,0.3943,gross federal debt at 30 June / calendar year GDP,estimate,Derived: Treasury Historical Debt Outstanding / FRED GDPA; https://fiscaldata.treasury.gov/datasets/historical-debt-outstanding/
+debt_to_gdp,USA,1934,0.405,gross federal debt at 30 June / calendar year GDP,estimate,Derived: Treasury Historical Debt Outstanding / FRED GDPA; https://fiscaldata.treasury.gov/datasets/historical-debt-outstanding/
+debt_to_gdp,USA,1935,0.3866,gross federal debt at 30 June / calendar year GDP,estimate,Derived: Treasury Historical Debt Outstanding / FRED GDPA; https://fiscaldata.treasury.gov/datasets/historical-debt-outstanding/
+debt_to_gdp,USA,1936,0.3982,gross federal debt at 30 June / calendar year GDP,estimate,Derived: Treasury Historical Debt Outstanding / FRED GDPA; https://fiscaldata.treasury.gov/datasets/historical-debt-outstanding/
+debt_to_gdp,USA,1937,0.3916,gross federal debt at 30 June / calendar year GDP,estimate,Derived: Treasury Historical Debt Outstanding / FRED GDPA; https://fiscaldata.treasury.gov/datasets/historical-debt-outstanding/
+debt_to_gdp,USA,1938,0.4255,gross federal debt at 30 June / calendar year GDP,estimate,Derived: Treasury Historical Debt Outstanding / FRED GDPA; https://fiscaldata.treasury.gov/datasets/historical-debt-outstanding/
+debt_to_gdp,USA,1939,0.4328,gross federal debt at 30 June / calendar year GDP,estimate,Derived: Treasury Historical Debt Outstanding / FRED GDPA; https://fiscaldata.treasury.gov/datasets/historical-debt-outstanding/
+debt_to_gdp,USA,1940,0.4176,gross federal debt at 30 June / calendar year GDP,estimate,Derived: Treasury Historical Debt Outstanding / FRED GDPA; https://fiscaldata.treasury.gov/datasets/historical-debt-outstanding/
+debt_to_gdp,USA,1941,0.3786,gross federal debt at 30 June / calendar year GDP,estimate,Derived: Treasury Historical Debt Outstanding / FRED GDPA; https://fiscaldata.treasury.gov/datasets/historical-debt-outstanding/
+debt_to_gdp,USA,1942,0.4364,gross federal debt at 30 June / calendar year GDP,estimate,Derived: Treasury Historical Debt Outstanding / FRED GDPA; https://fiscaldata.treasury.gov/datasets/historical-debt-outstanding/
+debt_to_gdp,USA,1943,0.6731,gross federal debt at 30 June / calendar year GDP,estimate,Derived: Treasury Historical Debt Outstanding / FRED GDPA; https://fiscaldata.treasury.gov/datasets/historical-debt-outstanding/
+debt_to_gdp,USA,1944,0.8955,gross federal debt at 30 June / calendar year GDP,estimate,Derived: Treasury Historical Debt Outstanding / FRED GDPA; https://fiscaldata.treasury.gov/datasets/historical-debt-outstanding/
+debt_to_gdp,USA,1945,1.1345,gross federal debt at 30 June / calendar year GDP,estimate,Derived: Treasury Historical Debt Outstanding / FRED GDPA; https://fiscaldata.treasury.gov/datasets/historical-debt-outstanding/
+revenue_to_gdp,USA,1929,0.0369,federal receipts fiscal year / GDP,measured,OMB and BEA via FRED FYFRGDA188S; https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,1930,0.044,federal receipts fiscal year / GDP,measured,OMB and BEA via FRED FYFRGDA188S; https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,1931,0.0403,federal receipts fiscal year / GDP,measured,OMB and BEA via FRED FYFRGDA188S; https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,1932,0.0323,federal receipts fiscal year / GDP,measured,OMB and BEA via FRED FYFRGDA188S; https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,1933,0.0349,federal receipts fiscal year / GDP,measured,OMB and BEA via FRED FYFRGDA188S; https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,1934,0.0442,federal receipts fiscal year / GDP,measured,OMB and BEA via FRED FYFRGDA188S; https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,1935,0.0486,federal receipts fiscal year / GDP,measured,OMB and BEA via FRED FYFRGDA188S; https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,1936,0.0462,federal receipts fiscal year / GDP,measured,OMB and BEA via FRED FYFRGDA188S; https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,1937,0.0579,federal receipts fiscal year / GDP,measured,OMB and BEA via FRED FYFRGDA188S; https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,1938,0.0773,federal receipts fiscal year / GDP,measured,OMB and BEA via FRED FYFRGDA188S; https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,1939,0.0674,federal receipts fiscal year / GDP,measured,OMB and BEA via FRED FYFRGDA188S; https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,1940,0.0636,federal receipts fiscal year / GDP,measured,OMB and BEA via FRED FYFRGDA188S; https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,1941,0.0674,federal receipts fiscal year / GDP,measured,OMB and BEA via FRED FYFRGDA188S; https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,1942,0.0882,federal receipts fiscal year / GDP,measured,OMB and BEA via FRED FYFRGDA188S; https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,1943,0.1182,federal receipts fiscal year / GDP,measured,OMB and BEA via FRED FYFRGDA188S; https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,1944,0.1949,federal receipts fiscal year / GDP,measured,OMB and BEA via FRED FYFRGDA188S; https://fred.stlouisfed.org/data/FYFRGDA188S
+revenue_to_gdp,USA,1945,0.1981,federal receipts fiscal year / GDP,measured,OMB and BEA via FRED FYFRGDA188S; https://fred.stlouisfed.org/data/FYFRGDA188S
+spending_to_gdp,USA,1929,0.0299,federal net outlays fiscal year / GDP,measured,OMB and BEA via FRED FYONGDA188S; https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,1930,0.036,federal net outlays fiscal year / GDP,measured,OMB and BEA via FRED FYONGDA188S; https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,1931,0.0462,federal net outlays fiscal year / GDP,measured,OMB and BEA via FRED FYONGDA188S; https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,1932,0.0783,federal net outlays fiscal year / GDP,measured,OMB and BEA via FRED FYONGDA188S; https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,1933,0.0804,federal net outlays fiscal year / GDP,measured,OMB and BEA via FRED FYONGDA188S; https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,1934,0.0979,federal net outlays fiscal year / GDP,measured,OMB and BEA via FRED FYONGDA188S; https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,1935,0.0864,federal net outlays fiscal year / GDP,measured,OMB and BEA via FRED FYONGDA188S; https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,1936,0.097,federal net outlays fiscal year / GDP,measured,OMB and BEA via FRED FYONGDA188S; https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,1937,0.0815,federal net outlays fiscal year / GDP,measured,OMB and BEA via FRED FYONGDA188S; https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,1938,0.0783,federal net outlays fiscal year / GDP,measured,OMB and BEA via FRED FYONGDA188S; https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,1939,0.0978,federal net outlays fiscal year / GDP,measured,OMB and BEA via FRED FYONGDA188S; https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,1940,0.092,federal net outlays fiscal year / GDP,measured,OMB and BEA via FRED FYONGDA188S; https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,1941,0.1056,federal net outlays fiscal year / GDP,measured,OMB and BEA via FRED FYONGDA188S; https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,1942,0.2117,federal net outlays fiscal year / GDP,measured,OMB and BEA via FRED FYONGDA188S; https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,1943,0.3868,federal net outlays fiscal year / GDP,measured,OMB and BEA via FRED FYONGDA188S; https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,1944,0.4068,federal net outlays fiscal year / GDP,measured,OMB and BEA via FRED FYONGDA188S; https://fred.stlouisfed.org/data/FYONGDA188S
+spending_to_gdp,USA,1945,0.4066,federal net outlays fiscal year / GDP,measured,OMB and BEA via FRED FYONGDA188S; https://fred.stlouisfed.org/data/FYONGDA188S
+gov_purchases_to_gdp,USA,1929,0.092,all government purchases / GDP,measured,BEA via FRED A822RE1A156NBEA; https://fred.stlouisfed.org/data/A822RE1A156NBEA
+gov_purchases_to_gdp,USA,1930,0.111,all government purchases / GDP,measured,BEA via FRED A822RE1A156NBEA; https://fred.stlouisfed.org/data/A822RE1A156NBEA
+gov_purchases_to_gdp,USA,1931,0.131,all government purchases / GDP,measured,BEA via FRED A822RE1A156NBEA; https://fred.stlouisfed.org/data/A822RE1A156NBEA
+gov_purchases_to_gdp,USA,1932,0.15,all government purchases / GDP,measured,BEA via FRED A822RE1A156NBEA; https://fred.stlouisfed.org/data/A822RE1A156NBEA
+gov_purchases_to_gdp,USA,1933,0.155,all government purchases / GDP,measured,BEA via FRED A822RE1A156NBEA; https://fred.stlouisfed.org/data/A822RE1A156NBEA
+gov_purchases_to_gdp,USA,1934,0.16,all government purchases / GDP,measured,BEA via FRED A822RE1A156NBEA; https://fred.stlouisfed.org/data/A822RE1A156NBEA
+gov_purchases_to_gdp,USA,1935,0.15,all government purchases / GDP,measured,BEA via FRED A822RE1A156NBEA; https://fred.stlouisfed.org/data/A822RE1A156NBEA
+gov_purchases_to_gdp,USA,1936,0.158,all government purchases / GDP,measured,BEA via FRED A822RE1A156NBEA; https://fred.stlouisfed.org/data/A822RE1A156NBEA
+gov_purchases_to_gdp,USA,1937,0.141,all government purchases / GDP,measured,BEA via FRED A822RE1A156NBEA; https://fred.stlouisfed.org/data/A822RE1A156NBEA
+gov_purchases_to_gdp,USA,1938,0.162,all government purchases / GDP,measured,BEA via FRED A822RE1A156NBEA; https://fred.stlouisfed.org/data/A822RE1A156NBEA
+gov_purchases_to_gdp,USA,1939,0.162,all government purchases / GDP,measured,BEA via FRED A822RE1A156NBEA; https://fred.stlouisfed.org/data/A822RE1A156NBEA
+gov_purchases_to_gdp,USA,1940,0.151,all government purchases / GDP,measured,BEA via FRED A822RE1A156NBEA; https://fred.stlouisfed.org/data/A822RE1A156NBEA
+gov_purchases_to_gdp,USA,1941,0.215,all government purchases / GDP,measured,BEA via FRED A822RE1A156NBEA; https://fred.stlouisfed.org/data/A822RE1A156NBEA
+gov_purchases_to_gdp,USA,1942,0.394,all government purchases / GDP,measured,BEA via FRED A822RE1A156NBEA; https://fred.stlouisfed.org/data/A822RE1A156NBEA
+gov_purchases_to_gdp,USA,1943,0.483,all government purchases / GDP,measured,BEA via FRED A822RE1A156NBEA; https://fred.stlouisfed.org/data/A822RE1A156NBEA
+gov_purchases_to_gdp,USA,1944,0.484,all government purchases / GDP,measured,BEA via FRED A822RE1A156NBEA; https://fred.stlouisfed.org/data/A822RE1A156NBEA
+gov_purchases_to_gdp,USA,1945,0.423,all government purchases / GDP,measured,BEA via FRED A822RE1A156NBEA; https://fred.stlouisfed.org/data/A822RE1A156NBEA
+defense_to_gdp,USA,1929,0.01,national defense purchases / GDP,measured,BEA via FRED A824RE1A156NBEA; https://fred.stlouisfed.org/data/A824RE1A156NBEA
+defense_to_gdp,USA,1930,0.012,national defense purchases / GDP,measured,BEA via FRED A824RE1A156NBEA; https://fred.stlouisfed.org/data/A824RE1A156NBEA
+defense_to_gdp,USA,1931,0.014,national defense purchases / GDP,measured,BEA via FRED A824RE1A156NBEA; https://fred.stlouisfed.org/data/A824RE1A156NBEA
+defense_to_gdp,USA,1932,0.018,national defense purchases / GDP,measured,BEA via FRED A824RE1A156NBEA; https://fred.stlouisfed.org/data/A824RE1A156NBEA
+defense_to_gdp,USA,1933,0.017,national defense purchases / GDP,measured,BEA via FRED A824RE1A156NBEA; https://fred.stlouisfed.org/data/A824RE1A156NBEA
+defense_to_gdp,USA,1934,0.014,national defense purchases / GDP,measured,BEA via FRED A824RE1A156NBEA; https://fred.stlouisfed.org/data/A824RE1A156NBEA
+defense_to_gdp,USA,1935,0.016,national defense purchases / GDP,measured,BEA via FRED A824RE1A156NBEA; https://fred.stlouisfed.org/data/A824RE1A156NBEA
+defense_to_gdp,USA,1936,0.017,national defense purchases / GDP,measured,BEA via FRED A824RE1A156NBEA; https://fred.stlouisfed.org/data/A824RE1A156NBEA
+defense_to_gdp,USA,1937,0.016,national defense purchases / GDP,measured,BEA via FRED A824RE1A156NBEA; https://fred.stlouisfed.org/data/A824RE1A156NBEA
+defense_to_gdp,USA,1938,0.017,national defense purchases / GDP,measured,BEA via FRED A824RE1A156NBEA; https://fred.stlouisfed.org/data/A824RE1A156NBEA
+defense_to_gdp,USA,1939,0.018,national defense purchases / GDP,measured,BEA via FRED A824RE1A156NBEA; https://fred.stlouisfed.org/data/A824RE1A156NBEA
+defense_to_gdp,USA,1940,0.027,national defense purchases / GDP,measured,BEA via FRED A824RE1A156NBEA; https://fred.stlouisfed.org/data/A824RE1A156NBEA
+defense_to_gdp,USA,1941,0.119,national defense purchases / GDP,measured,BEA via FRED A824RE1A156NBEA; https://fred.stlouisfed.org/data/A824RE1A156NBEA
+defense_to_gdp,USA,1942,0.322,national defense purchases / GDP,measured,BEA via FRED A824RE1A156NBEA; https://fred.stlouisfed.org/data/A824RE1A156NBEA
+defense_to_gdp,USA,1943,0.427,national defense purchases / GDP,measured,BEA via FRED A824RE1A156NBEA; https://fred.stlouisfed.org/data/A824RE1A156NBEA
+defense_to_gdp,USA,1944,0.433,national defense purchases / GDP,measured,BEA via FRED A824RE1A156NBEA; https://fred.stlouisfed.org/data/A824RE1A156NBEA
+defense_to_gdp,USA,1945,0.372,national defense purchases / GDP,measured,BEA via FRED A824RE1A156NBEA; https://fred.stlouisfed.org/data/A824RE1A156NBEA
+investment_to_gdp,USA,1929,0.164,gross private domestic investment / GDP,measured,BEA via FRED A006RE1A156NBEA; https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,1930,0.124,gross private domestic investment / GDP,measured,BEA via FRED A006RE1A156NBEA; https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,1931,0.085,gross private domestic investment / GDP,measured,BEA via FRED A006RE1A156NBEA; https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,1932,0.031,gross private domestic investment / GDP,measured,BEA via FRED A006RE1A156NBEA; https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,1933,0.04,gross private domestic investment / GDP,measured,BEA via FRED A006RE1A156NBEA; https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,1934,0.064,gross private domestic investment / GDP,measured,BEA via FRED A006RE1A156NBEA; https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,1935,0.099,gross private domestic investment / GDP,measured,BEA via FRED A006RE1A156NBEA; https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,1936,0.111,gross private domestic investment / GDP,measured,BEA via FRED A006RE1A156NBEA; https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,1937,0.139,gross private domestic investment / GDP,measured,BEA via FRED A006RE1A156NBEA; https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,1938,0.091,gross private domestic investment / GDP,measured,BEA via FRED A006RE1A156NBEA; https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,1939,0.109,gross private domestic investment / GDP,measured,BEA via FRED A006RE1A156NBEA; https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,1940,0.142,gross private domestic investment / GDP,measured,BEA via FRED A006RE1A156NBEA; https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,1941,0.15,gross private domestic investment / GDP,measured,BEA via FRED A006RE1A156NBEA; https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,1942,0.071,gross private domestic investment / GDP,measured,BEA via FRED A006RE1A156NBEA; https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,1943,0.036,gross private domestic investment / GDP,measured,BEA via FRED A006RE1A156NBEA; https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,1944,0.041,gross private domestic investment / GDP,measured,BEA via FRED A006RE1A156NBEA; https://fred.stlouisfed.org/data/A006RE1A156NBEA
+investment_to_gdp,USA,1945,0.054,gross private domestic investment / GDP,measured,BEA via FRED A006RE1A156NBEA; https://fred.stlouisfed.org/data/A006RE1A156NBEA
+trade_to_gdp,USA,1929,0.11,exports plus imports / GDP,measured,Derived: BEA via FRED B020RE1A156NBEA + B021RE1A156NBEA; https://fred.stlouisfed.org/data/B020RE1A156NBEA
+trade_to_gdp,USA,1930,0.093,exports plus imports / GDP,measured,Derived: BEA via FRED B020RE1A156NBEA + B021RE1A156NBEA; https://fred.stlouisfed.org/data/B020RE1A156NBEA
+trade_to_gdp,USA,1931,0.076,exports plus imports / GDP,measured,Derived: BEA via FRED B020RE1A156NBEA + B021RE1A156NBEA; https://fred.stlouisfed.org/data/B020RE1A156NBEA
+trade_to_gdp,USA,1932,0.065,exports plus imports / GDP,measured,Derived: BEA via FRED B020RE1A156NBEA + B021RE1A156NBEA; https://fred.stlouisfed.org/data/B020RE1A156NBEA
+trade_to_gdp,USA,1933,0.069,exports plus imports / GDP,measured,Derived: BEA via FRED B020RE1A156NBEA + B021RE1A156NBEA; https://fred.stlouisfed.org/data/B020RE1A156NBEA
+trade_to_gdp,USA,1934,0.072,exports plus imports / GDP,measured,Derived: BEA via FRED B020RE1A156NBEA + B021RE1A156NBEA; https://fred.stlouisfed.org/data/B020RE1A156NBEA
+trade_to_gdp,USA,1935,0.077,exports plus imports / GDP,measured,Derived: BEA via FRED B020RE1A156NBEA + B021RE1A156NBEA; https://fred.stlouisfed.org/data/B020RE1A156NBEA
+trade_to_gdp,USA,1936,0.072,exports plus imports / GDP,measured,Derived: BEA via FRED B020RE1A156NBEA + B021RE1A156NBEA; https://fred.stlouisfed.org/data/B020RE1A156NBEA
+trade_to_gdp,USA,1937,0.086,exports plus imports / GDP,measured,Derived: BEA via FRED B020RE1A156NBEA + B021RE1A156NBEA; https://fred.stlouisfed.org/data/B020RE1A156NBEA
+trade_to_gdp,USA,1938,0.077,exports plus imports / GDP,measured,Derived: BEA via FRED B020RE1A156NBEA + B021RE1A156NBEA; https://fred.stlouisfed.org/data/B020RE1A156NBEA
+trade_to_gdp,USA,1939,0.076,exports plus imports / GDP,measured,Derived: BEA via FRED B020RE1A156NBEA + B021RE1A156NBEA; https://fred.stlouisfed.org/data/B020RE1A156NBEA
+trade_to_gdp,USA,1940,0.081,exports plus imports / GDP,measured,Derived: BEA via FRED B020RE1A156NBEA + B021RE1A156NBEA; https://fred.stlouisfed.org/data/B020RE1A156NBEA
+trade_to_gdp,USA,1941,0.076,exports plus imports / GDP,measured,Derived: BEA via FRED B020RE1A156NBEA + B021RE1A156NBEA; https://fred.stlouisfed.org/data/B020RE1A156NBEA
+trade_to_gdp,USA,1942,0.054,exports plus imports / GDP,measured,Derived: BEA via FRED B020RE1A156NBEA + B021RE1A156NBEA; https://fred.stlouisfed.org/data/B020RE1A156NBEA
+trade_to_gdp,USA,1943,0.051,exports plus imports / GDP,measured,Derived: BEA via FRED B020RE1A156NBEA + B021RE1A156NBEA; https://fred.stlouisfed.org/data/B020RE1A156NBEA
+trade_to_gdp,USA,1944,0.053,exports plus imports / GDP,measured,Derived: BEA via FRED B020RE1A156NBEA + B021RE1A156NBEA; https://fred.stlouisfed.org/data/B020RE1A156NBEA
+trade_to_gdp,USA,1945,0.063,exports plus imports / GDP,measured,Derived: BEA via FRED B020RE1A156NBEA + B021RE1A156NBEA; https://fred.stlouisfed.org/data/B020RE1A156NBEA
+policy_rate,USA,1925,0.0342,NY Fed discount rate; mean of months,measured,NBER via FRED M13009USM156NNBR; https://fred.stlouisfed.org/data/M13009USM156NNBR
+policy_rate,USA,1926,0.0384,NY Fed discount rate; mean of months,measured,NBER via FRED M13009USM156NNBR; https://fred.stlouisfed.org/data/M13009USM156NNBR
+policy_rate,USA,1927,0.038,NY Fed discount rate; mean of months,measured,NBER via FRED M13009USM156NNBR; https://fred.stlouisfed.org/data/M13009USM156NNBR
+policy_rate,USA,1928,0.045,NY Fed discount rate; mean of months,measured,NBER via FRED M13009USM156NNBR; https://fred.stlouisfed.org/data/M13009USM156NNBR
+policy_rate,USA,1929,0.0516,NY Fed discount rate; mean of months,measured,NBER via FRED M13009USM156NNBR; https://fred.stlouisfed.org/data/M13009USM156NNBR
+policy_rate,USA,1930,0.0304,NY Fed discount rate; mean of months,measured,NBER via FRED M13009USM156NNBR; https://fred.stlouisfed.org/data/M13009USM156NNBR
+policy_rate,USA,1931,0.0211,NY Fed discount rate; mean of months,measured,NBER via FRED M13009USM156NNBR; https://fred.stlouisfed.org/data/M13009USM156NNBR
+policy_rate,USA,1932,0.0282,NY Fed discount rate; mean of months,measured,NBER via FRED M13009USM156NNBR; https://fred.stlouisfed.org/data/M13009USM156NNBR
+policy_rate,USA,1933,0.0256,NY Fed discount rate; mean of months,measured,NBER via FRED M13009USM156NNBR; https://fred.stlouisfed.org/data/M13009USM156NNBR
+policy_rate,USA,1934,0.0154,NY Fed discount rate; mean of months,measured,NBER via FRED M13009USM156NNBR; https://fred.stlouisfed.org/data/M13009USM156NNBR
+policy_rate,USA,1935,0.015,NY Fed discount rate; mean of months,measured,NBER via FRED M13009USM156NNBR; https://fred.stlouisfed.org/data/M13009USM156NNBR
+policy_rate,USA,1936,0.015,NY Fed discount rate; mean of months,measured,NBER via FRED M13009USM156NNBR; https://fred.stlouisfed.org/data/M13009USM156NNBR
+policy_rate,USA,1937,0.0133,NY Fed discount rate; mean of months,measured,NBER via FRED M13009USM156NNBR; https://fred.stlouisfed.org/data/M13009USM156NNBR
+policy_rate,USA,1938,0.01,NY Fed discount rate; mean of months,measured,NBER via FRED M13009USM156NNBR; https://fred.stlouisfed.org/data/M13009USM156NNBR
+policy_rate,USA,1939,0.01,NY Fed discount rate; mean of months,measured,NBER via FRED M13009USM156NNBR; https://fred.stlouisfed.org/data/M13009USM156NNBR
+policy_rate,USA,1940,0.01,NY Fed discount rate; mean of months,measured,NBER via FRED M13009USM156NNBR; https://fred.stlouisfed.org/data/M13009USM156NNBR
+policy_rate,USA,1941,0.01,NY Fed discount rate; mean of months,measured,NBER via FRED M13009USM156NNBR; https://fred.stlouisfed.org/data/M13009USM156NNBR
+policy_rate,USA,1942,0.01,NY Fed discount rate; mean of months,measured,NBER via FRED M13009USM156NNBR; https://fred.stlouisfed.org/data/M13009USM156NNBR
+policy_rate,USA,1943,0.01,NY Fed discount rate; mean of months,measured,NBER via FRED M13009USM156NNBR; https://fred.stlouisfed.org/data/M13009USM156NNBR
+policy_rate,USA,1944,0.01,NY Fed discount rate; mean of months,measured,NBER via FRED M13009USM156NNBR; https://fred.stlouisfed.org/data/M13009USM156NNBR
+policy_rate,USA,1945,0.01,NY Fed discount rate; mean of months,measured,NBER via FRED M13009USM156NNBR; https://fred.stlouisfed.org/data/M13009USM156NNBR
+stock_index,USA,1925,94.76,Cowles / S&P all common stocks 1935-39=100; mean of months,measured,Cowles and S&P via FRED M1125AUSM343NNBR; https://fred.stlouisfed.org/data/M1125AUSM343NNBR
+stock_index,USA,1926,105.6,Cowles / S&P all common stocks 1935-39=100; mean of months,measured,Cowles and S&P via FRED M1125AUSM343NNBR; https://fred.stlouisfed.org/data/M1125AUSM343NNBR
+stock_index,USA,1927,124.92,Cowles / S&P all common stocks 1935-39=100; mean of months,measured,Cowles and S&P via FRED M1125AUSM343NNBR; https://fred.stlouisfed.org/data/M1125AUSM343NNBR
+stock_index,USA,1928,158.28,Cowles / S&P all common stocks 1935-39=100; mean of months,measured,Cowles and S&P via FRED M1125AUSM343NNBR; https://fred.stlouisfed.org/data/M1125AUSM343NNBR
+stock_index,USA,1929,200.91,Cowles / S&P all common stocks 1935-39=100; mean of months,measured,Cowles and S&P via FRED M1125AUSM343NNBR; https://fred.stlouisfed.org/data/M1125AUSM343NNBR
+stock_index,USA,1930,158.2,Cowles / S&P all common stocks 1935-39=100; mean of months,measured,Cowles and S&P via FRED M1125AUSM343NNBR; https://fred.stlouisfed.org/data/M1125AUSM343NNBR
+stock_index,USA,1931,99.48,Cowles / S&P all common stocks 1935-39=100; mean of months,measured,Cowles and S&P via FRED M1125AUSM343NNBR; https://fred.stlouisfed.org/data/M1125AUSM343NNBR
+stock_index,USA,1932,51.15,Cowles / S&P all common stocks 1935-39=100; mean of months,measured,Cowles and S&P via FRED M1125AUSM343NNBR; https://fred.stlouisfed.org/data/M1125AUSM343NNBR
+stock_index,USA,1933,67.04,Cowles / S&P all common stocks 1935-39=100; mean of months,measured,Cowles and S&P via FRED M1125AUSM343NNBR; https://fred.stlouisfed.org/data/M1125AUSM343NNBR
+stock_index,USA,1934,76.58,Cowles / S&P all common stocks 1935-39=100; mean of months,measured,Cowles and S&P via FRED M1125AUSM343NNBR; https://fred.stlouisfed.org/data/M1125AUSM343NNBR
+stock_index,USA,1935,82.92,Cowles / S&P all common stocks 1935-39=100; mean of months,measured,Cowles and S&P via FRED M1125AUSM343NNBR; https://fred.stlouisfed.org/data/M1125AUSM343NNBR
+stock_index,USA,1936,117.5,Cowles / S&P all common stocks 1935-39=100; mean of months,measured,Cowles and S&P via FRED M1125AUSM343NNBR; https://fred.stlouisfed.org/data/M1125AUSM343NNBR
+stock_index,USA,1937,117.48,Cowles / S&P all common stocks 1935-39=100; mean of months,measured,Cowles and S&P via FRED M1125AUSM343NNBR; https://fred.stlouisfed.org/data/M1125AUSM343NNBR
+stock_index,USA,1938,88.18,Cowles / S&P all common stocks 1935-39=100; mean of months,measured,Cowles and S&P via FRED M1125AUSM343NNBR; https://fred.stlouisfed.org/data/M1125AUSM343NNBR
+stock_index,USA,1939,94.18,Cowles / S&P all common stocks 1935-39=100; mean of months,measured,Cowles and S&P via FRED M1125AUSM343NNBR; https://fred.stlouisfed.org/data/M1125AUSM343NNBR
+stock_index,USA,1940,88.14,Cowles / S&P all common stocks 1935-39=100; mean of months,measured,Cowles and S&P via FRED M1125AUSM343NNBR; https://fred.stlouisfed.org/data/M1125AUSM343NNBR
+stock_index,USA,1941,79.96,Cowles / S&P all common stocks 1935-39=100; mean of months,measured,Cowles and S&P via FRED M1125AUSM343NNBR; https://fred.stlouisfed.org/data/M1125AUSM343NNBR
+stock_index,USA,1942,69.32,Cowles / S&P all common stocks 1935-39=100; mean of months,measured,Cowles and S&P via FRED M1125AUSM343NNBR; https://fred.stlouisfed.org/data/M1125AUSM343NNBR
+stock_index,USA,1943,91.87,Cowles / S&P all common stocks 1935-39=100; mean of months,measured,Cowles and S&P via FRED M1125AUSM343NNBR; https://fred.stlouisfed.org/data/M1125AUSM343NNBR
+stock_index,USA,1944,99.83,Cowles / S&P all common stocks 1935-39=100; mean of months,measured,Cowles and S&P via FRED M1125AUSM343NNBR; https://fred.stlouisfed.org/data/M1125AUSM343NNBR
+stock_index,USA,1945,121.46,Cowles / S&P all common stocks 1935-39=100; mean of months,measured,Cowles and S&P via FRED M1125AUSM343NNBR; https://fred.stlouisfed.org/data/M1125AUSM343NNBR
+top1_income_share,USA,1925,0.176,fraction of income excluding capital gains,estimate,Piketty and Saez 2004 Table A1; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share,USA,1926,0.1801,fraction of income excluding capital gains,estimate,Piketty and Saez 2004 Table A1; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share,USA,1927,0.1868,fraction of income excluding capital gains,estimate,Piketty and Saez 2004 Table A1; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share,USA,1928,0.196,fraction of income excluding capital gains,estimate,Piketty and Saez 2004 Table A1; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share,USA,1929,0.1842,fraction of income excluding capital gains,estimate,Piketty and Saez 2004 Table A1; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share,USA,1930,0.1642,fraction of income excluding capital gains,estimate,Piketty and Saez 2004 Table A1; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share,USA,1931,0.1527,fraction of income excluding capital gains,estimate,Piketty and Saez 2004 Table A1; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share,USA,1932,0.1548,fraction of income excluding capital gains,estimate,Piketty and Saez 2004 Table A1; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share,USA,1933,0.1577,fraction of income excluding capital gains,estimate,Piketty and Saez 2004 Table A1; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share,USA,1934,0.1587,fraction of income excluding capital gains,estimate,Piketty and Saez 2004 Table A1; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share,USA,1935,0.1563,fraction of income excluding capital gains,estimate,Piketty and Saez 2004 Table A1; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share,USA,1936,0.1764,fraction of income excluding capital gains,estimate,Piketty and Saez 2004 Table A1; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share,USA,1937,0.1645,fraction of income excluding capital gains,estimate,Piketty and Saez 2004 Table A1; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share,USA,1938,0.1473,fraction of income excluding capital gains,estimate,Piketty and Saez 2004 Table A1; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share,USA,1939,0.1539,fraction of income excluding capital gains,estimate,Piketty and Saez 2004 Table A1; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share,USA,1940,0.1573,fraction of income excluding capital gains,estimate,Piketty and Saez 2004 Table A1; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share,USA,1941,0.1501,fraction of income excluding capital gains,estimate,Piketty and Saez 2004 Table A1; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share,USA,1942,0.1291,fraction of income excluding capital gains,estimate,Piketty and Saez 2004 Table A1; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share,USA,1943,0.1148,fraction of income excluding capital gains,estimate,Piketty and Saez 2004 Table A1; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share,USA,1944,0.1054,fraction of income excluding capital gains,estimate,Piketty and Saez 2004 Table A1; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share,USA,1945,0.1107,fraction of income excluding capital gains,estimate,Piketty and Saez 2004 Table A1; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share_capgains,USA,1925,0.2036,fraction of income including capital gains,estimate,Piketty and Saez 2004 Table A3; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share_capgains,USA,1926,0.2,fraction of income including capital gains,estimate,Piketty and Saez 2004 Table A3; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share_capgains,USA,1927,0.2114,fraction of income including capital gains,estimate,Piketty and Saez 2004 Table A3; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share_capgains,USA,1928,0.2414,fraction of income including capital gains,estimate,Piketty and Saez 2004 Table A3; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share_capgains,USA,1929,0.2251,fraction of income including capital gains,estimate,Piketty and Saez 2004 Table A3; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share_capgains,USA,1930,0.1727,fraction of income including capital gains,estimate,Piketty and Saez 2004 Table A3; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share_capgains,USA,1931,0.1552,fraction of income including capital gains,estimate,Piketty and Saez 2004 Table A3; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share_capgains,USA,1932,0.1556,fraction of income including capital gains,estimate,Piketty and Saez 2004 Table A3; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share_capgains,USA,1933,0.1649,fraction of income including capital gains,estimate,Piketty and Saez 2004 Table A3; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share_capgains,USA,1934,0.1641,fraction of income including capital gains,estimate,Piketty and Saez 2004 Table A3; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share_capgains,USA,1935,0.1671,fraction of income including capital gains,estimate,Piketty and Saez 2004 Table A3; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share_capgains,USA,1936,0.1936,fraction of income including capital gains,estimate,Piketty and Saez 2004 Table A3; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share_capgains,USA,1937,0.1717,fraction of income including capital gains,estimate,Piketty and Saez 2004 Table A3; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share_capgains,USA,1938,0.1578,fraction of income including capital gains,estimate,Piketty and Saez 2004 Table A3; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share_capgains,USA,1939,0.162,fraction of income including capital gains,estimate,Piketty and Saez 2004 Table A3; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share_capgains,USA,1940,0.165,fraction of income including capital gains,estimate,Piketty and Saez 2004 Table A3; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share_capgains,USA,1941,0.1581,fraction of income including capital gains,estimate,Piketty and Saez 2004 Table A3; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share_capgains,USA,1942,0.1344,fraction of income including capital gains,estimate,Piketty and Saez 2004 Table A3; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share_capgains,USA,1943,0.1233,fraction of income including capital gains,estimate,Piketty and Saez 2004 Table A3; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share_capgains,USA,1944,0.113,fraction of income including capital gains,estimate,Piketty and Saez 2004 Table A3; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf
+top1_income_share_capgains,USA,1945,0.1258,fraction of income including capital gains,estimate,Piketty and Saez 2004 Table A3; https://eml.berkeley.edu/~saez/piketty-saezOUP04US.pdf

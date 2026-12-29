@@ -1,0 +1,524 @@
+series,country,year,value,unit,quality,source
+federal_minimum_wage_nominal,USA,2000,5.15,current USD per hour; annual average,measured,DOL rate history https://www.dol.gov/agencies/whd/minimum-wage/history/chart
+federal_minimum_wage_nominal,USA,2001,5.15,current USD per hour; annual average,measured,DOL rate history https://www.dol.gov/agencies/whd/minimum-wage/history/chart
+federal_minimum_wage_nominal,USA,2002,5.15,current USD per hour; annual average,measured,DOL rate history https://www.dol.gov/agencies/whd/minimum-wage/history/chart
+federal_minimum_wage_nominal,USA,2003,5.15,current USD per hour; annual average,measured,DOL rate history https://www.dol.gov/agencies/whd/minimum-wage/history/chart
+federal_minimum_wage_nominal,USA,2004,5.15,current USD per hour; annual average,measured,DOL rate history https://www.dol.gov/agencies/whd/minimum-wage/history/chart
+federal_minimum_wage_nominal,USA,2005,5.15,current USD per hour; annual average,measured,DOL rate history https://www.dol.gov/agencies/whd/minimum-wage/history/chart
+federal_minimum_wage_nominal,USA,2006,5.15,current USD per hour; annual average,measured,DOL rate history https://www.dol.gov/agencies/whd/minimum-wage/history/chart
+federal_minimum_wage_nominal,USA,2007,5.459,current USD per hour; annual average,measured,DOL rate history https://www.dol.gov/agencies/whd/minimum-wage/history/chart
+federal_minimum_wage_nominal,USA,2008,6.158,current USD per hour; annual average,measured,DOL rate history https://www.dol.gov/agencies/whd/minimum-wage/history/chart
+federal_minimum_wage_nominal,USA,2009,6.859,current USD per hour; annual average,measured,DOL rate history https://www.dol.gov/agencies/whd/minimum-wage/history/chart
+federal_minimum_wage_nominal,USA,2010,7.25,current USD per hour; annual average,measured,DOL rate history https://www.dol.gov/agencies/whd/minimum-wage/history/chart
+federal_minimum_wage_nominal,USA,2011,7.25,current USD per hour; annual average,measured,DOL rate history https://www.dol.gov/agencies/whd/minimum-wage/history/chart
+federal_minimum_wage_nominal,USA,2012,7.25,current USD per hour; annual average,measured,DOL rate history https://www.dol.gov/agencies/whd/minimum-wage/history/chart
+federal_minimum_wage_nominal,USA,2013,7.25,current USD per hour; annual average,measured,DOL rate history https://www.dol.gov/agencies/whd/minimum-wage/history/chart
+federal_minimum_wage_nominal,USA,2014,7.25,current USD per hour; annual average,measured,DOL rate history https://www.dol.gov/agencies/whd/minimum-wage/history/chart
+federal_minimum_wage_nominal,USA,2015,7.25,current USD per hour; annual average,measured,DOL rate history https://www.dol.gov/agencies/whd/minimum-wage/history/chart
+federal_minimum_wage_nominal,USA,2016,7.25,current USD per hour; annual average,measured,DOL rate history https://www.dol.gov/agencies/whd/minimum-wage/history/chart
+federal_minimum_wage_nominal,USA,2017,7.25,current USD per hour; annual average,measured,DOL rate history https://www.dol.gov/agencies/whd/minimum-wage/history/chart
+federal_minimum_wage_nominal,USA,2018,7.25,current USD per hour; annual average,measured,DOL rate history https://www.dol.gov/agencies/whd/minimum-wage/history/chart
+federal_minimum_wage_nominal,USA,2019,7.25,current USD per hour; annual average,measured,DOL rate history https://www.dol.gov/agencies/whd/minimum-wage/history/chart
+federal_minimum_wage_nominal,USA,2020,7.25,current USD per hour; annual average,measured,DOL rate history https://www.dol.gov/agencies/whd/minimum-wage/history/chart
+federal_minimum_wage_nominal,USA,2021,7.25,current USD per hour; annual average,measured,DOL rate history https://www.dol.gov/agencies/whd/minimum-wage/history/chart
+federal_minimum_wage_nominal,USA,2022,7.25,current USD per hour; annual average,measured,DOL rate history https://www.dol.gov/agencies/whd/minimum-wage/history/chart
+federal_minimum_wage_nominal,USA,2023,7.25,current USD per hour; annual average,measured,DOL rate history https://www.dol.gov/agencies/whd/minimum-wage/history/chart
+federal_minimum_wage_nominal,USA,2024,7.25,current USD per hour; annual average,measured,DOL rate history https://www.dol.gov/agencies/whd/minimum-wage/history/chart
+federal_minimum_wage_real,USA,1946,6.43,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1947,5.62,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1948,5.22,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1949,5.27,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1950,9.78,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1951,9.06,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1952,8.86,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1953,8.79,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1954,8.76,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1955,8.79,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1956,11.08,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1957,11.17,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1958,10.87,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1959,10.76,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1960,10.61,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1961,11.02,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1962,11.93,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1963,12.09,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1964,12.64,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1965,12.45,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1966,12.08,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1967,13.07,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1968,14.25,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1969,13.68,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1970,12.93,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1971,12.4,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1972,12.0,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1973,11.3,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1974,11.9,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1975,12.24,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1976,12.68,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1977,11.9,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1978,12.74,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1979,12.54,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1980,11.8,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1981,11.56,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1982,10.89,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1983,10.55,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1984,10.12,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1985,9.77,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1986,9.59,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1987,9.25,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1988,8.89,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1989,8.48,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1990,8.86,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1991,9.54,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1992,9.5,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1993,9.23,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1994,8.99,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1995,8.75,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1996,8.76,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1997,9.54,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1998,9.91,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,1999,9.7,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,2000,9.38,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,2001,9.12,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,2002,8.98,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,2003,8.78,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,2004,8.55,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,2005,8.27,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,2006,8.01,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,2007,8.26,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,2008,8.97,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,2009,10.03,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,2010,10.43,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,2011,10.11,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,2012,9.91,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,2013,9.76,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,2014,9.61,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,2015,9.6,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,2016,9.48,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,2017,9.28,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,2018,9.06,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,2019,8.89,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,2020,8.79,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,2021,8.39,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,2022,7.77,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,2023,7.46,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+federal_minimum_wage_real,USA,2024,7.25,2024 USD per hour (CPI-U),estimate,Computed from DOL rates and price_level in us_1946.csv and us_2000.csv
+union_share,USA,1983,0.201,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,1984,0.188,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,1985,0.18,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,1986,0.175,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,1987,0.17,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,1988,0.168,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,1989,0.164,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,1990,0.16,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,1991,0.16,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,1992,0.157,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,1993,0.157,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,1994,0.155,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,1995,0.149,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,1996,0.145,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,1997,0.141,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,1998,0.139,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,1999,0.139,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,2000,0.134,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,2001,0.133,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,2002,0.133,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,2003,0.129,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,2004,0.125,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,2005,0.125,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,2006,0.12,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,2007,0.121,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,2008,0.124,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,2009,0.123,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,2010,0.119,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,2011,0.118,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,2012,0.113,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,2013,0.113,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,2014,0.111,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,2015,0.111,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,2016,0.107,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,2017,0.107,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,2018,0.105,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,2019,0.103,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,2020,0.108,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,2021,0.103,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,2022,0.101,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,2023,0.1,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,2024,0.099,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share,USA,2025,0.1,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,1983,0.168,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,1984,0.155,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,1985,0.146,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,1986,0.14,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,1987,0.134,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,1988,0.129,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,1989,0.124,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,1990,0.12,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,1991,0.118,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,1992,0.115,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,1993,0.112,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,1994,0.109,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,1995,0.104,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,1996,0.102,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,1997,0.098,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,1998,0.096,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,1999,0.095,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,2000,0.09,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,2001,0.089,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,2002,0.086,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,2003,0.082,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,2004,0.079,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,2005,0.078,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,2006,0.074,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,2007,0.075,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,2008,0.076,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,2009,0.072,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,2010,0.069,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,2011,0.069,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,2012,0.066,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,2013,0.067,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,2014,0.066,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,2015,0.067,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,2016,0.064,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,2017,0.065,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,2018,0.064,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,2019,0.062,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,2020,0.063,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,2021,0.061,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,2022,0.06,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,2023,0.06,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,2024,0.059,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_private,USA,2025,0.059,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,1983,0.367,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,1984,0.358,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,1985,0.358,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,1986,0.36,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,1987,0.36,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,1988,0.367,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,1989,0.367,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,1990,0.364,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,1991,0.367,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,1992,0.365,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,1993,0.375,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,1994,0.387,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,1995,0.378,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,1996,0.377,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,1997,0.372,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,1998,0.375,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,1999,0.373,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,2000,0.369,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,2001,0.368,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,2002,0.373,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,2003,0.372,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,2004,0.364,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,2005,0.365,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,2006,0.362,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,2007,0.359,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,2008,0.368,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,2009,0.374,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,2010,0.362,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,2011,0.37,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,2012,0.359,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,2013,0.353,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,2014,0.357,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,2015,0.352,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,2016,0.344,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,2017,0.344,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,2018,0.339,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,2019,0.336,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,2020,0.348,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,2021,0.339,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,2022,0.331,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,2023,0.325,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,2024,0.322,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+union_share_public,USA,2025,0.329,fraction of wage and salary workers,measured,BLS CPS via https://datahub.io/core/us-union-membership
+firm_startup_rate,USA,1978,0.1371,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,1979,0.1282,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,1980,0.1176,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,1981,0.1141,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,1982,0.1119,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,1983,0.1192,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,1984,0.1324,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,1985,0.1258,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,1986,0.1245,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,1987,0.1216,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,1988,0.1177,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,1989,0.1147,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,1990,0.1109,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,1991,0.1022,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,1992,0.0994,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,1993,0.1026,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,1994,0.104,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,1995,0.1059,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,1996,0.1045,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,1997,0.1035,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,1998,0.0983,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,1999,0.0924,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,2000,0.091,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,2001,0.0889,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,2002,0.0923,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,2003,0.0937,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,2004,0.0993,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,2005,0.1004,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,2006,0.103,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,2007,0.0963,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,2008,0.0901,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,2009,0.0777,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,2010,0.0756,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,2011,0.0792,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,2012,0.0811,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,2013,0.08,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,2014,0.0808,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,2015,0.0818,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,2016,0.0849,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,2017,0.0838,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,2018,0.0837,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,2019,0.085,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,2020,0.0854,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,2021,0.09,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,2022,0.0941,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA,2023,0.091,new firms as fraction of all firms; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,1978,0.15146,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,1979,0.1397,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,1980,0.12806,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,1981,0.12797,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,1982,0.12464,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,1983,0.13389,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,1984,0.14534,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,1985,0.1381,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,1986,0.14095,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,1987,0.14325,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,1988,0.13959,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,1989,0.13368,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,1990,0.12683,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,1991,0.12358,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,1992,0.11577,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,1993,0.11509,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,1994,0.11885,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,1995,0.12058,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,1996,0.11795,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,1997,0.122,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,1998,0.11438,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,1999,0.11115,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,2000,0.10848,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,2001,0.1099,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,2002,0.11911,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,2003,0.11425,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,2004,0.11511,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,2005,0.11615,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,2006,0.12495,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,2007,0.11761,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,2008,0.10307,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,2009,0.09281,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,2010,0.09495,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,2011,0.09886,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,2012,0.10018,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,2013,0.09807,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,2014,0.09906,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,2015,0.10025,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,2016,0.10194,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,2017,0.09675,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,2018,0.09414,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,2019,0.09613,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,2020,0.09637,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,2021,0.10845,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,2022,0.11651,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_entry_rate,USA,2023,0.10608,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,1978,0.11137,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,1979,0.10604,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,1980,0.11386,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,1981,0.11421,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,1982,0.1238,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,1983,0.11344,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,1984,0.10591,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,1985,0.12152,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,1986,0.11563,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,1987,0.1216,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,1988,0.11553,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,1989,0.11313,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,1990,0.10918,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,1991,0.1162,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,1992,0.11305,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,1993,0.10318,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,1994,0.10116,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,1995,0.09815,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,1996,0.10075,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,1997,0.10968,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,1998,0.09967,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,1999,0.10191,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,2000,0.10022,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,2001,0.10472,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,2002,0.11251,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,2003,0.10356,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,2004,0.09872,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,2005,0.0998,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,2006,0.10073,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,2007,0.10584,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,2008,0.10895,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,2009,0.11622,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,2010,0.10542,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,2011,0.09938,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,2012,0.09332,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,2013,0.09205,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,2014,0.08853,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,2015,0.08811,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,2016,0.08393,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,2017,0.09078,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,2018,0.08902,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,2019,0.08537,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,2020,0.0929,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,2021,0.1011,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,2022,0.09512,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+establishment_exit_rate,USA,2023,0.09396,fraction of establishments; year to March,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA-CA,1987,0.1322,new firms as fraction of all firms,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA-TX,1987,0.1222,new firms as fraction of all firms,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA-FL,1987,0.1548,new firms as fraction of all firms,measured,Census BDS via https://datahub.io/core/us-business-startups
+firm_startup_rate,USA-NY,1987,0.113,new firms as fraction of all firms,measured,Census BDS via https://datahub.io/core/us-business-startups
+health_spending_to_gdp,USA,2020,0.197,fraction of GDP (NHE definition),measured,https://www.healthsystemtracker.org/chart-collection/u-s-spending-healthcare-changed-time/
+health_spending_to_gdp,USA,2023,0.176,fraction of GDP (NHE definition),measured,CMS projections release 2025 (search excerpt)
+health_spending_to_gdp,USA,2024,0.18,fraction of GDP (NHE definition),measured,CMS NHE fact sheet https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet
+health_spending_to_gdp,USA,2025,0.185,fraction of GDP (NHE definition),measured,CMS NHE fact sheet https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet
+health_spending_to_gdp,USA,2034,0.206,fraction of GDP (NHE definition),projection,CMS NHE fact sheet https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet
+health_spending_to_gdp_oecd,USA,1970,0.06,fraction of GDP (OECD definition),measured,https://www.healthsystemtracker.org/chart-collection/health-spending-u-s-compare-countries/
+health_spending_to_gdp_oecd,PEERS11,1970,0.049,fraction of GDP (OECD definition),measured,https://www.healthsystemtracker.org/chart-collection/health-spending-u-s-compare-countries/
+health_spending_to_gdp_oecd,USA,2024,0.172,fraction of GDP (OECD definition),measured,https://www.healthsystemtracker.org/chart-collection/health-spending-u-s-compare-countries/
+health_spending_to_gdp_oecd,PEERS11,2024,0.112,fraction of GDP (OECD definition),measured,https://www.healthsystemtracker.org/chart-collection/health-spending-u-s-compare-countries/
+health_spending_to_gdp_oecd,USA,2020,0.187,fraction of GDP (OECD definition),measured,https://www.healthsystemtracker.org/chart-collection/health-spending-u-s-compare-countries/
+health_spending_per_person,USA,2024,14775,USD,measured,https://www.healthsystemtracker.org/chart-collection/health-spending-u-s-compare-countries/
+health_spending_per_person,PEERS11,2024,7860,USD,measured,https://www.healthsystemtracker.org/chart-collection/health-spending-u-s-compare-countries/
+health_spending_per_person,USA,2025,16667,USD (NHE definition),measured,CMS NHE fact sheet https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet
+health_payer_share_medicare,USA,2025,0.21,fraction of NHE,measured,CMS NHE fact sheet https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet
+health_payer_share_medicaid,USA,2025,0.18,fraction of NHE,measured,CMS NHE fact sheet https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet
+health_payer_share_private_insurance,USA,2025,0.31,fraction of NHE,measured,CMS NHE fact sheet https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet
+health_payer_share_out_of_pocket,USA,2025,0.1,fraction of NHE,measured,CMS NHE fact sheet https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet
+health_sponsor_share_federal,USA,2025,0.32,fraction of NHE,measured,CMS NHE fact sheet https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet
+health_sponsor_share_households,USA,2025,0.27,fraction of NHE,measured,CMS NHE fact sheet https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet
+health_sponsor_share_private_business,USA,2025,0.18,fraction of NHE,measured,CMS NHE fact sheet https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet
+health_sponsor_share_state_local,USA,2025,0.16,fraction of NHE,measured,CMS NHE fact sheet https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet
+insured_share,USA,2024,0.918,fraction of people,measured,CMS NHE fact sheet https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet
+insured_share,USA,2034,0.905,fraction of people,projection,CMS NHE fact sheet https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet
+licensed_share,USA,2024,0.216,fraction of employed,measured,BLS CPS table 51 https://www.bls.gov/cps/cpsaat51.htm (search excerpt)
+licensed_share,USA,2025,0.216,fraction of employed; no October data,measured,BLS CPS table 51 https://www.bls.gov/cps/cpsaat51.htm (search excerpt)
+licensed_share,USA,1955,0.05,fraction of workforce; roughly the 1950s,estimate,Cato brief 161 https://www.cato.org/sites/cato.org/files/pubs/pdf/rb_161_edit.pdf (search excerpt)
+k12_revenue_share_federal,USA,2024,0.116,fraction of school revenue; fiscal year,measured,https://www.census.gov/newsroom/press-releases/2026/school-system-finances.html (search excerpt)
+k12_revenue_share_state,USA,2024,0.452,fraction of school revenue; fiscal year,measured,https://www.census.gov/newsroom/press-releases/2026/school-system-finances.html (search excerpt)
+k12_revenue_share_local,USA,2024,0.432,fraction of school revenue; fiscal year,measured,https://www.census.gov/newsroom/press-releases/2026/school-system-finances.html (search excerpt)
+k12_revenue_share_federal,USA,2022,0.136,fraction of school revenue; fiscal year,measured,https://census.gov/newsroom/press-releases/2024/public-school-spending-per-pupil.html (search excerpt)
+k12_revenue_share_state,USA,2022,0.437,fraction of school revenue; fiscal year,measured,https://census.gov/newsroom/press-releases/2024/public-school-spending-per-pupil.html (search excerpt)
+k12_revenue_share_local,USA,2022,0.427,fraction of school revenue; fiscal year,measured,https://census.gov/newsroom/press-releases/2024/public-school-spending-per-pupil.html (search excerpt)
+k12_spending_per_pupil,USA,2023,16526,USD; fiscal year,measured,https://www.census.gov/newsroom/press-releases/2026/school-system-finances.html (search excerpt)
+k12_spending_per_pupil,USA,2024,17619,USD; fiscal year,measured,https://www.census.gov/newsroom/press-releases/2026/school-system-finances.html (search excerpt)
+k12_spending_per_pupil,USA,2022,15633,USD; fiscal year,measured,https://census.gov/library/stories/2024/04/public-school-spending.html (search excerpt)
+effect_licensing_labor_supply_low,USA,2019,-0.17,fraction change in occupation labor supply,estimate,Blair and Chung 2019 https://econpapers.repec.org/RePEc:bla:brjirl:v:57:y:2019:i:4:p:919-943 (search excerpt)
+effect_licensing_labor_supply_high,USA,2019,-0.27,fraction change in occupation labor supply,estimate,Blair and Chung 2019 https://econpapers.repec.org/RePEc:bla:brjirl:v:57:y:2019:i:4:p:919-943 (search excerpt)
+effect_licensing_wage,USA,2020,0.15,fraction change in occupation wage,estimate,Kleiner and Soltas https://www.minneapolisfed.org/article/2020/the-negative-value-of-a-job-license (search excerpt)
+effect_licensing_employment,USA,2020,-0.29,fraction change in occupation employment,estimate,Kleiner and Soltas https://www.minneapolisfed.org/article/2020/the-negative-value-of-a-job-license (search excerpt)
+effect_licensing_welfare_loss,USA,2020,0.12,fraction of occupational surplus,estimate,Kleiner and Soltas https://www.minneapolisfed.org/article/2020/the-negative-value-of-a-job-license (search excerpt)
+effect_right_to_work_union_share,USA,2022,-0.04,change in union share after 5 years,estimate,Fortin Lemieux and Lloyd https://www.nber.org/digest/202208/impacts-right-work-laws-unionization-and-wages (search excerpt)
+effect_right_to_work_wage,USA,2022,-0.01,fraction change after 5 years,estimate,Fortin Lemieux and Lloyd https://www.nber.org/digest/202208/impacts-right-work-laws-unionization-and-wages (search excerpt)
+effect_right_to_work_wage_alternative,USA,2022,-0.075,fraction; industry-difference design,estimate,Fortin Lemieux and Lloyd https://www.nber.org/digest/202208/impacts-right-work-laws-unionization-and-wages (search excerpt)
+effect_minimum_wage_affected_employment,USA,2019,0.028,fraction change in affected employment; s.e. 0.029,estimate,Cengiz et al. 2019 https://www.nber.org/papers/w25434 (search excerpt)
+effect_minimum_wage_15_employment,USA,2021,-0.009,fraction of US employment,projection,CBO 2021 https://cbo.gov/publication/57049 (search excerpt)
+effect_minimum_wage_15_poverty,USA,2021,-0.9,million people,projection,CBO 2021 https://cbo.gov/publication/57049 (search excerpt)
+effect_ca_fast_food_20_employment_low,USA-CA,2024,-0.032,fraction change; Clemens trend-adjusted,estimate,Clemens et al. https://www.nber.org/papers/w34033 (search excerpt)
+effect_ca_fast_food_20_employment_high,USA-CA,2025,0,fraction change; no reduction found,estimate,Sosinskiy and Reich https://irle.berkeley.edu/wp-content/uploads/2025/06/sosinskiy_reich_2025.pdf (search excerpt)
+effect_ca_fast_food_20_wage,USA-CA,2025,0.12,fraction change in weekly wage,estimate,Sosinskiy and Reich https://irle.berkeley.edu/wp-content/uploads/2025/06/sosinskiy_reich_2025.pdf (search excerpt)
+effect_ca_fast_food_20_price_high,USA-CA,2024,0.037,fraction change,estimate,Sosinskiy and Reich https://irle.berkeley.edu/wp-content/uploads/2025/06/sosinskiy_reich_2025.pdf (search excerpt)
+effect_ca_fast_food_20_price_low,USA-CA,2026,0.015,fraction change,estimate,Reich update https://fortune.com/2026/04/15/uc-berkeley-study-california-20-dollar-minimum-wage-food-prices-employment/ (search excerpt)
+effect_medicaid_expansion_mortality,USA,2025,-0.025,fraction change; low-income adults,estimate,Wyse and Meyer 2025 https://www.nber.org/papers/w33719 (search excerpt)
+effect_medicaid_enrollee_mortality,USA,2025,-0.21,fraction change; new enrollees,estimate,Wyse and Meyer 2025 https://www.nber.org/papers/w33719 (search excerpt)
+effect_medicaid_cost_per_life_year,USA,2025,179000,USD per life-year,estimate,Wyse and Meyer 2025 https://www.nber.org/papers/w33719 (search excerpt)
+effect_medicaid_cost_per_life,USA,2025,5400000,USD per life,estimate,Wyse and Meyer 2025 https://www.nber.org/papers/w33719 (search excerpt)
+effect_pl119_21_uninsured,USA,2034,10,million more uninsured,projection,CBO via https://ccf.georgetown.edu/2025/08/14/new-cbo-health-coverage-estimates-of-budget-reconciliation-law/
+effect_medicaid_work_rule_uninsured,USA,2034,5.3,million more uninsured; before interactions,projection,CBO via https://ccf.georgetown.edu/2025/08/14/new-cbo-health-coverage-estimates-of-budget-reconciliation-law/
+effect_snap_work_rule_participation,USA,2026,-0.07,fraction change in participation,estimate,Census CES-WP-26-46 https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-46.html (search excerpt)
+effect_single_payer_nhe_low,USA,2030,-0.7,trillion USD per year,projection,CBO https://cbo.gov/publication/56898 (search excerpt)
+effect_single_payer_nhe_high,USA,2030,0.3,trillion USD per year,projection,CBO https://cbo.gov/publication/56898 (search excerpt)
+effect_single_payer_federal_cost_low,USA,2030,1.5,trillion USD per year,projection,CBO https://cbo.gov/publication/56898 (search excerpt)
+effect_single_payer_federal_cost_high,USA,2030,3.0,trillion USD per year,projection,CBO https://cbo.gov/publication/56898 (search excerpt)
+health_admin_share_narrow,USA,2023,0.076,fraction of health spending; insurers and government only; year approximate,measured,https://www.healthsystemtracker.org/brief/what-drives-health-spending-in-the-u-s-compared-to-other-countries/ (search excerpt)
+health_admin_share_narrow,PEERS11,2023,0.038,fraction of health spending; insurers and government only; year approximate,measured,https://www.healthsystemtracker.org/brief/what-drives-health-spending-in-the-u-s-compared-to-other-countries/ (search excerpt)
+health_admin_share_broad_low,USA,2022,0.15,fraction of health spending; includes providers,estimate,https://www.healthaffairs.org/content/briefs/role-administrative-waste-excess-us-health-spending (search excerpt)
+health_admin_share_broad_high,USA,2022,0.3,fraction of health spending; includes providers,estimate,https://www.healthaffairs.org/content/briefs/role-administrative-waste-excess-us-health-spending (search excerpt)
+effect_drug_negotiation_savings,USA,2027,12,billion USD; at 2024 volumes,estimate,CMS via https://www.kff.org/medicare/key-facts-about-medicare-drug-price-negotiation/ (search excerpt)
+effect_drug_negotiation_net_price,USA,2027,-0.44,fraction change in net spending on 15 drugs,estimate,CMS via https://www.kff.org/medicare/key-facts-about-medicare-drug-price-negotiation/ (search excerpt)
+effect_drug_negotiation_new_drugs,USA,2023,-0.01,fraction fewer new drugs over 30 years,projection,CBO https://www.cbo.gov/system/files/2023-12/59792-Letter.pdf (search excerpt)
+effect_childcare_ratio_plus_one_infant_low,USA,2015,-0.09,fraction change in price; year approximate,estimate,Mercatus https://www.mercatus.org/publications/regulation/regulation-and-cost-child-care (search excerpt)
+effect_childcare_ratio_plus_one_infant_high,USA,2015,-0.2,fraction change in price; year approximate,estimate,Mercatus https://www.mercatus.org/publications/regulation/regulation-and-cost-child-care (search excerpt)
+effect_childcare_price_elasticity_maternal_work,CAN-QC,2005,-0.236,elasticity; sign set for price; source states size,estimate,Baker Gruber and Milligan https://www.nber.org/papers/w11832 (search excerpt)
+effect_universal_childcare_maternal_employment,CAN-QC,2026,0.05,change in employment share; children 0 to 4,estimate,https://www.nber.org/digest/202610/subsidized-childcare-and-mothers-labor-outcomes-quebec (search excerpt)
+effect_school_spending_1000_test_scores,USA,2021,0.0352,standard deviations per 1000 USD per pupil for 4 years,estimate,Jackson and Mackevicius https://nber.org/papers/w28517 (search excerpt)
+effect_school_spending_1000_graduation,USA,2021,0.0192,change in graduation share per 1000 USD per pupil for 4 years,estimate,Jackson and Mackevicius https://nber.org/papers/w28517 (search excerpt)
+student_loan_flow_serious_delinquency,USA,2025,0.1426,annualized share of balance; Q3,measured,New York Fed https://www.newyorkfed.org/newsevents/news/research/2026/20261110 (search excerpt)
+student_loan_flow_serious_delinquency,USA,2026,0.0772,annualized share of balance; Q3,measured,New York Fed https://www.newyorkfed.org/newsevents/news/research/2026/20261110 (search excerpt)
+student_debt,USA,2026,1.656,trillion USD; Q3,measured,New York Fed via https://thecollegeinvestor.com/91905/student-loan-delinquency-hits-10-9-in-new-york-fed-q3-2026/ (search excerpt)
+regulation_cost_claim_cei,USA,2025,2.153,trillion USD per year; disputed,estimate,https://cei.org/10KC (search excerpt)
+regulation_cost_claim_nam,USA,2022,3.079,trillion 2023 USD per year; disputed,estimate,https://nam.org/wp-content/uploads/2023/11/NAM-3731-Crains-Study-R3-V2-FIN.pdf (search excerpt)
+bank_compliance_cost_share_under_100m,USA,2017,0.089,fraction of noninterest expense; publication year,measured,https://fraser.stlouisfed.org/files/docs/publications/frbdal_el/frbdal_el_201703.pdf (search excerpt)
+bank_compliance_cost_share_large_community,USA,2017,0.029,fraction of noninterest expense; publication year,measured,https://fraser.stlouisfed.org/files/docs/publications/frbdal_el/frbdal_el_201703.pdf (search excerpt)
+effect_gsib_surcharge_rule_cet1,USA,2028,-0.039,fraction change in CET1 requirement,projection,https://www.stblaw.com/the-basel-iii-endgame-arrives-banking-agencies-finalize-basel-iii-capital-overhaul/
+state_business_incentives,USA,2014,20,billion USD; at least,estimate,Slattery https://www.nber.org/papers/w26603 (search excerpt)
+regional_price_parity,USA-TX,2024,0.97057,US average = 1,measured,BEA via https://fred.stlouisfed.org/series/TXRPPALL (search excerpt)
+median_household_income,USA-TX,2024,84911,USD,measured,ACS via https://officeconsumer.com/texas-vs-california-cost-of-living/ (search excerpt)
+median_household_income_price_adjusted,USA-TX,2024,87486,USD at US average prices,estimate,Computed from the two series above
+regional_price_parity,USA-CA,2024,1.107,US average = 1,measured,BEA via https://fred.stlouisfed.org/series/TXRPPALL (search excerpt)
+median_household_income,USA-CA,2024,106669,USD,measured,ACS via https://officeconsumer.com/texas-vs-california-cost-of-living/ (search excerpt)
+median_household_income_price_adjusted,USA-CA,2024,96359,USD at US average prices,estimate,Computed from the two series above
+net_domestic_migration,USA-FL,2022,310892,people; year to July,estimate,Census https://census.gov/library/stories/2026/01/pop-estimates-state-change.html (search excerpt)
+net_domestic_migration,USA-FL,2023,183646,people; year to July,estimate,Census https://census.gov/library/stories/2026/01/pop-estimates-state-change.html (search excerpt)
+net_domestic_migration,USA-FL,2025,22517,people; year to July,estimate,Census https://census.gov/library/stories/2026/01/pop-estimates-state-change.html (search excerpt)
+net_domestic_migration,USA-CA,2025,-230000,people; year to July; rounded,estimate,Census https://census.gov/library/stories/2026/01/pop-estimates-state-change.html (search excerpt)
+state_minimum_wage,USA-DC,2026,17.95,USD per hour,measured,https://ballotpedia.org/Minimum_wage_increases_in_2026 (search excerpt)
+state_minimum_wage,USA-WA,2026,17.13,USD per hour,measured,https://ballotpedia.org/Minimum_wage_increases_in_2026 (search excerpt)
+state_minimum_wage,USA-CT,2026,16.94,USD per hour,measured,https://ballotpedia.org/Minimum_wage_increases_in_2026 (search excerpt)
+state_minimum_wage,USA-CA,2026,16.9,USD per hour,measured,https://ballotpedia.org/Minimum_wage_increases_in_2026 (search excerpt)
+health_spending_to_gdp,USA,1960,0.05,fraction of GDP (NHE definition),measured,CDC Health United States from CMS https://www.cdc.gov/nchs/data/hus/2020-2021/HExpGDP.pdf
+health_admin_and_insurance_cost_share,USA,1960,0.039,fraction of NHE; government administration and net cost of private insurance,measured,CDC Health United States from CMS https://www.cdc.gov/nchs/data/hus/2020-2021/HExpGDP.pdf
+health_spending_to_gdp,USA,1970,0.069,fraction of GDP (NHE definition),measured,CDC Health United States from CMS https://www.cdc.gov/nchs/data/hus/2020-2021/HExpGDP.pdf
+health_admin_and_insurance_cost_share,USA,1970,0.035,fraction of NHE; government administration and net cost of private insurance,measured,CDC Health United States from CMS https://www.cdc.gov/nchs/data/hus/2020-2021/HExpGDP.pdf
+health_spending_to_gdp,USA,1980,0.089,fraction of GDP (NHE definition),measured,CDC Health United States from CMS https://www.cdc.gov/nchs/data/hus/2020-2021/HExpGDP.pdf
+health_admin_and_insurance_cost_share,USA,1980,0.047,fraction of NHE; government administration and net cost of private insurance,measured,CDC Health United States from CMS https://www.cdc.gov/nchs/data/hus/2020-2021/HExpGDP.pdf
+health_spending_to_gdp,USA,1990,0.121,fraction of GDP (NHE definition),measured,CDC Health United States from CMS https://www.cdc.gov/nchs/data/hus/2020-2021/HExpGDP.pdf
+health_admin_and_insurance_cost_share,USA,1990,0.053,fraction of NHE; government administration and net cost of private insurance,measured,CDC Health United States from CMS https://www.cdc.gov/nchs/data/hus/2020-2021/HExpGDP.pdf
+health_spending_to_gdp,USA,2000,0.133,fraction of GDP (NHE definition),measured,CDC Health United States from CMS https://www.cdc.gov/nchs/data/hus/2020-2021/HExpGDP.pdf
+health_admin_and_insurance_cost_share,USA,2000,0.059,fraction of NHE; government administration and net cost of private insurance,measured,CDC Health United States from CMS https://www.cdc.gov/nchs/data/hus/2020-2021/HExpGDP.pdf
+health_spending_to_gdp,USA,2005,0.156,fraction of GDP (NHE definition),measured,CDC Health United States from CMS https://www.cdc.gov/nchs/data/hus/2020-2021/HExpGDP.pdf
+health_admin_and_insurance_cost_share,USA,2005,0.073,fraction of NHE; government administration and net cost of private insurance,measured,CDC Health United States from CMS https://www.cdc.gov/nchs/data/hus/2020-2021/HExpGDP.pdf
+health_spending_to_gdp,USA,2009,0.173,fraction of GDP (NHE definition),measured,CDC Health United States from CMS https://www.cdc.gov/nchs/data/hus/2020-2021/HExpGDP.pdf
+health_admin_and_insurance_cost_share,USA,2009,0.066,fraction of NHE; government administration and net cost of private insurance,measured,CDC Health United States from CMS https://www.cdc.gov/nchs/data/hus/2020-2021/HExpGDP.pdf
+health_spending_to_gdp,USA,2015,0.174,fraction of GDP (NHE definition),measured,CDC Health United States from CMS https://www.cdc.gov/nchs/data/hus/2020-2021/HExpGDP.pdf
+health_admin_and_insurance_cost_share,USA,2015,0.076,fraction of NHE; government administration and net cost of private insurance,measured,CDC Health United States from CMS https://www.cdc.gov/nchs/data/hus/2020-2021/HExpGDP.pdf
+health_spending_to_gdp,USA,2018,0.176,fraction of GDP (NHE definition),measured,CDC Health United States from CMS https://www.cdc.gov/nchs/data/hus/2020-2021/HExpGDP.pdf
+health_admin_and_insurance_cost_share,USA,2018,0.082,fraction of NHE; government administration and net cost of private insurance,measured,CDC Health United States from CMS https://www.cdc.gov/nchs/data/hus/2020-2021/HExpGDP.pdf
+health_spending_to_gdp,USA,2019,0.177,fraction of GDP (NHE definition),measured,CDC Health United States from CMS https://www.cdc.gov/nchs/data/hus/2020-2021/HExpGDP.pdf
+health_admin_and_insurance_cost_share,USA,2019,0.076,fraction of NHE; government administration and net cost of private insurance,measured,CDC Health United States from CMS https://www.cdc.gov/nchs/data/hus/2020-2021/HExpGDP.pdf
+licensed_share,USA,2018,0.218,fraction of employed,measured,BLS MLR 2019 https://www.bls.gov/opub/mlr/2019/article/professional-certifications-and-occupational-licenses.htm
+credential_raw_wage_gap,USA,2018,0.352,fraction; certified or licensed over neither; no controls,measured,BLS MLR 2019 https://www.bls.gov/opub/mlr/2019/article/professional-certifications-and-occupational-licenses.htm
+effect_noncompete_enforceability_wage_low,USA,2021,-0.03,fraction; 10th to 90th percentile of enforceability; review year approximate,estimate,Lavetti review https://wol.iza.org/articles/noncompete-agreements-in-employment-contracts/long
+effect_noncompete_enforceability_wage_high,USA,2021,-0.04,fraction; 10th to 90th percentile of enforceability; review year approximate,estimate,Lavetti review https://wol.iza.org/articles/noncompete-agreements-in-employment-contracts/long
+effect_noncompete_ban_wage_low,USA-OR,2008,0.022,fraction change; low-wage workers,estimate,Lavetti review https://wol.iza.org/articles/noncompete-agreements-in-employment-contracts/long
+effect_noncompete_ban_wage_high,USA-OR,2008,0.031,fraction change; low-wage workers,estimate,Lavetti review https://wol.iza.org/articles/noncompete-agreements-in-employment-contracts/long
+effect_noncompete_ban_job_moves_low,USA-OR,2008,0.12,fraction change; low-wage workers,estimate,Lavetti review https://wol.iza.org/articles/noncompete-agreements-in-employment-contracts/long
+effect_noncompete_ban_job_moves_high,USA-OR,2008,0.18,fraction change; low-wage workers,estimate,Lavetti review https://wol.iza.org/articles/noncompete-agreements-in-employment-contracts/long
+state_local_tax_share_bottom_20,USA-TX,2023,0.128,fraction of family income; 2024 law at 2023 incomes,estimate,ITEP Who Pays 7th edition https://itep.org/whopays/texas-who-pays-7th-edition/
+state_local_tax_share_second_20,USA-TX,2023,0.112,fraction of family income; 2024 law at 2023 incomes,estimate,ITEP Who Pays 7th edition https://itep.org/whopays/texas-who-pays-7th-edition/
+state_local_tax_share_middle_20,USA-TX,2023,0.099,fraction of family income; 2024 law at 2023 incomes,estimate,ITEP Who Pays 7th edition https://itep.org/whopays/texas-who-pays-7th-edition/
+state_local_tax_share_fourth_20,USA-TX,2023,0.088,fraction of family income; 2024 law at 2023 incomes,estimate,ITEP Who Pays 7th edition https://itep.org/whopays/texas-who-pays-7th-edition/
+state_local_tax_share_next_15,USA-TX,2023,0.072,fraction of family income; 2024 law at 2023 incomes,estimate,ITEP Who Pays 7th edition https://itep.org/whopays/texas-who-pays-7th-edition/
+state_local_tax_share_next_4,USA-TX,2023,0.062,fraction of family income; 2024 law at 2023 incomes,estimate,ITEP Who Pays 7th edition https://itep.org/whopays/texas-who-pays-7th-edition/
+state_local_tax_share_top_1,USA-TX,2023,0.046,fraction of family income; 2024 law at 2023 incomes,estimate,ITEP Who Pays 7th edition https://itep.org/whopays/texas-who-pays-7th-edition/
+state_local_tax_share_bottom_20,USA-CA,2023,0.117,fraction of family income; 2024 law at 2023 incomes,estimate,ITEP Who Pays 7th edition https://itep.org/whopays/california-who-pays-7th-edition/
+state_local_tax_share_second_20,USA-CA,2023,0.103,fraction of family income; 2024 law at 2023 incomes,estimate,ITEP Who Pays 7th edition https://itep.org/whopays/california-who-pays-7th-edition/
+state_local_tax_share_middle_20,USA-CA,2023,0.104,fraction of family income; 2024 law at 2023 incomes,estimate,ITEP Who Pays 7th edition https://itep.org/whopays/california-who-pays-7th-edition/
+state_local_tax_share_fourth_20,USA-CA,2023,0.11,fraction of family income; 2024 law at 2023 incomes,estimate,ITEP Who Pays 7th edition https://itep.org/whopays/california-who-pays-7th-edition/
+state_local_tax_share_next_15,USA-CA,2023,0.108,fraction of family income; 2024 law at 2023 incomes,estimate,ITEP Who Pays 7th edition https://itep.org/whopays/california-who-pays-7th-edition/
+state_local_tax_share_next_4,USA-CA,2023,0.104,fraction of family income; 2024 law at 2023 incomes,estimate,ITEP Who Pays 7th edition https://itep.org/whopays/california-who-pays-7th-edition/
+state_local_tax_share_top_1,USA-CA,2023,0.12,fraction of family income; 2024 law at 2023 incomes,estimate,ITEP Who Pays 7th edition https://itep.org/whopays/california-who-pays-7th-edition/
+tort_cost_to_gdp,USA,2022,0.021,fraction of GDP; industry-funded,estimate,US Chamber ILR and Brattle https://www.uschamber.com/assets/documents/ilr/2024_ILR_USTorts-CostStudy-FINAL.pdf (search excerpt)
+tort_cost_to_gdp,USA,2025,0.0212,fraction of GDP; industry-funded,estimate,US Chamber ILR and Brattle https://www.uschamber.com/lawsuits/new-report-tort-lawsuit-costs-hit-more-than-4-900-per-american-household (search excerpt)
+effect_unemployment_insurance_replacement_rate_duration_low,USA,2024,0.29,elasticity of time unemployed,estimate,Meta-analysis of 57 studies; versions differ https://bfi.uchicago.edu/working-papers/disemployment-effects-of-unemployment-insurance-a-meta-analysis/ (search excerpt)
+effect_unemployment_insurance_replacement_rate_duration_high,USA,2024,0.34,elasticity of time unemployed,estimate,Meta-analysis of 57 studies; versions differ https://bfi.uchicago.edu/working-papers/disemployment-effects-of-unemployment-insurance-a-meta-analysis/ (search excerpt)
+effect_unemployment_insurance_weeks_duration_low,USA,2024,0.14,elasticity of time unemployed,estimate,Meta-analysis of 57 studies; versions differ https://bfi.uchicago.edu/working-papers/disemployment-effects-of-unemployment-insurance-a-meta-analysis/ (search excerpt)
+effect_unemployment_insurance_weeks_duration_high,USA,2024,0.23,elasticity of time unemployed,estimate,Meta-analysis of 57 studies; versions differ https://bfi.uchicago.edu/working-papers/disemployment-effects-of-unemployment-insurance-a-meta-analysis/ (search excerpt)
+supplemental_poverty_rate,USA-CA,2024,0.178,fraction of people; average 2023 to 2025,measured,Census via https://www.axios.com/2026/10/18/american-poverty-map-states-california-louisiana (search excerpt)
+supplemental_poverty_rate,USA,2024,0.13,fraction of people; average 2023 to 2025,measured,Census https://www.census.gov/library/stories/2026/09/comparing-opm-spm.html (search excerpt)
