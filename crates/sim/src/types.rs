@@ -132,6 +132,35 @@ pub struct Bank {
     pub loans: f64,
 }
 
+/// The ten largest values seen.
+#[derive(Clone, Copy, Debug, Default, Serialize, Deserialize)]
+pub struct Top([f64; 10]);
+
+impl Top {
+    pub fn add(&mut self, x: f64) {
+        if x > self.0[9] {
+            let at = self.0.iter().position(|t| x > *t).unwrap_or(9);
+            self.0[at..].rotate_right(1);
+            self.0[at] = x;
+        }
+    }
+    pub fn sum(&self) -> f64 {
+        self.0.iter().sum()
+    }
+}
+
+/// Totals over all firms, updated once per step so that nobody has to visit them again.
+#[derive(Clone, Copy, Debug, Default, Serialize, Deserialize)]
+pub struct Tally {
+    /// Yearly output by sector.
+    pub output: [f64; NG],
+    pub cash: f64,
+    pub loans: f64,
+    pub capital: f64,
+    /// Value of the output of the largest firms.
+    pub top: Top,
+}
+
 #[derive(Clone, Debug, Serialize, Deserialize)]
 pub struct Nation {
     pub id: u8,
@@ -162,6 +191,7 @@ pub struct Nation {
     pub exchange: f64,
 
     pub firms: Vec<Firm>,
+    pub tally: Tally,
     pub banks: Vec<Bank>,
     pub panic: f64,
     /// Confidence of households and firms. 1 is normal.
@@ -333,23 +363,40 @@ impl Nation {
     pub fn debt(&self) -> f64 {
         self.debt_public + self.debt_central + self.banks.iter().map(|b| b.bonds).sum::<f64>()
     }
+    /// Counts the firms again after they changed hands.
+    pub fn recount(&mut self) {
+        let mut t = Tally::default();
+        for f in &self.firms {
+            t.output[f.sector as usize] += f.output;
+            t.cash += f.cash;
+            t.loans += f.loan;
+            t.capital += f.capital;
+            t.top.add(f.output * self.price[f.sector as usize]);
+        }
+        self.tally = t;
+    }
     /// Money held by everyone except banks.
     pub fn money(&self, regions: &[Region]) -> f64 {
+        self.money_with(regions, self.firms.iter().map(|f| f.cash).sum::<f64>())
+    }
+    /// The same when the cash of all firms is known already.
+    pub fn money_with(&self, regions: &[Region], firms: f64) -> f64 {
         let pops: f64 = regions
             .iter()
             .filter(|r| r.owner == self.id)
             .flat_map(|r| r.pop.iter())
             .map(|p| p.money)
             .sum();
-        pops + self.firms.iter().map(|f| f.cash).sum::<f64>()
-            + self.pool
-            + self.importer_cash
-            + self.treasury
+        pops + firms + self.pool + self.importer_cash + self.treasury
     }
     /// Money that should exist given base money and bank balance sheets.
     pub fn money_issued(&self) -> f64 {
+        self.money_issued_with(self.firms.iter().map(|f| f.loan).sum::<f64>())
+    }
+    /// The same when the loans of all firms are known already.
+    pub fn money_issued_with(&self, loans: f64) -> f64 {
         self.base_money
-            + self.firms.iter().map(|f| f.loan).sum::<f64>()
+            + loans
             + self.home_debt.iter().sum::<f64>()
             + self.banks.iter().map(|b| b.bonds - b.equity).sum::<f64>()
     }
@@ -575,6 +622,9 @@ pub struct World {
     /// Trades agreed this step: from, to, good, quantity.
     #[serde(skip)]
     pub scratch: Vec<(u8, u8, u8, f64)>,
+    /// Empty lists reused every step.
+    #[serde(skip)]
+    pub groups: Vec<Vec<Region>>,
 }
 
 /// Step inputs shared by all nations.
@@ -586,6 +636,8 @@ pub struct Ctx {
     pub future: crate::future::FutureParams,
     pub frontier: crate::future::Frontier,
     pub frozen: bool,
+    /// How large a simulated firm is next to a real one. With fewer firms each stands for several.
+    pub firm_size: f64,
     /// Firms each nation may have.
     pub quota: [usize; MAXN],
 }

@@ -15,8 +15,10 @@ use crate::types::good::*;
 use crate::types::*;
 use rayon::prelude::*;
 use serde::{Deserialize, Serialize};
+use std::collections::HashMap;
+use std::sync::{Arc, Mutex, OnceLock};
 
-#[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, Deserialize)]
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Hash, Serialize, Deserialize)]
 pub enum Start {
     StoneAge,
     Industrial,
@@ -49,7 +51,7 @@ impl Start {
     }
 }
 
-#[derive(Clone, Copy, Debug, Serialize, Deserialize)]
+#[derive(Clone, Copy, Debug, PartialEq, Serialize, Deserialize)]
 pub struct Config {
     pub seed: u64,
     pub width: usize,
@@ -111,8 +113,44 @@ fn word(rng: &mut Rng, parts: usize) -> String {
     s[..1].to_uppercase() + &s[1..]
 }
 
+/// What decides how a developed world settles. Assumptions about the future do not.
+type Past = (u64, [usize; 4], Start, Option<History>);
+type Slot = Arc<OnceLock<World>>;
+
+/// Settled worlds kept in memory. One takes about a megabyte.
+const KEPT: usize = 400;
+
+/// The slot for a past, filled by whoever asks first.
+fn settled(key: Past) -> Slot {
+    static WORLDS: Mutex<Option<HashMap<Past, Slot>>> = Mutex::new(None);
+    let mut all = WORLDS.lock().unwrap_or_else(|e| e.into_inner());
+    let all = all.get_or_insert_with(HashMap::new);
+    if all.len() >= KEPT && !all.contains_key(&key) {
+        all.clear();
+    }
+    all.entry(key).or_default().clone()
+}
+
 impl World {
+    /// Builds a world. Developed starts need decades of settling, which is done once per seed and
+    /// shared by every scenario for AI and the future.
     pub fn new(cfg: &Config) -> World {
+        if cfg.start == Start::StoneAge {
+            return Self::build(cfg);
+        }
+        let sizes = [cfg.width, cfg.height, cfg.nations, cfg.max_firms];
+        let slot = settled((cfg.seed, sizes, cfg.start, cfg.history));
+        let past = Config {
+            ai: AiParams::default(),
+            future: FutureParams::default(),
+            ..*cfg
+        };
+        let mut w = slot.get_or_init(|| Self::build(&past)).clone();
+        (w.ai, w.future) = (cfg.ai, cfg.future);
+        w
+    }
+
+    fn build(cfg: &Config) -> World {
         let mut rng = Rng::new(cfg.seed);
         let gen = map::generate(cfg.width, cfg.height, cfg.seed, &mut rng);
         let hexes = gen.hexes;
@@ -212,6 +250,7 @@ impl World {
             frontier: Frontier::default(),
             events: Vec::new(),
             scratch: Vec::new(),
+            groups: Vec::new(),
         };
         w.place_nations(cfg);
         w
@@ -241,6 +280,7 @@ impl World {
             usual_growth: 0.02,
             exchange: 1.0,
             firms: Vec::new(),
+            tally: Tally::default(),
             banks: Vec::new(),
             panic: 0.0,
             mood: 1.0,
@@ -679,21 +719,33 @@ impl World {
             future: self.future,
             frontier: self.frontier,
             frozen: self.frozen,
+            firm_size: match self.history {
+                Some(_) => self.max_firms as f64 / 3000.0,
+                None => self.max_firms as f64 / 10_000.0,
+            },
             quota: self.quotas(),
         };
         let count = self.regions.len();
-        let mut groups: Vec<Vec<Region>> = (0..self.nations.len()).map(|_| Vec::new()).collect();
-        let mut empty = Vec::new();
-        for r in std::mem::take(&mut self.regions) {
-            match r.owner {
-                NONE => empty.push(r),
-                o => groups[o as usize].push(r),
-            }
+        // Regions move into one list per nation and back, with unowned land in the last list. The
+        // lists are kept between steps to save allocations.
+        let mut lists = std::mem::take(&mut self.groups);
+        lists.resize_with(self.nations.len() + 1, Vec::new);
+        let last = self.nations.len();
+        let order: Vec<usize> = self
+            .regions
+            .iter()
+            .map(|r| (r.owner as usize).min(last))
+            .collect();
+        for r in self.regions.drain(..) {
+            lists[(r.owner as usize).min(last)].push(r);
         }
-        let wide = self.nations.iter().map(|n| n.firms.len()).sum::<usize>() > PARALLEL_FIRMS;
+        let groups = &mut lists[..last];
+        // A batch of worlds already keeps every core busy.
+        let wide = rayon::current_thread_index().is_none()
+            && self.nations.iter().map(|n| n.firms.len()).sum::<usize>() > PARALLEL_FIRMS;
 
         let run = |(n, regs): (&mut Nation, &mut Vec<Region>)| n.produce(regs, &cx, count);
-        let works: Vec<Work> = if wide {
+        let mut works: Vec<Work> = if wide {
             self.nations
                 .par_iter_mut()
                 .zip(groups.par_iter_mut())
@@ -707,7 +759,7 @@ impl World {
                 .collect()
         };
 
-        self.trade_goods(&groups, dt);
+        self.trade_goods(groups, &mut works, dt);
 
         let (cultures, wars, warming) = (&self.cultures, &self.wars, self.warming);
         let launch_cost = self.frontier.launch_cost;
@@ -749,14 +801,13 @@ impl World {
         }
 
         if !self.frozen && self.history.is_none() {
-            self.research(&groups, dt);
+            self.research(groups, dt);
         }
-        let mut all: Vec<Option<Region>> = (0..count).map(|_| None).collect();
-        for r in groups.into_iter().flatten().chain(empty) {
-            let id = r.id as usize;
-            all[id] = Some(r);
-        }
-        self.regions = all.into_iter().flatten().collect();
+        let mut parts: Vec<_> = lists.iter_mut().map(|g| g.drain(..)).collect();
+        self.regions
+            .extend(order.iter().filter_map(|&at| parts[at].next()));
+        drop(parts);
+        self.groups = lists;
 
         for i in 0..self.nations.len() {
             for (kind, text) in std::mem::take(&mut self.nations[i].log) {

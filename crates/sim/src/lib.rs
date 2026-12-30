@@ -11,6 +11,7 @@ pub mod america;
 pub mod credit;
 pub mod economy;
 pub mod experiments;
+pub mod fast;
 pub mod future;
 pub mod history;
 pub mod local;

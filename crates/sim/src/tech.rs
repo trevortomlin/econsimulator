@@ -107,18 +107,30 @@ pub fn up_to_era(era: u8) -> u64 {
         .fold(0, |b, &t| b | 1 << t as usize)
 }
 
+/// The techs of each era as bits. Eras are looked up many times per step.
+const BY_ERA: [u64; ERAS.len()] = {
+    let mut v = [0; ERAS.len()];
+    let mut i = 0;
+    while i < TECHS.len() {
+        v[TECHS[i].era as usize] |= 1 << i;
+        i += 1;
+    }
+    v
+};
+
 /// The latest era in which at least a third of the techs are known.
 pub fn era_of(bits: u64) -> u8 {
-    (0..ERAS.len() as u8)
+    (0..ERAS.len())
         .rev()
         .find(|&e| {
-            let of = ALL.iter().filter(|&&t| TECHS[t as usize].era == e);
-            let (mut k, mut n) = (0, 0);
-            for &t in of {
-                n += 1;
-                k += has(bits, t) as usize;
-            }
-            k * 3 >= n && k > 0
+            let known = (bits & BY_ERA[e]).count_ones();
+            known * 3 >= BY_ERA[e].count_ones() && known > 0
         })
-        .unwrap_or(0)
+        .unwrap_or(0) as u8
+}
+
+/// Share of the techs from early modern to modern times that are known.
+pub fn modern_share(bits: u64) -> f64 {
+    const MODERN: u64 = BY_ERA[3] | BY_ERA[4] | BY_ERA[5];
+    (bits & MODERN).count_ones() as f64 / MODERN.count_ones() as f64
 }

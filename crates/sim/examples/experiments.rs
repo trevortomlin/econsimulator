@@ -10,29 +10,14 @@ use econ_sim::policy::P;
 use econ_sim::stats::S;
 use econ_sim::timeline::Branch;
 use econ_sim::{Choice, Config, Start, Timeline};
-use std::sync::atomic::{AtomicUsize, Ordering};
-use std::sync::Mutex;
+use rayon::prelude::*;
 
 /// Name, assumptions and policies of a future.
 type Case = (&'static str, FutureParams, Vec<(P, f64)>);
 
-/// Runs jobs on a few threads and returns results in order.
-fn pool<T: Send, J: Sync>(jobs: &[J], work: impl Fn(&J) -> T + Sync) -> Vec<T> {
-    let next = AtomicUsize::new(0);
-    let done: Mutex<Vec<(usize, T)>> = Mutex::new(Vec::new());
-    std::thread::scope(|sc| {
-        for _ in 0..6 {
-            sc.spawn(|| loop {
-                let i = next.fetch_add(1, Ordering::Relaxed);
-                let Some(j) = jobs.get(i) else { break };
-                let x = work(j);
-                done.lock().unwrap().push((i, x));
-            });
-        }
-    });
-    let mut v = done.into_inner().unwrap();
-    v.sort_by_key(|x| x.0);
-    v.into_iter().map(|x| x.1).collect()
+/// Runs jobs on all cores and returns results in order.
+fn pool<T: Send, J: Sync>(jobs: &[J], work: impl Fn(&J) -> T + Sync + Send) -> Vec<T> {
+    jobs.par_iter().with_max_len(1).map(work).collect()
 }
 
 fn series(b: &Branch, who: Option<usize>, s: S, from: f64, to: f64) -> Vec<f64> {

@@ -3,6 +3,7 @@
 //! `replay csv [SEEDS]` prints every yearly value of every period for several worlds instead.
 use econ_sim::history::{History, Score};
 use econ_sim::{Config, Timeline};
+use rayon::prelude::*;
 
 fn run(h: History, seed: u64) -> (Vec<Score>, f64) {
     let mut t = Timeline::new(Config {
@@ -32,17 +33,15 @@ fn text(h: History, years: bool) -> String {
     out
 }
 
-fn csv(h: History, seeds: u64) -> String {
+fn csv(h: History, seed: u64) -> String {
     let mut out = String::new();
-    for seed in 1..=seeds {
-        for s in run(h, seed).0 {
-            for (y, real, sim) in &s.points {
-                out += &format!(
-                    "{},{seed},{},{y:.0},{real:.5},{sim:.5}\n",
-                    h.key(),
-                    s.series
-                );
-            }
+    for s in run(h, seed).0 {
+        for (y, real, sim) in &s.points {
+            out += &format!(
+                "{},{seed},{},{y:.0},{real:.5},{sim:.5}\n",
+                h.key(),
+                s.series
+            );
         }
     }
     out
@@ -61,13 +60,15 @@ fn main() {
     if table {
         println!("period,seed,series,year,real,simulated");
     }
-    std::thread::scope(|sc| {
-        let runs: Vec<_> = list
-            .into_iter()
-            .map(|h| sc.spawn(move || if table { csv(h, seeds) } else { text(h, years) }))
+    let out: Vec<String> = if table {
+        let jobs: Vec<(History, u64)> = list
+            .iter()
+            .flat_map(|&h| (1..=seeds).map(move |k| (h, k)))
             .collect();
-        for r in runs {
-            print!("{}", r.join().unwrap());
-        }
-    });
+        let each = jobs.par_iter().with_max_len(1);
+        each.map(|&(h, k)| csv(h, k)).collect()
+    } else {
+        list.par_iter().map(|&h| text(h, years)).collect()
+    };
+    print!("{}", out.concat());
 }

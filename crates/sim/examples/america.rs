@@ -14,10 +14,9 @@ use econ_sim::local::{Local, NA};
 use econ_sim::policy::P;
 use econ_sim::rng::Rng;
 use econ_sim::stats::{ALL, S};
-use econ_sim::{AiParams, Config, Timeline};
+use econ_sim::{AiParams, Config, Timeline, World};
+use rayon::prelude::*;
 use std::fmt::Write as _;
-use std::sync::atomic::{AtomicUsize, Ordering};
-use std::sync::Mutex;
 
 const END: f64 = 2060.0;
 
@@ -114,26 +113,16 @@ fn states(out: &mut String, j: &Job, year: u32, l: &Local) {
 }
 
 fn pool(jobs: &[Job]) -> (String, String) {
-    let next = AtomicUsize::new(0);
-    let done = Mutex::new(Vec::new());
-    std::thread::scope(|sc| {
-        for _ in 0..6 {
-            sc.spawn(|| loop {
-                let i = next.fetch_add(1, Ordering::Relaxed);
-                let Some(j) = jobs.get(i) else { break };
-                let x = run(j);
-                done.lock().unwrap().push((i, x));
-            });
-        }
+    // Settling every seed first keeps threads from waiting for the same one.
+    let mut seeds: Vec<u64> = jobs.iter().map(|j| j.seed).collect();
+    seeds.sort_unstable();
+    seeds.dedup();
+    seeds.par_iter().for_each(|&seed| {
+        let mut cfg = Config::replay(History::Today);
+        cfg.seed = seed;
+        World::new(&cfg);
     });
-    let mut v = done.into_inner().unwrap();
-    v.sort_by_key(|x| x.0);
-    v.into_iter()
-        .fold((String::new(), String::new()), |mut all, (_, x)| {
-            all.0 += &x.0;
-            all.1 += &x.1;
-            all
-        })
+    jobs.par_iter().with_max_len(1).map(run).unzip()
 }
 
 /// One assumption at a low and a high value.

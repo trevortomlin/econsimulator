@@ -11,6 +11,7 @@ use crate::policy::{NP, P, POLICIES};
 use crate::types::good::*;
 use crate::types::*;
 use serde::{Deserialize, Serialize};
+use std::sync::LazyLock;
 use Basis::*;
 use Ch::*;
 use Pays::*;
@@ -569,6 +570,10 @@ impl Nation {
         let mut add = |i: usize, x: f64| if x > 0.0 { up[i] += x } else { down[i] += x };
         for (r, felt) in RULES.iter().zip(&mut e.felt) {
             let change = self.policy[r.p as usize] - r.neutral(local);
+            // Most rules sit at their neutral level in most nations.
+            if change == 0.0 && *felt == 0.0 {
+                continue;
+            }
             *felt += (change - *felt) * ease(1.5 / r.years, dt);
             for x in r.effects {
                 add(x.on as usize, *felt * x.by);
@@ -599,11 +604,16 @@ impl Nation {
 
     /// Yearly aid to firms by sector, as a share of GDP.
     pub fn sector_aid(&self) -> [f64; NG] {
+        static AID: LazyLock<Vec<(&Rule, usize)>> = LazyLock::new(|| {
+            let sector = |r: &'static Rule| match r.pays {
+                Sector(g) => Some((r, g)),
+                _ => None,
+            };
+            RULES.iter().filter_map(sector).collect()
+        });
         let mut a = [0.0; NG];
-        for r in RULES {
-            if let Sector(g) = r.pays {
-                a[g] += self.outlay(r);
-            }
+        for &(r, g) in AID.iter() {
+            a[g] += self.outlay(r);
         }
         a
     }

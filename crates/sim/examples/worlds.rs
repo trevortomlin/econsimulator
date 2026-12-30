@@ -9,9 +9,8 @@ use econ_sim::stats::{world, S};
 use econ_sim::tech::{has, ALL, T, TECHS};
 use econ_sim::types::{trade_ix, War, WarCause, MAXN, NG};
 use econ_sim::{Config, World};
+use rayon::prelude::*;
 use std::fmt::Write as _;
-use std::sync::atomic::{AtomicU64, Ordering};
-use std::sync::Mutex;
 
 const VARIANTS: [&str; 3] = ["normal", "closed", "peace"];
 
@@ -282,27 +281,17 @@ fn main() -> std::io::Result<()> {
     let count: u64 = a.get(1).and_then(|x| x.parse().ok()).unwrap_or(48);
     let end: f64 = a.get(2).and_then(|x| x.parse().ok()).unwrap_or(2100.0);
     std::fs::create_dir_all(&dir)?;
-    let next = AtomicU64::new(0);
-    let done: Mutex<Vec<(u64, Out)>> = Mutex::new(Vec::new());
-    let threads = std::thread::available_parallelism().map_or(4, |x| x.get());
-    std::thread::scope(|sc| {
-        for _ in 0..threads {
-            sc.spawn(|| loop {
-                let i = next.fetch_add(1, Ordering::Relaxed);
-                if i >= count * VARIANTS.len() as u64 {
-                    break;
-                }
-                let k = VARIANTS.len() as u64;
-                let out = run(1 + i / k, VARIANTS[(i % k) as usize], end);
-                done.lock().unwrap().push((i, out));
-            });
-        }
-    });
-    let mut runs = done.into_inner().unwrap();
-    runs.sort_by_key(|x| x.0);
+    let runs: Vec<Out> = (0..count as usize * VARIANTS.len())
+        .into_par_iter()
+        .with_max_len(1)
+        .map(|i| {
+            let k = VARIANTS.len();
+            run(1 + (i / k) as u64, VARIANTS[i % k], end)
+        })
+        .collect();
     let stats: Vec<String> = SAMPLED.iter().map(|s| format!("{s:?}")).collect();
     let stats = stats.join(",");
-    let join = |f: fn(&Out) -> &str| runs.iter().map(|(_, o)| f(o)).collect::<String>();
+    let join = |f: fn(&Out) -> &str| runs.iter().map(f).collect::<String>();
     let files = [
         (
             "nations.csv",

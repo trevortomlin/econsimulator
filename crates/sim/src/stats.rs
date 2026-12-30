@@ -172,7 +172,7 @@ pub fn measure(n: &Nation, regs: &[Region], warming: f64, launch_cost: f64) -> V
     set(S::HomeDebt, n.home_debt.iter().sum::<f64>() / gdp);
     set(S::HousePrice, n.house_price);
     set(S::Confidence, n.mood);
-    set(S::MoneyStock, n.money_issued() / gdp);
+    set(S::MoneyStock, n.money_issued_with(n.tally.loans) / gdp);
     set(S::Deficit, (f.spending - f.revenue) / gdp);
     set(S::PriceLevel, n.price_index);
     set(S::TradeShare, (f.exports + f.imports) / gdp);
@@ -210,21 +210,8 @@ pub fn measure(n: &Nation, regs: &[Region], warming: f64, launch_cost: f64) -> V
     );
     set(S::Soldiers, n.soldiers);
     set(S::Firms, n.firms.len() as f64);
-    let mut top = [0.0f64; 10];
-    let mut all = 1e-9;
-    for x in n
-        .firms
-        .iter()
-        .map(|x| x.output * n.price[x.sector as usize])
-    {
-        all += x;
-        if x > top[9] {
-            let at = top.iter().position(|t| x > *t).unwrap_or(9);
-            top[at..].rotate_right(1);
-            top[at] = x;
-        }
-    }
-    set(S::Concentration, top.iter().sum::<f64>() / all);
+    let made: f64 = (0..NG).map(|g| n.tally.output[g] * n.price[g]).sum();
+    set(S::Concentration, n.tally.top.sum() / (made + 1e-9));
     set(S::CleanShare, n.clean);
     set(S::LaunchCost, launch_cost);
     let wired = |c: usize| sum(&|r| r.pop[c].n) * n.implants[c];
@@ -284,27 +271,32 @@ pub fn measure(n: &Nation, regs: &[Region], warming: f64, launch_cost: f64) -> V
 
 /// Gini over all groups, with log-normal spread inside each group.
 fn gini(regs: &[Region], wide: f64) -> f64 {
-    let mut g: Vec<(f64, f64)> = Vec::with_capacity(regs.len() * NC * 3);
+    // Pay within a trade spreads out as work gets more varied and unions fade. Three points stand in
+    // for the distribution within the group.
+    let points = |s: f64| {
+        [(-1.22f64, 0.3), (0.0, 0.4), (1.22, 0.3)].map(|(k, w)| ((k * s - s * s * 0.5).exp(), w))
+    };
+    let (workers, owners) = (points(0.38 + 0.32 * wide), points(0.75 + 0.35 * wide));
+    // People go into narrow income brackets, each 5% above the last. That is much faster than
+    // sorting, and the spread within a bracket hardly counts.
+    const BRACKETS: usize = 400;
+    let mut heads = [0.0f64; BRACKETS];
+    let mut earned = [0.0f64; BRACKETS];
     for r in regs {
         for (c, p) in r.pop.iter().enumerate() {
-            // Pay within a trade spreads out as work gets more varied and unions fade.
-            let s: f64 = if c == 4 {
-                0.75 + 0.35 * wide
-            } else {
-                0.38 + 0.32 * wide
-            };
-            // Three points stand in for the distribution within the group.
-            for (k, w) in [(-1.22f64, 0.3), (0.0, 0.4), (1.22, 0.3)] {
-                g.push((p.living.max(0.02) * (k * s - s * s * 0.5).exp(), p.n * w));
+            for (x, w) in if c == 4 { owners } else { workers } {
+                let (y, n) = (p.living.max(0.02) * x, p.n * w);
+                let at = (((y / 1e-3).ln() * 20.0) as usize).min(BRACKETS - 1);
+                heads[at] += n;
+                earned[at] += y * n;
             }
         }
     }
-    g.sort_unstable_by(|a, b| a.0.total_cmp(&b.0));
-    let people: f64 = g.iter().map(|x| x.1).sum::<f64>().max(1.0);
-    let income: f64 = g.iter().map(|x| x.0 * x.1).sum::<f64>().max(1e-9);
+    let people: f64 = heads.iter().sum::<f64>().max(1.0);
+    let income: f64 = earned.iter().sum::<f64>().max(1e-9);
     let (mut below, mut area) = (0.0, 0.0);
-    for (y, n) in g {
-        let part = y * n / income;
+    for (n, y) in heads.iter().zip(earned) {
+        let part = y / income;
         area += (n / people) * (2.0 * below + part);
         below += part;
     }

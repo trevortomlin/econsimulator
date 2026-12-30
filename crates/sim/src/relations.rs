@@ -1,7 +1,7 @@
 //! Everything that happens between nations or to the land: exploration, settlement, trade, war,
 //! secession, disease and disasters.
 
-use crate::economy::{modernity, transport_tech};
+use crate::economy::{modernity, transport_tech, Work};
 use crate::map::{distance, neighbors, Terrain, NONE};
 use crate::policy::{Gov, P};
 use crate::tech::{era_of, has, T};
@@ -239,21 +239,15 @@ impl World {
     }
 
     /// Ships goods from cheap to expensive markets. Payment moves base money between nations.
-    pub fn trade_goods(&mut self, groups: &[Vec<Region>], dt: f64) {
+    pub fn trade_goods(&mut self, groups: &[Vec<Region>], works: &mut [Work], dt: f64) {
         let k = self.nations.len();
         for n in &mut self.nations {
             let e = ease(1.5, dt);
             n.flows.exports *= 1.0 - e;
             n.flows.imports *= 1.0 - e;
         }
-        let mut stock = vec![[0.0f64; NG]; k];
-        let mut output = vec![[0.0f64; NG]; k];
-        for (i, n) in self.nations.iter().enumerate() {
-            for f in &n.firms {
-                stock[i][f.sector as usize] += f.inventory;
-                output[i][f.sector as usize] += f.output;
-            }
-        }
+        let stock: Vec<[f64; NG]> = works.iter().map(|w| w.firms.stock).collect();
+        let output: Vec<[f64; NG]> = works.iter().map(|w| w.firms.output).collect();
         let mut touching = [[false; MAXN]; MAXN];
         let mut coast = [false; MAXN];
         let mut owner = vec![
@@ -296,7 +290,7 @@ impl World {
                 let owed = (-n.importer_cash / (0.05 * n.flows.gdp + 1e-9)).clamp(0.0, 1.0);
                 // Imports drain money from the country, so they stop when it runs short.
                 // Beyond what exports earn, foreigners give only limited credit.
-                let cash = n.money(&groups[i]).max(0.0);
+                let cash = n.money_with(&groups[i], works[i].firms.cash).max(0.0);
                 // Under metal money a trade gap is paid in coin, so it ends when the coin runs out.
                 let reserves = if n.fiat() {
                     cash
@@ -416,22 +410,13 @@ impl World {
             b.flows.imports += cost * e;
             b.import_stock[g] += x * 0.97;
         }
-        for (i, n) in self.nations.iter_mut().enumerate() {
-            let part: [f64; NG] = std::array::from_fn(|g| {
+        // Firms hand the goods over when the market opens.
+        for (i, w) in works.iter_mut().enumerate() {
+            for g in 0..NG {
                 if stock[i][g] > 0.0 {
-                    sold[i][g] / stock[i][g]
-                } else {
-                    0.0
+                    w.shipped[g] = sold[i][g] / stock[i][g];
+                    w.firms.stock[g] -= sold[i][g];
                 }
-            });
-            if part.iter().all(|p| *p == 0.0) {
-                continue;
-            }
-            for f in &mut n.firms {
-                let g = f.sector as usize;
-                let x = f.inventory * part[g];
-                f.inventory -= x;
-                f.cash += x * n.price[g];
             }
         }
         for n in &mut self.nations {
@@ -827,6 +812,8 @@ impl World {
                 0.0
             };
         }
+        self.nations[from].recount();
+        self.nations[to].recount();
         self.claim(region, to as u8);
         self.regions[region].unrest = (self.regions[region].unrest + 0.2).min(1.0);
         if self.nations[from].capital as usize == region {

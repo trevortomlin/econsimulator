@@ -3,6 +3,7 @@
 //! Money only moves between accounts, except where base money or bank credit changes on purpose.
 //! `Nation::money` and `Nation::money_issued` must therefore always agree.
 
+use crate::fast::{pow_all, pow_each};
 use crate::policy::{Gov, P};
 use crate::rules::Ch;
 use crate::tech::{has, ALL, T, TECHS};
@@ -79,6 +80,8 @@ pub struct Work {
     pub local: Vec<u16>,
     pub avail: [bool; NG],
     pub modern: f64,
+    /// Sector productivity at the start of the step.
+    pub raw: [f64; NG],
     pub surplus: Vec<[f64; NC]>,
     pub kept: Vec<[f64; NC]>,
     pub compute_need: f64,
@@ -89,10 +92,24 @@ pub struct Work {
     pub state_food: f64,
     pub idle: Vec<[f64; NW]>,
     pub idle_value: Vec<f64>,
-    pub returns: Vec<[f64; NG]>,
+    /// Yearly return on a small firm by region and sector: a factor, a base and its power.
+    pub returns: Vec<[(f64, f64, f64); NG]>,
     pub tax_reach: f64,
     /// What households spent on homes and lasting goods.
     pub built: f64,
+    pub firms: Totals,
+    /// Share of each good in stock that was exported this step.
+    pub shipped: [f64; NG],
+}
+
+/// Sums over all firms, collected while the firms are visited anyway.
+#[derive(Clone, Copy, Default)]
+pub struct Totals {
+    pub stock: [f64; NG],
+    /// Yearly output.
+    pub output: [f64; NG],
+    pub labor: [f64; NG],
+    pub cash: f64,
 }
 
 pub fn unlocked(tech: u64, g: usize) -> bool {
@@ -107,15 +124,7 @@ pub fn unlocked(tech: u64, g: usize) -> bool {
 
 /// 0 for a stone age society, 1 for one with every modern tech.
 pub fn modernity(tech: u64) -> f64 {
-    let n = ALL.iter().filter(|&&t| {
-        let e = TECHS[t as usize].era;
-        (3..=5).contains(&e) && has(tech, t)
-    });
-    let of = ALL
-        .iter()
-        .filter(|&&t| (3..=5).contains(&TECHS[t as usize].era))
-        .count();
-    n.count() as f64 / of as f64
+    crate::tech::modern_share(tech)
 }
 
 pub fn transport_tech(tech: u64) -> f64 {
@@ -238,6 +247,7 @@ impl Nation {
         f.spending += (std::mem::take(&mut f.spent) / dt - f.spending) * e;
 
         let mut a = self.productivity();
+        w.raw = a;
         let space = 1.0 + self.space_gain(&cx.frontier);
         for s in 0..NG {
             let wired: f64 = (0..NW).map(|c| MIX_NEW[s][c] * self.implants[c]).sum();
@@ -249,7 +259,7 @@ impl Nation {
         w.kept = vec![[0.0; NC]; nr];
         w.idle = vec![[0.0; NW]; nr];
         w.idle_value = vec![0.0; nr];
-        w.returns = vec![[0.0; NG]; nr];
+        w.returns = vec![[(0.0, 0.0, 1.0); NG]; nr];
         if nr == 0 {
             return w;
         }
@@ -315,6 +325,7 @@ impl Nation {
         for (x, size) in aid.iter_mut().zip(self.flows.sector) {
             *x = (*x * self.flows.gdp / size.max(1e-9)).clamp(0.0, 0.5);
         }
+        let mixes: [[f64; NW]; NG] = std::array::from_fn(mix_of);
         let mut cells: Vec<Cell> = Vec::with_capacity(nr * NG);
         for (ri, r) in regs.iter().enumerate() {
             let tc = r.transport(tt);
@@ -332,7 +343,7 @@ impl Nation {
                     });
                     continue;
                 }
-                let d = mix_of(s);
+                let d = mixes[s];
                 // Occupations are complements (elasticity 0.5): cheap office work does not replace
                 // the need for hands, and the reverse.
                 let mut root = 0.0;
@@ -376,9 +387,11 @@ impl Nation {
                 };
                 let net = self.price[s] * (1.0 - in_share[s]) * tc * carbon * (1.0 + aid[s]);
                 let al = alpha[s];
-                w.returns[ri][s] =
-                    al * net * prod * ((1.0 - al) * net * prod / cost).powf((1.0 - al) / al)
-                        / self.price[MACHINE];
+                w.returns[ri][s] = (
+                    al * net * prod / self.price[MACHINE],
+                    (1.0 - al) * net * prod / cost,
+                    (1.0 - al) / al,
+                );
                 cells.push(Cell {
                     cost,
                     hire,
@@ -391,10 +404,8 @@ impl Nation {
 
         // Firms choose how much labor to use.
         let mut demand = vec![[0.0f64; NW]; nr];
-        let mut sector_out = [0.0; NG];
-        for f in &self.firms {
-            sector_out[f.sector as usize] += f.output;
-        }
+        let mut hired = vec![0.0f64; nr * NG];
+        let sector_out = self.tally.output;
         let trust = self.p(P::Antitrust);
         let hire_speed = ease(4.0, dt);
         // Brands, patents and loyal customers let modern firms charge above cost.
@@ -405,38 +416,62 @@ impl Nation {
                 + self.rules.on(Ch::Markup)
                 - rivals)
                 .max(0.0);
-        for f in &mut self.firms {
-            let (ri, s) = (w.local[f.region as usize] as usize, f.sector as usize);
-            let c = &cells[ri * NG + s];
+        // Services cannot be stored, so empty tables lead to shorter shifts.
+        let quiet: [f64; NG] =
+            std::array::from_fn(|s| mix(1.0, self.busy[s].clamp(0.2, 1.0).powf(0.8), m));
+        // Orders that go unfilled lead to longer shifts and more hiring at the posted price.
+        let rush: [f64; NG] =
+            std::array::from_fn(|s| mix(1.0, self.fill[s].max(0.7).powf(-4.9), m));
+        let count = self.firms.len();
+        // Position of each firm's region and sector in `cells`.
+        let mut spot: Vec<u32> = Vec::with_capacity(count);
+        let mut lure: Vec<f64> = Vec::with_capacity(count);
+        let mut steep: Vec<f64> = Vec::with_capacity(count);
+        let mut full: Vec<f64> = Vec::with_capacity(count);
+        for f in &self.firms {
+            let s = f.sector as usize;
+            let at = w.local[f.region as usize] as usize * NG + s;
+            let c = &cells[at];
             let al = alpha[s];
-            let share = f.output / sector_out[s].max(1e-9);
+            let share = cx.firm_size * f.output / sector_out[s].max(1e-9);
             // Large firms hold back output to keep prices up.
             let markup = (1.0 - (share * 0.45 * (1.0 - 0.8 * trust)).min(0.4)) * (1.0 - general);
             let gross = (1.0 - al) * c.net * markup * c.prod * f.quality / c.cost;
-            let mut want = f.capital * gross.max(0.0).powf(1.0 / al);
+            spot.push(at as u32);
+            lure.push(gross.max(0.0));
+            steep.push(1.0 / al);
             let stock = STOCK[s] * f.output;
-            if stock > 0.0 && f.inventory > stock {
-                want *= (stock / f.inventory).powf(0.6).max(0.25);
-            }
-            // Services cannot be stored, so empty tables lead to shorter shifts.
+            let glut = stock > 0.0 && f.inventory > stock;
+            full.push(if glut { stock / f.inventory } else { 1.0 });
+        }
+        pow_each(&mut lure, &steep);
+        pow_all(&mut full, 0.6);
+        for (i, f) in self.firms.iter_mut().enumerate() {
+            let s = f.sector as usize;
+            let at = spot[i] as usize;
+            let c = &cells[at];
+            let mut want = f.capital * lure[i] * full[i].max(0.25);
             if SPOIL[s] > 100.0 {
-                want *= mix(1.0, self.busy[s].clamp(0.2, 1.0).powf(0.8), m);
+                want *= quiet[s];
             }
-            // Orders that go unfilled lead to longer shifts and more hiring at the posted price.
-            want *= mix(1.0, self.fill[s].max(0.7).powf(-4.9), m);
+            want *= rush[s];
             let cap = f.labor * (1.0 + 1.5 * dt.min(1.0)) + 0.2 * want;
             // Payroll must be covered by cash and expected sales.
             let funds = f.cash.max(0.0) + f.output * c.net * dt * 1.1;
             let payable = funds / (c.cost * dt);
             f.labor += (want.min(cap) - f.labor) * hire_speed;
             f.labor = f.labor.min(payable);
+            hired[at] += f.labor;
+        }
+        for (at, c) in cells.iter().enumerate() {
             for k in 0..NW {
-                demand[ri][k] += f.labor * c.hire[k];
+                demand[at / NG][k] += hired[at] * c.hire[k];
             }
         }
 
         // Labor markets by region and occupation.
         let sub_tech = a[FOOD] / BASE_A[FOOD];
+        let tools = sub_tech.powf(0.75);
         let unions = (self.p(P::Unions) + self.rules.on(Ch::UnionPower)).clamp(0.0, 1.0);
         let (benefit, min_wage) = (self.jobless_benefit(), self.p(P::MinWage));
         let low_pay = self.rules.on(Ch::LowPay);
@@ -467,7 +502,7 @@ impl Nation {
             let plots = r.land * (1.0 - encl);
             let peasant = |workers: f64| {
                 // Peasant output per worker on household land. Tools reach them only partly.
-                2.5 * sub_tech.powf(0.75)
+                2.5 * tools
                     * (plots / (workers + 100.0)).powf(LAND_SHARE).min(1.5)
                     * r.soil
                     * r.harvest
@@ -618,63 +653,89 @@ impl Nation {
         let mut energy_out = vec![0.0f64; nr];
         let mut subsidy_paid = 0.0;
         let output_ease = ease(2.0, dt);
-        let freight: Vec<f64> = regs.iter().map(|r| r.transport(tt)).collect();
         let mut sector_va = [0.0; NG];
         let (mut sum_k, mut sum_l) = ([0.0; NG], [0.0; NG]);
-        for f in &mut self.firms {
-            let (ri, s) = (w.local[f.region as usize] as usize, f.sector as usize);
-            let c = &cells[ri * NG + s];
-            let al = alpha[s];
-            let mut wages = 0.0;
-            let (mut filled, mut total) = (0.0, 1e-12);
-            for k in 0..NW {
-                let need = f.labor * c.hire[k];
-                let got = need * fills[ri][k];
-                // `wage` already moved this step, which only shifts pay by one step.
-                let bill = got * regs[ri].wage[k] * dt;
-                wages += bill;
-                pay[ri][k] += bill;
-                filled += fills[ri][k] * c.hire[k] * regs[ri].wage[k];
-                total += c.hire[k] * regs[ri].wage[k];
-            }
-            let ai_tasks = f.labor * c.compute * dt;
+
+        // Firms of one sector in one region share wages, staffing and freight.
+        struct Yard {
+            /// Pay per unit of labor wanted, by occupation.
+            bill: [f64; NW],
+            wages: f64,
+            /// Share of the crew that could be found.
+            staff: f64,
+            made: f64,
+            freight: f64,
+        }
+        let mut yards: Vec<Yard> = Vec::with_capacity(cells.len());
+        for (at, c) in cells.iter().enumerate() {
+            let r = &regs[at / NG];
+            let found = &fills[at / NG];
+            // `wage` already moved this step, which only shifts pay by one step.
+            let bill: [f64; NW] = std::array::from_fn(|k| c.hire[k] * found[k] * r.wage[k] * dt);
             let ai_value = c.compute * ai_cost;
-            filled += ai_value * self.fill[COMPUTE];
-            total += ai_value;
-            let labor = f.labor * (filled / total).clamp(0.0, 1.0);
-            let y = if labor > 0.0 {
-                // Machines built for a full crew stand idle when workers are laid off.
-                let gear = (f.capital.max(0.0) * self.shifts[s] / labor).min(crew[s]);
-                c.prod * f.quality * labor * gear.powf(al)
-            } else {
-                0.0
-            };
-            let made = y * dt * freight[ri];
+            let filled = (0..NW)
+                .map(|k| found[k] * c.hire[k] * r.wage[k])
+                .sum::<f64>()
+                + ai_value * self.fill[COMPUTE];
+            let total = (0..NW).map(|k| c.hire[k] * r.wage[k]).sum::<f64>() + ai_value + 1e-12;
+            yards.push(Yard {
+                bill,
+                wages: bill.iter().sum(),
+                staff: (filled / total).clamp(0.0, 1.0),
+                made: 0.0,
+                freight: r.transport(tt),
+            });
+        }
+        let mut totals = Totals::default();
+        // Machines built for a full crew stand idle when workers are laid off.
+        let (mut gear, slope) = (lure, &mut steep);
+        for (i, f) in self.firms.iter().enumerate() {
+            let s = f.sector as usize;
+            let labor = f.labor * yards[spot[i] as usize].staff;
+            let each = f.capital.max(0.0) * self.shifts[s] / labor.max(1e-12);
+            gear[i] = each.min(crew[s]);
+            slope[i] = alpha[s];
+        }
+        pow_each(&mut gear, slope);
+        for (i, f) in self.firms.iter_mut().enumerate() {
+            let s = f.sector as usize;
+            let at = spot[i] as usize;
+            let (c, yard) = (&cells[at], &mut yards[at]);
+            let labor = (f.labor * yard.staff).max(0.0);
+            let made = c.prod * f.quality * labor * gear[i] * dt * yard.freight;
+            yard.made += made;
             f.inventory += made;
             f.output += (made / dt - f.output) * output_ease;
-            regs[ri].sector_labor[s] += labor;
-            sum_k[s] += f.capital;
-            sum_l[s] += labor;
-            let sub = wages * subsidy;
-            subsidy_paid += sub;
-            f.cash -= wages - sub;
-            f.cost = wages - sub;
-            w.wage_bill += wages;
-            let need = ai_tasks * TASK_COMPUTE * cx.ai.compute_cost;
-            w.compute_need += need;
-            // Compute is bought in the market phase. Remember the bill in quantity terms.
+            let wages = f.labor * yard.wages * (1.0 - subsidy);
+            f.cash -= wages;
+            f.cost = wages;
             f.age += dt;
-            let va = made * self.price[s] * (1.0 - in_share[s]);
-            sector_va[s] += va;
+            sum_k[s] += f.capital;
+            totals.stock[s] += f.inventory;
+            totals.output[s] += f.output;
+            totals.labor[s] += f.labor;
+            totals.cash += f.cash;
+        }
+        self.tally.output = totals.output;
+        w.firms = totals;
+        for (at, yard) in yards.iter().enumerate() {
+            let (ri, s) = (at / NG, at % NG);
+            let (r, made) = (&mut regs[ri], yard.made);
+            for k in 0..NW {
+                pay[ri][k] += hired[at] * yard.bill[k];
+            }
+            let wages = hired[at] * yard.wages;
+            w.wage_bill += wages;
+            subsidy_paid += wages * subsidy;
+            // Compute is bought in the market phase. Remember the bill in quantity terms.
+            w.compute_need +=
+                hired[at] * cells[at].compute * dt * TASK_COMPUTE * cx.ai.compute_cost;
+            r.sector_labor[s] += hired[at] * yard.staff;
+            sum_l[s] += hired[at] * yard.staff;
+            sector_va[s] += made * self.price[s] * (1.0 - in_share[s]);
             match s {
-                WOOD => {
-                    let r = &mut regs[ri];
-                    r.forest = (r.forest - made / 6.0e6).max(r.forest_max * 0.03);
-                }
-                METAL => {
-                    let r = &mut regs[ri];
-                    r.ore = (r.ore - made * DEPLETION).max(0.0);
-                }
+                WOOD => r.forest = (r.forest - made / 6.0e6).max(r.forest_max * 0.03),
+                METAL => r.ore = (r.ore - made * DEPLETION).max(0.0),
                 ENERGY => energy_out[ri] += made,
                 _ => {}
             }
@@ -823,6 +884,7 @@ impl Nation {
             r.employed = std::array::from_fn(|c| r.pop[c].n * PARTICIPATION * 0.9);
             r.labor = std::array::from_fn(|c| r.pop[c].n * PARTICIPATION);
         }
+        self.recount();
     }
 
     /// Moves task automation toward what is possible, profitable and allowed.
@@ -936,6 +998,7 @@ impl Nation {
         // Saving pays more when real interest rates are high.
         let real = (self.policy_rate - self.inflation).clamp(-0.05, 0.12);
         let thrift = (1.0 + 12.0 * m * (real - 0.015)).max(0.2);
+        let spend_ease = ease(0.94, dt);
         for (ri, r) in regs.iter_mut().enumerate() {
             for c in 0..NC {
                 let q = &mut r.pop[c];
@@ -949,7 +1012,7 @@ impl Nation {
                 let yearly = q.income.max(q.step_income / dt * 0.3);
                 let buffer = CASH[c] * yearly * hoard;
                 let mut can =
-                    q.step_income + sale + (q.money - q.step_income - buffer) * ease(0.94, dt);
+                    q.step_income + sale + (q.money - q.step_income - buffer) * spend_ease;
                 can = can.clamp(0.0, q.money.max(0.0) * 0.97);
                 let need = food_need + heat_need;
                 can = can.max(need.min(q.money.max(0.0) * 0.97));
@@ -991,10 +1054,8 @@ impl Nation {
                 }
             }
         }
-        for f in &self.firms {
-            in_bill[f.sector as usize] += f.output * dt * p[f.sector as usize];
-        }
         for s in 0..NG {
+            in_bill[s] = w.firms.output[s] * dt * p[s];
             for j in 0..NG {
                 spend[j] += in_bill[s] * mu[s][j];
             }
@@ -1003,18 +1064,13 @@ impl Nation {
         let loan_rate = self.loan_rate();
         self.run_homes(regs, loan_rate, dt);
         let mut plans: Vec<f64> = Vec::with_capacity(self.firms.len());
-        self.lend_and_plan(dt, loan_rate, &mut plans);
+        self.lend_and_plan(dt, loan_rate, &w.shipped, &mut plans);
         spend[MACHINE] += plans.iter().sum::<f64>();
 
         // Clear each market.
-        let mut supply = [0.0; NG];
-        let mut made = [0.0; NG];
-        for f in &self.firms {
-            supply[f.sector as usize] += f.inventory;
-            made[f.sector as usize] += f.output;
-        }
+        let (supply, made) = (w.firms.stock, w.firms.output);
         let peasants: f64 = w.surplus.iter().flatten().sum::<f64>() + w.state_food;
-        let a = self.productivity();
+        let a = w.raw;
         let controls = self.p(P::PriceControls);
         let mut fill = [0.0; NG];
         let mut sold = [0.0; NG];
@@ -1081,6 +1137,7 @@ impl Nation {
 
         // Households pay and eat.
         let base_basket = p[FOOD] + 0.08 * p[heat];
+        let live_ease = ease(1.5, dt);
         for (ri, r) in regs.iter_mut().enumerate() {
             for c in 0..NC {
                 let q = &mut r.pop[c];
@@ -1103,8 +1160,8 @@ impl Nation {
                 let eaten = w.kept[ri][c] + budgets[ri][c][FOOD] * fill[FOOD] / (p[FOOD] * vat);
                 q.food = (eaten / (q.n * dt)).min(2.5);
                 let real = (q.step_income + w.kept[ri][c] * p[FOOD]) / dt / (q.n * base_basket);
-                q.living += (real - q.living) * ease(1.5, dt);
-                q.income += (q.step_income / dt - q.income) * ease(1.5, dt);
+                q.living += (real - q.living) * live_ease;
+                q.income += (q.step_income / dt - q.income) * live_ease;
                 q.step_income = 0.0;
             }
         }
@@ -1119,7 +1176,7 @@ impl Nation {
             self.import_stock[g] *= (-SPOIL[g] * dt).exp();
         }
 
-        self.settle_firms(regs, &w, &mu, &plans, &sold, &fill, loan_rate, cx);
+        self.settle_firms(regs, &w, &mu, &mut plans, &sold, &fill, loan_rate, cx);
         self.enter_firms(regs, &w, cx);
         self.run_banks(regs, w.tax_reach, dt);
         self.run_money(regs, dt);
@@ -1131,7 +1188,13 @@ impl Nation {
     }
 
     /// Bank lending limits and firm investment budgets.
-    fn lend_and_plan(&mut self, dt: f64, loan_rate: f64, plans: &mut Vec<f64>) {
+    fn lend_and_plan(
+        &mut self,
+        dt: f64,
+        loan_rate: f64,
+        shipped: &[f64; NG],
+        plans: &mut Vec<f64>,
+    ) {
         let pk = self.price[MACHINE];
         let hurdle =
             (loan_rate - self.inflation).clamp(0.0, 0.25) + 0.04 + self.rules.on(Ch::Invest);
@@ -1156,10 +1219,16 @@ impl Nation {
         // Firms borrow against their equipment because loans cost less than their own money.
         let gear = 0.59 * m * m * mood * (1.0 - 0.8 * self.panic);
         let cash_need = 0.08 * self.hoarding();
+        let (nerve, borrow_ease) = (mood.powf(1.1), ease(0.3, dt));
         for f in &mut self.firms {
-            let d = DEPRECIATION[f.sector as usize];
+            let s = f.sector as usize;
+            // Exports leave the warehouse and are paid for.
+            let sent = f.inventory * shipped[s];
+            f.inventory -= sent;
+            f.cash += sent * self.price[s];
+            let d = DEPRECIATION[s];
             let value = f.capital * pk;
-            let grow = ((d + 0.33 * (f.profit_rate - hurdle)) * mood.powf(1.1)).clamp(0.0, 0.45);
+            let grow = ((d + 0.33 * (f.profit_rate - hurdle)) * nerve).clamp(0.0, 0.45);
             let mut want = value * grow * dt;
             if f.age < 1.5 {
                 want = want.max(f.cash * 0.9);
@@ -1178,7 +1247,7 @@ impl Nation {
             let gap = gear * value - f.loan;
             if gap > 0.0 && f.profit_rate > hurdle * 0.5 {
                 if let Some(r) = room.get_mut(f.bank as usize) {
-                    let x = (gap * ease(0.3, dt)).min(*r);
+                    let x = (gap * borrow_ease).min(*r);
                     *r -= x;
                     f.loan += x;
                     f.cash += x;
@@ -1195,7 +1264,7 @@ impl Nation {
         regs: &mut [Region],
         w: &Work,
         mu: &[[f64; NG]; NG],
-        plans: &[f64],
+        plans: &mut Vec<f64>,
         sold: &[f64; NG],
         fill: &[f64; NG],
         loan_rate: f64,
@@ -1204,16 +1273,11 @@ impl Nation {
         let dt = cx.dt;
         let p = self.price;
         let pk = p[MACHINE];
+        let (per_pk, per_dt) = (1.0 / pk, 1.0 / dt);
         let old: [f64; NG] = std::array::from_fn(|s| (0..NG).map(|j| mu[s][j] * fill[j]).sum());
         // The planned bill used pre-clearing prices, so use the same basis here.
         let ai_bill = w.compute_need * self.plan_price[COMPUTE] * fill[COMPUTE];
-        let ai_base: f64 = {
-            let mut t = 0.0;
-            for f in &self.firms {
-                t += f.labor * self.ai_share(f.sector as usize);
-            }
-            t
-        };
+        let ai_base: f64 = (0..NG).map(|s| w.firms.labor[s] * self.ai_share(s)).sum();
         let auto_tax = self.p(P::AutomationTax);
         let (ptax, ctax) = (self.p(P::ProfitTax) * w.tax_reach, self.p(P::ComputeTax));
         let national = self.p(P::NationalizeAi);
@@ -1231,28 +1295,37 @@ impl Nation {
         let (profit_ease, pay_ease) = (ease(1.5, dt), ease(2.0, dt));
         let shock = 0.05 * dt.sqrt();
         let ai_part: [f64; NG] = std::array::from_fn(|s| self.ai_share(s));
-        let mut sales = [1e-9; NG];
-        for f in &self.firms {
-            let s = f.sector as usize;
-            sales[s] += f.inventory * sold[s] * p[s];
+        let sales: [f64; NG] = std::array::from_fn(|s| w.firms.stock[s] * sold[s] * p[s] + 1e-9);
+        let mut aid_rate = self.sector_aid().map(|x| x * self.flows.gdp * dt);
+        for (x, sales) in aid_rate.iter_mut().zip(sales) {
+            *x /= sales;
         }
-        let budget = self.sector_aid().map(|x| x * self.flows.gdp * dt);
+        let ai_rate = if ai_base > 0.0 {
+            ai_part.map(|x| ai_bill * x / ai_base)
+        } else {
+            [0.0; NG]
+        };
         let mut aid_paid = 0.0;
-        for (i, f) in self.firms.iter_mut().enumerate() {
+        let least = 0.02 * self.typical_capital;
+        let mut tally = Tally {
+            output: w.firms.output,
+            ..Default::default()
+        };
+        // The last healthy firm of each trade and region, which buys what failed ones leave behind.
+        let mut heirs = vec![usize::MAX; regs.len() * NG];
+        let mut i = 0;
+        while i < self.firms.len() {
+            let f = &mut self.firms[i];
             let s = f.sector as usize;
             let inputs = f.output * dt * plan_price[s] * old[s];
-            let ai = if ai_base > 0.0 {
-                ai_bill * f.labor * ai_part[s] / ai_base
-            } else {
-                0.0
-            };
+            let ai = f.labor * ai_rate[s];
             let robot_tax = ai * auto_tax;
             tax_total += robot_tax;
             let revenue = f.inventory * sold[s] * p[s];
             f.inventory *= left[s];
             let interest = f.loan * loan_rate * dt;
             f.cost += inputs + ai + robot_tax + interest;
-            let aid = budget[s] * revenue / sales[s];
+            let aid = aid_rate[s] * revenue;
             aid_paid += aid;
             f.cash += revenue + aid - inputs - ai - robot_tax - interest;
             if let Some(b) = self.banks.get_mut(f.bank as usize) {
@@ -1265,8 +1338,8 @@ impl Nation {
             let profit = revenue + aid - f.cost - worn * pk * dt;
             profits += profit;
             let value = f.capital * pk + 1e-9;
-            f.capital += spend / pk - worn * dt;
-            let r = (profit / dt / value).clamp(-1.0, 1.5);
+            f.capital += spend * per_pk - worn * dt;
+            let r = (profit * per_dt / value).clamp(-1.0, 1.5);
             f.profit_rate += (r - f.profit_rate) * profit_ease;
             if profit > 0.0 {
                 let t = profit * (ptax + if s == COMPUTE { ctax } else { 0.0 }).min(0.9);
@@ -1275,7 +1348,7 @@ impl Nation {
             }
 
             // Spare cash repays loans first, then goes to owners.
-            let keep = f.cost / dt * 0.12 + value * 0.04;
+            let keep = f.cost * per_dt * 0.12 + value * 0.04;
             let spare = (f.cash - keep).max(0.0) * pay_ease;
             if spare > 0.0 {
                 let over = (f.loan - gear * value).max(0.0);
@@ -1308,39 +1381,42 @@ impl Nation {
             // State firms rarely fail but also rarely improve.
             f.quality += (1.0 - 0.2 * owned - f.quality) * 0.04 * dt + self.rng.normal() * shock;
             f.quality = f.quality.clamp(0.5, 2.2);
-        }
 
-        // Failed firms leave. Whoever lent to them takes the loss.
-        let mut i = 0;
-        while i < self.firms.len() {
-            let f = &self.firms[i];
+            let heir = &mut heirs[w.local[f.region as usize] as usize * NG + s];
             let value = f.capital * pk;
-            let broke = f.cash < 0.0 && f.age > 1.0 && -f.cash > 0.35 * value + 0.1 * f.cost / dt;
-            let tiny = f.age > 6.0 && f.capital < 0.02 * self.typical_capital;
-            if broke || tiny {
-                let f = self.firms.swap_remove(i);
-                let loss = f.loan - f.cash;
-                match self.banks.get_mut(f.bank as usize) {
-                    Some(b) => {
-                        b.equity -= loss;
-                        b.loans -= f.loan;
-                    }
-                    None => pool_loss += loss,
-                }
-                failures += f.loan.max(0.0);
-                // Half the equipment is bought by a surviving competitor.
-                if let Some(o) = self
-                    .firms
-                    .iter_mut()
-                    .find(|o| o.sector == f.sector && o.region == f.region)
-                {
-                    o.capital += f.capital * 0.5;
-                    o.inventory += f.inventory;
-                }
-            } else {
+            let broke =
+                f.cash < 0.0 && f.age > 1.0 && -f.cash > 0.35 * value + 0.1 * f.cost * per_dt;
+            let tiny = f.age > 6.0 && f.capital < least;
+            if !broke && !tiny {
+                tally.cash += f.cash;
+                tally.loans += f.loan;
+                tally.capital += f.capital;
+                tally.top.add(f.output * p[s]);
+                *heir = i;
                 i += 1;
+                continue;
+            }
+            // Failed firms leave. Whoever lent to them takes the loss.
+            let f = self.firms.swap_remove(i);
+            plans.swap_remove(i);
+            tally.output[s] -= f.output;
+            let loss = f.loan - f.cash;
+            match self.banks.get_mut(f.bank as usize) {
+                Some(b) => {
+                    b.equity -= loss;
+                    b.loans -= f.loan;
+                }
+                None => pool_loss += loss,
+            }
+            failures += f.loan.max(0.0);
+            // Half the equipment is bought by a surviving competitor.
+            if let Some(o) = self.firms.get_mut(*heir) {
+                o.capital += f.capital * 0.5;
+                o.inventory += f.inventory;
+                tally.capital += f.capital * 0.5;
             }
         }
+        self.tally = tally;
         self.pool -= pool_loss;
 
         self.treasury += tax_total + state - aid_paid;
@@ -1420,7 +1496,7 @@ impl Nation {
         let pk = self.price[MACHINE];
         let mood = 1.0 - w.modern * (1.0 - self.mood);
         let ready = self.pool.max(0.0) * ease(1.5 * mood, dt);
-        let total_k: f64 = self.firms.iter().map(|f| f.capital).sum();
+        let total_k = self.tally.capital;
         self.typical_capital = total_k / self.firms.len().max(1) as f64;
 
         let mut have = [0usize; NG];
@@ -1444,19 +1520,24 @@ impl Nation {
                 }
                 for s in 0..NG {
                     if w.avail[s] {
-                        let score = w.returns[ri][s] * (0.25 * self.rng.normal()).exp();
+                        let (gain, base, power) = w.returns[ri][s];
+                        let score = gain * base.powf(power) * (0.25 * self.rng.normal()).exp();
                         open.push((score, r.id, s as u8));
                     }
                 }
             }
-            open.sort_by(|a, b| b.0.total_cmp(&a.0));
             let mut chosen: Vec<(u16, u8)> = Vec::with_capacity(slots);
             for s in missing {
-                if let Some(o) = open.iter().find(|o| o.2 == s as u8) {
+                let best = open.iter().filter(|o| o.2 == s as u8);
+                if let Some(o) = best.max_by(|a, b| a.0.total_cmp(&b.0)) {
                     chosen.push((o.1, o.2));
                 }
             }
+            // Founders pick any of the best fifth.
             let top = (open.len() / 5).max(1).min(open.len());
+            if top < open.len() {
+                open.select_nth_unstable_by(top - 1, |a, b| b.0.total_cmp(&a.0));
+            }
             while chosen.len() < slots && top > 0 {
                 let o = open[self.rng.below(top)];
                 chosen.push((o.1, o.2));
@@ -1472,6 +1553,8 @@ impl Nation {
                 let quality = (1.0 + 0.12 * self.rng.normal()).clamp(0.6, 1.6);
                 // Without a tool market, founders make their first tools by hand.
                 let handmade = (1.0 - self.fill[MACHINE]).max(0.0) * 0.8 * each / pk;
+                self.tally.capital += handmade;
+                self.tally.cash += each;
                 self.firms.push(Firm {
                     region,
                     sector,
@@ -1494,6 +1577,7 @@ impl Nation {
         let total: f64 = self.firms.iter().map(weight).sum();
         let inject = (ready - entry).min(total * dt);
         if inject > 0.0 && total > 0.0 {
+            self.tally.cash += inject;
             for f in &mut self.firms {
                 f.cash += inject * weight(f) / total;
             }
@@ -1503,10 +1587,7 @@ impl Nation {
         // Antitrust splits firms that dominate a sector.
         let trust = self.p(P::Antitrust);
         if trust > 0.0 && self.firms.len() < quota * 2 {
-            let mut out = [0.0; NG];
-            for f in &self.firms {
-                out[f.sector as usize] += f.output;
-            }
+            let out = self.tally.output;
             for i in 0..self.firms.len() {
                 let f = self.firms[i];
                 let share = f.output / out[f.sector as usize].max(1e-9);
@@ -1666,7 +1747,7 @@ impl Nation {
         self.policy_rate += (rate - self.policy_rate) * ease(1.5, dt);
 
         if fiat {
-            let stock = self.money(regs).max(1.0);
+            let stock = self.money_with(regs, self.tally.cash).max(1.0);
             // Money has to grow with output, so the bank watches how fast that usually grows. It does
             // not take a slump for a new normal.
             let real = self.flows.real_gdp;
@@ -1826,8 +1907,7 @@ impl Nation {
                 .flat_map(|r| &r.pop)
                 .map(|q| q.equity)
                 .sum::<f64>();
-        let value = self.pool.max(0.0)
-            + self.firms.iter().map(|f| f.capital).sum::<f64>() * self.price[MACHINE];
+        let value = self.pool.max(0.0) + self.tally.capital * self.price[MACHINE];
         if units > 0.0 && value > 0.0 {
             self.share_price = value / units;
             // Long runs of gains or losses would push unit prices out of numeric range.
