@@ -242,6 +242,8 @@ print("nations before takeoff", len(rows), "alive 150 years on", rows[:, 15].mea
 fig, axes = plt.subplots(1, 2, figsize=(11, 5), sharey=True)
 res = []
 for c, name in enumerate(LABEL):
+    if np.nanstd(within[:, c + 2]) == 0:
+        continue
     res.append((name, link(within[:, c + 2], within[:, 14]), link(within[:, c + 2], rows[:, 15])))
 res.sort(key=lambda r: r[1][0])
 for k, (ax, title) in enumerate(zip(axes, ("Rank in income 150 years later", "Still exists 150 years later"))):
@@ -343,7 +345,7 @@ won = w["taken_by_attacker"] > w["taken_by_defender"]
 lost = w["taken_by_attacker"] < w["taken_by_defender"]
 print("wars", len(w["start"]), "ended in peace", known.sum(), "attacker gains", won[known].mean(),
       "defender gains", lost[known].mean(), "median years", np.median(w["years"]))
-for c in ("resources", "territory", "rivalry"):
+for c in ("resources", "territory", "rivalry", "faith", "alliance"):
     print("   cause", c, round(float((w["cause"] == c).mean()), 2))
 ratio = [1, 1.25, 1.5, 2, 3, 5, 1e9]
 res = []
@@ -414,10 +416,12 @@ for ax, (title, stat, year) in zip(axes, MEASURES):
     ax.axhline(0, color=SOFT, lw=1)
     ax.set_xticks([0, 1], ["No trade", "No wars"], color=INK)
     ax.set_xlim(-0.5, 1.65)
+    if year:
+        ax.set_ylim(max(ax.get_ylim()[0], -100), min(ax.get_ylim()[1], 100))
     ax.set_title(title, fontsize=10.5)
     ax.grid(axis="x", visible=False)
 finish(fig, "worlds_controls", "The same worlds without trade, and without wars",
-       "Each dot is one world against its normal self. Line: middle.")
+       "Each dot is one world against its normal self. Line: middle. Changes above 100% are cut off.")
 for v in OFF:
     print("   takeoff reached", v, np.isfinite(OFF[v]).mean(), "median", np.nanmedian(OFF[v]))
 

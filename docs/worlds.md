@@ -9,7 +9,7 @@ same everywhere, and nobody steers.
 *World 5 at four dates. Colors are nations, dots are towns, lines are trade routes.*
 
 Each world was also run twice more from the same seed: once with trade closed, and once with wars switched
-off. To repeat it (about 6 minutes on 8 cores):
+off. To repeat it (about 4 minutes on 8 threads):
 
     cargo run --release -p econ-sim --example worlds -- OUT_DIR 64 2100
     python3 docs/tools/worlds.py OUT_DIR
@@ -19,17 +19,17 @@ A world stops 330 years after its first steam engine, or in 2097.
 ## The short version
 
 1. **For thousands of years nothing happens to income.** People get more numerous, not richer.
-2. **Then it all happens at once.** Industry begins in 51 of 64 worlds, in a middle year of 1245, but the date
-   ranges from about 120 to 2094. In the real world it was about 1770.
-3. **Knowledge beats gold.** The best sign of a rich future is how much a nation knows and how many people it
-   has when steam arrives. Being rich already says less.
-4. **Ideas spread faster every age.** Iron took 560 years to reach the middle nation, steam 62, computers 12.
-5. **Neighbors fight, whatever they trade.** Over half of all bordering pairs fight within a century. Trade
-   makes no visible difference.
-6. **Nations drift apart and stay apart.** The gap between them starts to open about 100 years after steam and is
-   still growing 300 years after.
-7. **War and trade do not decide when industry comes.** Shutting off either one gives a different world, but not
-   reliably an earlier or a later one.
+2. **Then it all happens at once.** Industry begins in 23 of 64 worlds by 2097, in a middle year of 1719. The first world gets there in 876.
+   In the real world it was about 1770.
+3. **War is what holds the world back.** Without wars 62 of 64 worlds industrialize, and those that do it either way do it about 350 years
+   earlier. This is the clearest result on this page.
+4. **Knowledge beats land.** The best sign of a rich future is how much a nation knows.
+5. **Ideas spread faster every age.** Iron took 540 years to reach the middle nation, steam 97, computers 8.
+6. **Empires come and go.** The largest nation usually holds 14% to 21% of all people before steam. After steam one power often takes half.
+7. **The gap between nations opens** about 100 years after steam and is still growing 300 years after.
+
+These numbers come from the version with alliances, faith, rebellions and rare disasters. Earlier versions of this page had empires with two
+thirds of all people, and an industrial age in 51 of 64 worlds. They also undercounted what trade is worth.
 
 ## A long wait, then a jump
 
@@ -45,9 +45,8 @@ children die, and income keeps rising.
 ![When industry begins](img/worlds_takeoff.png)
 
 The date is mostly luck and map. It needs coal, metal, enough people who can read, and a chain of earlier
-ideas, all in the same nation. 13 worlds never get there by 2097. So the model says an industrial age is
-likely in the end, and that there was nothing special about 1770. It cannot say whether that is true of our
-own world, because we only have one.
+ideas, all in the same nation. 41 worlds never get there by 2097. So in this model an industrial age is no matter of
+course: about one world in five has it by 1770. It cannot say whether that is true of our own world, because we only have one.
 
 ## How close is this to real history?
 
@@ -58,42 +57,41 @@ Lining up year zero with the first steam engine, and with 1770 in the real world
 | Years after steam | Richest large nation, simulated | Britain | United States |
 |---|---|---|---|
 | 0 | $2,000 | $2,900 | $2,700 |
-| 50 | $2,800 | $3,300 | $2,700 |
-| 100 | $3,900 | $5,800 | $4,800 |
-| 130 | $6,300 | $7,600 | $8,000 |
-| 180 | $15,100 | $11,100 | $15,200 |
-| 210 | $28,800 | $20,600 | $29,600 |
-| 250 | $72,100 | $38,600 | $57,000 |
+| 50 | $2,900 | $3,300 | $2,700 |
+| 100 | $4,100 | $5,800 | $4,800 |
+| 130 | $5,600 | $7,600 | $8,000 |
+| 180 | $15,700 | $11,100 | $15,200 |
+| 210 | $42,000 | $20,600 | $29,600 |
+| 250 | $90,900 | $38,600 | $57,000 |
 
 (The real numbers are read off the record between known years.)
 
-- **Good match:** the leader's path is close to the United States for 210 years. Britain starts richer than
-  nearly all simulated leaders, then falls inside their spread after about 100 years. Only the industrial start was tuned to a century of growth, not this path.
-- **Too fast later on.** After about 210 years the leader pulls ahead of any real country.
-- **The rest catch up too early.** World income after 180 years is $13,000 against a real $4,600. The real world
-  had colonies, world wars and decades of closed economies.
-- **Too few people.** Population grows 5 times in 250 years. The real world grew 9 times.
-- **Health improves too soon.** The model reaches a life expectancy of 49 after 130 years, where the real world
+- **Good match:** the leader's path stays near the United States for about 180 years, a little behind it at first. World population doubles in
+  about 140 years, as it really did, and income before steam sits at the real level. Only the industrial start was tuned to a century of
+  growth, not these paths.
+- **Too fast later on.** After about 200 years the leader pulls ahead of any real country.
+- **The rest catch up too early.** World income after 180 years is $12,500 against a real $4,600. The real world
+  had colonies and decades of closed economies.
+- **Too few people later.** Population grows 3 times in 250 years. The real world grew 9 times.
+- **Health improves too soon.** The model reaches a life expectancy of 45 after 130 years, where the real world
   was at 32. It also starts lower, at 24.
 
 ## Who gets rich?
 
 ![What the winners had](img/worlds_winners.png)
 
-This looks at 605 nations 50 years before steam, and asks what went with a high rank in income 150 years
+This looks at 278 nations 50 years before steam, and asks what went with a high rank in income 150 years
 after it.
 
-- **Technologies known (0.58), population (0.55), farmland (0.49), literacy and land (0.47)** are the strongest
-  signs. These come together: good soil feeds many people, and many people have more ideas.
-- **Income before steam (0.40)** matters less than those.
-- **Coal and ore (0.39)** help.
-- **A long coast is a bad sign (-0.40).** Here it mostly marks small nations on islands with little land. That is an
+- **Technologies known (0.44)** are the strongest sign, then **income before steam (0.38), literacy (0.37), population (0.33) and land (0.31)**.
+  These come together: good soil feeds many people, and many people have more ideas.
+- **Farmland (0.26) and coal and ore (0.23)** help.
+- **A long coast is a bad sign (-0.32).** Here it mostly marks small nations on islands with little land. That is an
   explanation we have not tested.
-- **Survival is close to random.** About 79% of nations still exist 150 years later. Size helps a little and
-  everything else is weak.
+- **Survival is close to random.** About 84% of nations still exist 150 years later. Size helps a little and
+  nothing else shows.
 
-The nation that led before steam is still in front 150 years later in 57% of worlds, and in about half after 300.
-An early lead is worth a lot, but it is far from safe.
+The large nation that led before steam is still in front 150 years later in only 6 of 20 worlds. An early lead is easily lost.
 
 These are links, not causes. The model does make literacy and population produce ideas, so part of the
 result was put in by hand.
@@ -107,43 +105,70 @@ result was put in by hand.
 This is the strongest way that societies touch each other. Contact, trade and schooling all carry ideas, and each
 gets better with time. In the real world, technologies took about 45 years on average to reach a country after they
 were invented, and newer ones went faster ([Comin and Hobijn](https://www.nber.org/papers/w12314)).
-The model gives 62 years for steam and 25 for electricity, so it is in the right range.
+The model gives 97 years for steam and 25 for electricity, so it is in the right range.
 
 ### Trade
 
-Trade is tiny for most of history: 0.5% of output in ancient times and 3% in the early modern age. It jumps with
-steamships and railways to 13%, then to 28% in the modern age.
+Trade is tiny for most of history: 0.3% of output in ancient times and 2.5% in the early modern age. It jumps with
+steamships and railways to 8%, then to 20% in the modern age.
 
 ### War
 
 ![Who fights whom](img/worlds_war.png)
 
-- **Distance decides.** 53% to 58% of pairs with a shared border fight within a century. Overseas it is about 10%.
-  Part of this is built in: neighbors trust each other less, and most armies cannot cross the sea.
-- **Trade does not show.** Pairs that trade a lot fight about as often as pairs that do not trade. This happens even though
+- **Half of all pairs that can reach each other fight within a century**, neighbors slightly more often (47% to 60%) than nations across the sea
+  (46% to 51%). Before alliances existed in the model, overseas wars were rare (10%). Now 37% of all wars are allies keeping their word.
+- **Trade does not bring peace.** Neighbors that trade a lot fight a little more often, not less. This happens even though
   the model has trade calm relations a little.
-- **Democracies hardly ever fight each other:** 0.6% a century, against 20% for pairs without a democracy.
-  This one was put in as an assumption, so it proves nothing.
-- **War fades with each age**, from 54% a century in ancient times to 8% in the modern age and under 1% in the AI
-  age. Armies cost more, land matters less, and nuclear weapons scare.
+- **Democracies fight each other less:** 27% a century, against 58% for pairs without a democracy. Alliances drag them in. Part of the
+  difference was put in as an assumption, so it proves little.
+- **War peaks in the early modern age** (63% a century) and falls to 40% in the modern age and 8% in the AI age. Armies cost more, land matters
+  less, and nuclear weapons scare.
 
 Researchers disagree about trade and peace in the real world. Sources are in
 [research/model_checks.md](research/model_checks.md).
 
 ![Does attacking pay](img/worlds_conquest.png)
 
-There were about 41,000 wars, most of them short (2 years) and most over territory (79%). Attackers gained land in
-72% of them. That is because they pick weak victims: three quarters of the wars had an attacker over five times as strong.
-Against an equal, attackers win land in only 5% of wars. Defenders almost never gain land, which is too rare.
+There were about 90,000 wars, counting each pair of enemies, and most were short (3 years). Attackers gained land in
+35% of them and defenders in 3%. Picking a weak victim works: against an enemy a third as strong or weaker, attackers win land in more than half of
+the wars, against an equal in 17%.
+
+| Why wars start | Share |
+|---|---|
+| An ally called | 37% |
+| Land | 27% |
+| Rivalry | 19% |
+| Resources | 9% |
+| Faith | 8% |
+
+One real encyclopedia of wars lists 7% as religious.
+
+### World wars, rebellions and faith
+
+Counted in 24 worlds from the stone age and 24 that start in 1850:
+
+| | Before 1000 | 1000 to 1800 | Steam age | Nuclear age |
+|---|---|---|---|---|
+| Wars per nation and century | 0.9 | 1.3 | 1.3 to 1.7 | 0.2 |
+| World wars per century | 0 | 1.2 | 1.1 to 2.0 | 0.3 to 0.5 |
+| Rebellions per nation and century | 2.5 | 4.3 | 2.4 to 3.3 | 1.0 to 1.3 |
+| People without religion | 0% | 0% | 1% to 10% | 16% to 40% |
+
+- **A world war** is one that draws in at least half of all nations and 60% of world output. The real steam age had two in 175 years, or more if you count the
+  wars of Napoleon.
+- **Rebels usually lose.** About 65% of rebellions are crushed, 20% end in a deal, 10% to 15% in independence and about 5% in a revolution.
+  Separatists are the most common kind. The real rate since 1945 is about 1.5 civil wars per country and century.
+- **Faith fades where people are rich and schooled**, and hardly anywhere else.
 
 ## The gap between nations
 
 ![The great divergence](img/worlds_gap.png)
 
-- Before steam the richest nation has about 1.7 times the income of the middle one. 150 years after, 2.6 times.
+- Before steam the richest nation has about 1.6 times the income of the middle one. 200 years after, nearly 5 times.
 - That first gap then shrinks again, because the middle nation catches up. The spread as a whole keeps
   growing, because some nations are left behind.
-- **Inside nations** inequality rises for about 150 years (Gini from 0.43 to 0.53) and then falls to 0.44.
+- **Inside nations** inequality rises for about 150 years (Gini from 0.41 to 0.52) and then falls to 0.46.
   Machine owners gain first. Wages, schools and taxes follow. Economists know this shape as the Kuznets curve. For the
   real world it is disputed, and since 1980 many rich countries have gone the other way.
 
@@ -162,7 +187,7 @@ richer countries. The model has too little of that.
 
 Chiefs give way to despots by 2000 BC, those to feudal lords and kings, and democracy comes with reading and income.
 The right edge misleads: worlds that industrialize early drop out of the count, so by 2000 it mostly shows the
-slow ones, where three quarters of people still live under a king.
+slow ones, where most people still live under a king.
 
 ## Does war or trade change the outcome?
 
@@ -170,19 +195,23 @@ slow ones, where three quarters of people still live under a king.
 
 Each dot compares a world with itself.
 
-- **Without trade**, income in the year 500 is about 11% lower (likely between 1% and 15%). This is the one clear effect.
-  Steam comes a middle 72 years later, but that could as well be zero: the likely range is 75 years earlier to
-  250 later.
-- **Without wars** nothing changes reliably. Some worlds gain a thousand years and others lose one.
+- **Without wars** 62 of 64 worlds industrialize by 2097, against 23 with them. Where both do, steam comes a middle 351 years earlier (likely
+  between 277 and 576). By the year 500 there are already 12% more people and income is 13% higher. War in this model burns roads, workshops and
+  people, breaks up trade, and cuts short the slow piling up of knowledge.
+- **But the model gives war no upside.** Some historians argue that rivalry between states pushed Europe to invent and to build strong states. If that is
+  right, this result is too strong.
+- **Without wars there are also fewer nations** (6 fewer in the year 500). New ones are mostly born when tired empires break up.
+- **Without trade**, income in the year 500 is about 11% lower (likely between 8% and 15%) and there are 6% fewer people. The date of steam does not change
+  reliably.
 - A small change early on sends a world down a different path. That is why single stories about why one nation
   took off should be read with care, and it is probably true of real history as well.
 
 ## What to be careful with
 
-- **One nation gets too big.** The largest holds about half of all people by 1000 BC and two thirds at steam. No real
-  state came close to that. Empires here do not break up often enough.
-- **At most 16 nations exist at a time.** The real world has about 200, so small states are missing.
-- The model has no colonies, slavery or religion-driven wars, all of which shaped the real gap between nations.
+- **One nation still gets too big after steam.** The largest holds about 56% of all people 150 years after. Before steam it is 14% to 27%, which fits
+  history, where the largest empires held very roughly a quarter to a third.
+- **At most 16 nations exist at a time.** The real world has about 200, so small states are missing. When all places are taken, rebels join a neighbor instead.
+- The model has no colonies or slavery, both of which shaped the real gap between nations.
 - Runs are only as good as their rules. Where a result follows from an assumption, the text above says so.
 - **A bug found this way:** in an earlier batch, one world of 64 ended with incomes in the quadrillions. A collapsing nation's
   mortgage write-offs fed on themselves. It is fixed and has a test. Extreme worlds are a good way to find such things.
