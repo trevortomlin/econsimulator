@@ -1,6 +1,6 @@
 """Draws the replay, experiment and America charts: `charts.py RESULTS_DIR`.
 
-RESULTS_DIR holds replay.csv, the tables whatif.md, models.md and future.md, and the folder am/
+RESULTS_DIR holds replay.csv, abroad.csv, sens_*.csv, the tables whatif.md, models.md and future.md, and the folder am/
 with the files of the `america` example. docs/README.md lists the commands.
 """
 import csv
@@ -20,10 +20,10 @@ PERIODS = {"gilded": "1870 to 1913, before the Fed", "depression": "1925 to 1945
 
 # --- Replays ---------------------------------------------------------------------------------
 
-def replays():
+def replays(name):
     """Per period and series: years, real values and simulated values [seed, year]."""
     raw = {}
-    with open(SRC / "replay.csv") as f:
+    with open(SRC / name) as f:
         for r in csv.DictReader(f):
             raw.setdefault((r["period"], r["series"]), {}).setdefault(int(r["seed"]), []).append(
                 (int(r["year"]), float(r["real"]), float(r["simulated"])))
@@ -34,7 +34,8 @@ def replays():
     return out
 
 
-REPLAY = replays()
+REPLAY = replays("replay.csv")
+ABROAD = replays("abroad.csv")
 
 
 def compare(name, series, title, note, share=True, label=None, log=False):
@@ -117,6 +118,63 @@ def scorecard():
 
 
 scorecard()
+
+
+def abroad():
+    """Countries that were never used to adjust the model."""
+    names = {"britain": "Britain 1920 to 1938", "germany": "Germany 1925 to 1938",
+             "japan": "Japan 1985 to 2019", "russia": "Russia 1989 to 2008"}
+    fig, axes = plt.subplots(2, 4, figsize=(12.5, 6.2))
+    for col, (p, title) in enumerate(names.items()):
+        for ax, s in zip(axes[:, col], ("real_gdp_per_head", "unemployment")):
+            years, real, sim = ABROAD[p, s]
+            lo, mid, hi = np.percentile(sim, [10, 50, 90], axis=0)
+            ax.fill_between(years, lo, hi, color=BLUE, alpha=0.18, lw=0)
+            ax.plot(years, mid, color=BLUE, label="Simulated, middle of 20 worlds")
+            ax.plot(years, real, color=ORANGE, label="Record")
+            ax.xaxis.set_major_locator(matplotlib.ticker.MaxNLocator(4, integer=True))
+            if s == "unemployment":
+                pct(ax)
+                ax.set_ylim(0)
+        axes[0, col].set_title(title, fontsize=10.5)
+    axes[0, 0].set_ylabel("Income, first year = 100")
+    axes[1, 0].set_ylabel("Unemployment")
+    fig.legend(*axes[0, 0].get_legend_handles_labels(), loc="upper left", ncol=2, fontsize=9.5,
+               bbox_to_anchor=(0.005, 1 - 0.68 / 6.2))
+    finish(fig, "replay_abroad", "The fair test: countries the model was not adjusted on",
+           "Their own policies and shocks, with strengths fitted to the United States. Shaded: 8 of 10 worlds.", 1.15)
+    for (p, s), (years, real, sim) in ABROAD.items():
+        if (np.diff(years) == 1).all():
+            gap = np.median(np.sqrt(((sim - real) ** 2).mean(1)))
+            both = np.median([np.corrcoef(np.diff(real), np.diff(x))[0, 1] for x in sim])
+            print(f"   {p:8} {s:20} gap {gap:.3f} together {both:+.2f}")
+
+
+abroad()
+
+
+def sensitivity():
+    """In how many random settings of the guesses each conclusion holds."""
+    rows = []
+    for part in ("america", "money", "worlds", "steam"):
+        for line in (SRC / f"sens_{part}.md").read_text().splitlines()[2:]:
+            c = [x.strip() for x in line.strip("| ").split("|")]
+            rows.append((c[0], float(c[2].strip("%"))))
+    rows.sort(key=lambda r: r[1])
+    fig, ax = plt.subplots(figsize=(10, 0.36 * len(rows) + 1.5))
+    for y, (_, share) in enumerate(rows):
+        ax.barh(y, share, color=BLUE if share >= 90 else "#b5b5b5", height=0.62)
+        ax.text(share + 1, y, f"{share:.0f}%", va="center", fontsize=9.5)
+    ax.axvline(50, color=SOFT, lw=1, ls=(0, (4, 3)))
+    ax.set_yticks(range(len(rows)), [r[0] for r in rows], color=INK)
+    ax.set_xlim(0, 108)
+    ax.set_xticks([0, 25, 50, 75, 100], ["0%", "25%", "50%", "75%", "100%"])
+    ax.grid(axis="y", visible=False)
+    finish(fig, "sensitivity", "Which conclusions survive when every guess is wrong at once",
+           "Share of 64 random settings where it holds. Blue: 90% or more. Dashed: a coin toss.")
+
+
+sensitivity()
 
 
 # --- Experiments -----------------------------------------------------------------------------

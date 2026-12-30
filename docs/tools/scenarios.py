@@ -53,7 +53,7 @@ def work():
 
 
 def world():
-    groups = ["War and peace", "Faith", "Rebellion and rulers", "Nature", "Crowds and money", "Everything at once"]
+    groups = ["War and peace", "Empire and slavery", "Faith", "Rebellion and rulers", "Nature", "Crowds and money", "Everything at once"]
     data = rows(groups, late=False)
     data = [r for r in data if r["world"] != "World of 2025"]
     data.sort(key=lambda r: float(r["Income"]))

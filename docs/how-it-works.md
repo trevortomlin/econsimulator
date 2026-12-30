@@ -53,8 +53,23 @@ Invented worlds make their own trouble. Replays of real history take theirs from
 - **People are not calculators.** Crazes push up confidence until they crash, fear jumps borders, riots spread to the next region, and
   moods swing without a reason.
 
-Five sliders under **Faith and war** scale all of it from 0 to 5, and 28 events can be set off by hand.
+Five sliders under **Faith and war** scale all of it from 0 to 5, and 29 events can be set off by hand.
 `cargo run --release -p econ-sim --example turmoil` counts how often things happen, to compare with real rates.
+
+## Empires, slavery, rivals and borrowed cures
+
+Also only in invented worlds. Sources and sizes are in [research/slumps_empires.md](research/slumps_empires.md).
+
+- **Rivalry.** A hostile neighbor of equal strength speeds up research, so war has an upside next to its costs.
+- **Colonies.** Land taken overseas by a more advanced seafaring nation becomes a colony. It pays tribute, gets fewer schools and is
+  angrier. The policy "Rule over colonies" sets how hard it is squeezed. After radio colonies want out.
+- **Slavery.** Where the law allows it, captives of war are enslaved and seafaring nations ship people from weaker coasts. Owners take half
+  their pay. Slavery fades between steam and electricity, or sooner if the law ends it.
+- **Medicine travels** ahead of wealth, along ships, wires and open borders.
+- **Nations.** People of another culture put up with foreign rule until most of them can read. That is what breaks up empires after steam.
+
+Once AI exists, in America too, owners use part of their gains to weaken taxes on wealth, compute and automation. Limits on campaign money and
+angry voters hold them back. Strong unions strike against machines while many are out of work.
 
 ## Rules that never bend
 
@@ -68,12 +83,13 @@ Five sliders under **Faith and war** scale all of it from 0 to 5, and 28 events 
 
 Nobody scripts a recession. A shock (a crash, bank losses, an oil price) lowers confidence. People hold on to
 cash, stock piles up, firms cut jobs, and joblessness lowers confidence again. Prices fall, which makes debts
-heavier. Loans go bad, banks fail, depositors run. It ends when rates fall, stocks run down, the state
+heavier. Loans go bad, banks fail, depositors run. After a banking crisis households and firms stay careful for years, and people who are out
+of work for long become hard to hire. It ends when rates fall, stocks run down, the state
 spends, or debts are written off.
 
 ## Government
 
-There are 280 policies, each one number, so any of them can be changed at any date and replayed. Governments set
+There are 282 policies, each one number, so any of them can be changed at any date and replayed. Governments set
 them on their own by type and situation until you take one over. 209 of them are laws and programs
 in one table, `crates/sim/src/rules.rs`: what the rule touches, how strongly, how many years it takes, and
 whether the size comes from a study or is a judgment. 33 have a study behind the size.
@@ -102,7 +118,9 @@ the more is built. Brain implants and slower aging are optional.
 | `society.rs` | State budgets, births, moving, unrest, reform, research |
 | `relations.rs` | Exploration, settlement, trade, war, hazards |
 | `turmoil.rs` | Faith, leaders, alliances, world wars, rebellions, crazes, rare disasters |
-| `scenarios.rs` | 71 ready-made stories |
+| `empire.rs` | Colonies, slavery, rivalry, medicine that travels |
+| `guess.rs` | Every strength that no source pins down, in one table |
+| `scenarios.rs` | 80 ready-made stories, and the program behind stories of your own |
 | `fast.rs` | Quick powers for whole lists of numbers |
 | `policy.rs`, `rules.rs` | All policies, and what each law does |
 | `history.rs` | Replays of real periods and their scores |
@@ -113,3 +131,8 @@ the more is built. Brain implants and slower aging are optional.
 
 All in `crates/sim/src`. `crates/sim/examples` has the programs behind the results, and
 `crates/sim/tests` the tests.
+
+## How much rests on guesses
+
+29 strengths have no source. They sit in one table, `guess.rs`, so that a program can shake all of them at once and count which conclusions
+survive. The result is in [experiments.md](experiments.md#which-conclusions-survive).
