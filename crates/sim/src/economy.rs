@@ -4,6 +4,7 @@
 //! `Nation::money` and `Nation::money_issued` must therefore always agree.
 
 use crate::fast::{pow_all, pow_each};
+use crate::guess::G;
 use crate::policy::{Gov, P};
 use crate::rules::Ch;
 use crate::tech::{has, ALL, T, TECHS};
@@ -489,7 +490,7 @@ impl Nation {
         // Some people are always between jobs, more so where work means a payroll.
         let settled = mix(0.985, 0.947, m);
         let work = self.work_share();
-        let (mut raises, mut raised) = (0.0, 1e-9);
+        let (mut raises, mut raised, mut short) = (0.0, 1e-9, 0.0);
         let mut fills = vec![[0.0f64; NW]; nr];
         for (ri, r) in regs.iter_mut().enumerate() {
             let heads: [f64; NW] = std::array::from_fn(|c| {
@@ -543,7 +544,7 @@ impl Nation {
                 let was = r.employed[c];
                 let found = (willing - was).max(0.0) * ease(0.5, dt);
                 let ready = willing.min((was + found).max(0.96 * willing));
-                let willing = mix(willing, ready, m);
+                let willing = mix(willing, ready, m) * (1.0 - m * self.scarred);
                 // Short staff means overtime, up to a point.
                 let got = if need > willing {
                     let most = 0.13 * m + 1e-9;
@@ -552,6 +553,7 @@ impl Nation {
                 } else {
                     need
                 };
+                short += (need - willing).max(0.0);
                 let fill = if need > 1e-9 { got / need } else { 1.0 };
                 fills[ri][c] = fill;
                 r.employed[c] = got.min(willing);
@@ -609,6 +611,18 @@ impl Nation {
             r.forest += (0.03 * r.forest * (1.0 - r.forest / r.forest_max.max(0.01))) * dt;
         }
 
+        // Skills and contacts fade in people who stay out of work. A boom brings them back sooner.
+        let heads: f64 = regs.iter().flat_map(|r| r.labor).sum::<f64>().max(1.0);
+        let busy: f64 = regs.iter().flat_map(|r| r.employed).sum();
+        let out = 0.55 * (settled - busy / heads - self.guess.of(G::ScarFrom)).clamp(0.0, 0.2);
+        self.scarred += self.guess.of(G::ScarIn) * (out - self.scarred).max(0.0) * dt
+            - self.scarred
+                * ease(
+                    self.guess.of(G::ScarOut)
+                        + self.guess.of(G::ScarBoom) * (short / heads).min(0.2),
+                    dt,
+                );
+
         // Next year's raise is guessed from recent raises and from prices.
         // People expect the inflation target while the central bank keeps close to it. Under gold
         // they expect prices to stay where they are.
@@ -623,7 +637,10 @@ impl Nation {
         let steady = 0.6 * self.rate_grip() * m * (-miss / 0.03).exp();
         let anchor = steady.max(0.8 * gold);
         let expected = self.inflation + (target - self.inflation) * anchor;
-        let usual = 0.5 * (1.0 - 0.6 * gold) * raises / raised / dt + 0.5 * expected;
+        // Where unions are strong, contracts raise pay with prices that run ahead of it.
+        let chase =
+            self.guess.of(G::PayChase) * unions * m * (self.inflation - target).clamp(0.0, 0.1);
+        let usual = 0.5 * (1.0 - 0.6 * gold) * raises / raised / dt + 0.5 * expected + chase;
         // Firms whose profits are squeezed give smaller raises, and the reverse.
         let fair: f64 = (0..NG)
             .map(|s| self.flows.sector[s] * (1.0 - alpha[s]) * (1.0 - general))
@@ -919,6 +936,10 @@ impl Nation {
             P::AiOfficeCap,
         ];
         let office = self.rules.times(Ch::OfficeAiLimit);
+        // Unions strike against machines when many have just lost their jobs.
+        let labor: f64 = regs.iter().flat_map(|r| r.labor).sum::<f64>().max(1.0);
+        let lost = (self.flows.jobless / labor - self.usual_jobless).clamp(0.0, 0.1) * 10.0;
+        let calm = (1.0 - self.guess.of(G::Strikes) * self.p(P::Unions) * lost).max(0.1);
         for s in 0..NG {
             for c in 0..NW {
                 let cost = ai_cost * (1.0 + self.p(P::AutomationTax));
@@ -930,6 +951,7 @@ impl Nation {
                 let goal = goal * if s == SERVICE { 0.8 } else { 1.0 };
                 let speed = 0.22
                     * cx.ai.adoption
+                    * calm
                     * (1.0 - 0.9 * self.p(P::AiSlowdown))
                     * self
                         .rules
@@ -954,6 +976,7 @@ impl Nation {
         }
         let m = w.modern;
         self.run_mood(regs, dt);
+        self.take_tribute(regs);
         let hoard = self.hoarding();
         let mut gov = [0.0f64; NG];
         self.run_budget(regs, &mut w, &mut gov, cx.year, dt);
@@ -1000,6 +1023,7 @@ impl Nation {
         let real = (self.policy_rate - self.inflation).clamp(-0.05, 0.12);
         let thrift = (1.0 + 12.0 * m * (real - 0.015)).max(0.2);
         let spend_ease = ease(0.94, dt);
+        let caution = self.caution();
         for (ri, r) in regs.iter_mut().enumerate() {
             for c in 0..NC {
                 let q = &mut r.pop[c];
@@ -1024,7 +1048,13 @@ impl Nation {
                 q.money -= save;
                 q.equity += save / share_price;
                 saved += save;
-                let rest = extra - save;
+                let aside = ((extra - save) * caution)
+                    .min((q.money - save) * 0.5)
+                    .max(0.0);
+                q.money -= aside;
+                q.equity += aside / share_price;
+                saved += aside;
+                let rest = extra - save - aside;
                 let b = &mut budgets[ri][c];
                 if need > 0.0 {
                     b[FOOD] = basic * food_need / need;
@@ -1075,7 +1105,10 @@ impl Nation {
         let controls = self.p(P::PriceControls);
         let mut fill = [0.0; NG];
         let mut sold = [0.0; NG];
-        for g in 0..NG {
+        // Energy clears first, because sellers of other goods pass on what it costs them.
+        for g in [
+            ENERGY, FOOD, WOOD, METAL, MANUF, MACHINE, SERVICE, KNOW, COMPUTE,
+        ] {
             if !w.avail[g] {
                 continue;
             }
@@ -1106,6 +1139,12 @@ impl Nation {
                 rate * (1.0 - 0.95 * controls)
             } else {
                 rate
+            };
+            let rate = if g == ENERGY {
+                rate
+            } else {
+                let dearer = (self.price[ENERGY] / p[ENERGY]).ln().clamp(-0.3, 0.3);
+                rate + self.guess.of(G::EnergyPass) * m * INPUTS[g][ENERGY] * dearer
             };
             // Sellers hold out rather than give goods away, and buyers have limits too.
             let (low, high) = if g == FOOD {
@@ -1220,7 +1259,10 @@ impl Nation {
         // Firms borrow against their equipment because loans cost less than their own money.
         let gear = 0.59 * m * m * mood * (1.0 - 0.8 * self.panic);
         let cash_need = 0.08 * self.hoarding();
-        let (nerve, borrow_ease) = (mood.powf(1.1), ease(0.3, dt));
+        let calm = 1.0
+            - m * (self.guess.of(G::WaryFirms) * self.wary
+                + self.guess.of(G::DearFirms) * (self.felt_rate - 0.025).clamp(0.0, 0.12));
+        let (nerve, borrow_ease) = (mood.powf(1.1) * calm.max(0.2), ease(0.3, dt));
         for f in &mut self.firms {
             let s = f.sector as usize;
             // Exports leave the warehouse and are paid for.
@@ -1280,7 +1322,11 @@ impl Nation {
         let ai_bill = w.compute_need * self.plan_price[COMPUTE] * fill[COMPUTE];
         let ai_base: f64 = (0..NG).map(|s| w.firms.labor[s] * self.ai_share(s)).sum();
         let auto_tax = self.p(P::AutomationTax);
-        let (ptax, ctax) = (self.p(P::ProfitTax) * w.tax_reach, self.p(P::ComputeTax));
+        // Computing can be done anywhere, so a high tax at home sends part of the profit abroad on
+        // paper.
+        let ctax = self.p(P::ComputeTax);
+        let ctax = ctax * (1.0 - 0.8 * ctax);
+        let ptax = self.p(P::ProfitTax) * w.tax_reach;
         let national = self.p(P::NationalizeAi);
         let (mut dividends, mut ai_dividends, mut state) = (0.0, 0.0, 0.0);
         let owned = self.p(P::StateOwnership);
@@ -1738,7 +1784,8 @@ impl Nation {
             self.flows.jobless / l.max(1.0) - self.usual_jobless.max(least)
         };
         // Under political pressure it lets real rates fall when prices rise.
-        let firm = 0.5 - 1.5 * (self.p(P::FedPressure) - crate::local::now(P::FedPressure));
+        let pressed = self.p(P::FedPressure) - crate::local::now(P::FedPressure);
+        let firm = if gap > 0.0 { 0.5 - 1.5 * pressed } else { 0.5 };
         let steered =
             (0.012 + self.inflation + firm * gap - slack.clamp(-0.02, 0.2)).clamp(0.0, 0.6);
         // A central bank tightens through its rate, by four points for a shock of 10%.
@@ -1760,8 +1807,10 @@ impl Nation {
             let trend = self.usual_growth.clamp(0.0, 0.05);
             // Without a central bank the supply grows by a fixed rule.
             let steady = 0.03;
-            let active =
-                (target + trend - 0.7 * gap + 0.6 * slack.clamp(0.0, 0.1)).clamp(-0.06, 0.12);
+            let active = (target + trend
+                - self.guess.of(G::MoneyGap) * gap * (1.0 - self.guess.of(G::Tolerance) * pressed)
+                + self.guess.of(G::MoneySlack) * slack.clamp(0.0, 0.1))
+            .clamp(-0.06, 0.12);
             // Loans and bonds bought by banks create money too, so a central bank makes room for
             // them or fills the gap when they shrink.
             let bonds: f64 = self.banks.iter().map(|b| b.bonds).sum();
@@ -1769,7 +1818,7 @@ impl Nation {
             // In a slump it lets much of the new money through. Near full employment it takes
             // back nearly all of it. Money that disappears is always replaced.
             let offset = if made > 0.0 {
-                (0.89 - 10.0 * slack.max(0.0)).max(0.3)
+                (0.89 - self.guess.of(G::LetThrough) * slack.max(0.0)).max(0.0)
             } else {
                 0.89
             };

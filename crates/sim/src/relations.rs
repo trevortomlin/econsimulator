@@ -2,6 +2,7 @@
 //! secession, disease and disasters.
 
 use crate::economy::{modernity, transport_tech, Work};
+use crate::guess::G;
 use crate::map::{distance, neighbors, Terrain, NONE};
 use crate::policy::{Gov, P};
 use crate::tech::{era_of, has, T};
@@ -15,15 +16,6 @@ const FREIGHT: [f64; NG] = [1.2, 1.6, 0.9, 1.1, 0.6, 0.7, 0.0, 0.3, 0.2];
 /// How much buyers care for foreign makes of a good that is also made at home. Cars and clothes
 /// differ by maker, grain and coal hardly do.
 const VARIETY: [f64; NG] = [0.3, 0.1, 0.4, 0.5, 1.0, 1.0, 0.0, 0.3, 0.3];
-
-/// How much a fall in the share spent at home raises productivity. One sector without traded parts
-/// gives about 0.2, many sectors with traded parts several times that (Costinot and
-/// Rodriguez-Clare 2014). Replays leave it out, since their productivity comes from the record.
-const TRADE_GAIN: f64 = 0.8;
-
-/// Output an autocracy loses in the long run. Countries that turn democratic are about 20% richer
-/// after 25 years (Acemoglu, Naidu, Restrepo and Robinson 2019).
-const AUTOCRAT: f64 = 0.17;
 
 fn war_tech(tech: u64) -> f64 {
     [
@@ -211,6 +203,10 @@ impl World {
         if self.regions[from].people() < 4000.0 || self.rng.f() > rate {
             return;
         }
+        let overseas = !self.regions[to]
+            .neighbors
+            .iter()
+            .any(|&q| self.regions[q as usize].owner == id);
         let natives = std::mem::take(&mut self.regions[to].natives);
         let mut movers = [Pop::default(); NC];
         for c in 0..NC {
@@ -238,6 +234,8 @@ impl World {
         r.wage = wage;
         r.literacy = literacy * 0.7;
         r.immunity = immunity;
+        r.enslaved = 0.0;
+        r.colony = overseas && natives > settlers;
         r.religion = religion;
         let k = (settlers / (settlers + natives).max(1.0)) as f32;
         for (x, y) in r.culture.iter_mut().zip(culture) {
@@ -439,8 +437,8 @@ impl World {
                 // Rulers whom nobody can vote out protect their friends from rivals.
                 let closed = (n.gov == Gov::Authoritarian) as u8 as f64;
                 let years = 1.0 - (-n.gov_age / 20.0).exp();
-                let goal = (1.0 - abroad.clamp(0.0, 0.5)).powf(-TRADE_GAIN)
-                    * (1.0 - AUTOCRAT * closed * years);
+                let goal = (1.0 - abroad.clamp(0.0, 0.5)).powf(-n.guess.of(G::TradeGain))
+                    * (1.0 - n.guess.of(G::Autocrat) * closed * years);
                 n.variety += (goal - n.variety) * ease(0.3, dt);
             }
         }
@@ -501,7 +499,7 @@ impl World {
                 let reach = border[i][j]
                     || (has(self.nations[i].tech, T::Navigation)
                         && has(self.nations[j].tech, T::Navigation));
-                if new > -0.3 || !reach || self.at_war(i as u8, j as u8) {
+                if !reach || self.at_war(i as u8, j as u8) {
                     continue;
                 }
                 if self.allied(i, j) {
@@ -517,6 +515,11 @@ impl World {
                 };
                 let (oi, oj) = (odds(i, j), odds(j, i));
                 let (x, y, edge) = if oi > oj { (i, j, oi) } else { (j, i, oj) };
+                let empire = !border[i][j] && self.prey(x, y, edge);
+                if new > -0.3 && !empire {
+                    continue;
+                }
+                let new = if empire { new.min(-0.4) } else { new };
                 let edge = edge.min(4.0);
                 let atom =
                     has(self.nations[i].tech, T::Nuclear) && has(self.nations[j].tech, T::Nuclear);
@@ -535,7 +538,11 @@ impl World {
                     * (2.0 * self.nations[x].p(P::Aggression))
                     * (1.0 - 0.6 * self.turmoil.league);
                 if self.rng.f() < rate {
-                    self.declare(x, y);
+                    if empire {
+                        self.go_to_war(x, y, WarCause::Empire);
+                    } else {
+                        self.declare(x, y);
+                    }
                 }
             }
         }
@@ -723,7 +730,13 @@ impl World {
                 .filter(|&&x| self.hexes[x as usize].owner as usize == foe)
                 .count();
             if held * 2 > self.regions[r].hexes.len() {
+                let colony = self.becomes_colony(r, o, foe);
                 self.transfer(r, foe);
+                self.regions[r].colony = colony;
+                // Victors have always led away captives, where their law let them.
+                let captive = 0.4 * self.nations[foe].p(P::Slavery);
+                let x = &mut self.regions[r].enslaved;
+                *x = x.max(captive);
                 taken[(foe == b) as usize] += 1;
             } else if held > 0 {
                 self.claim(r, o as u8);
@@ -931,6 +944,10 @@ impl World {
         n.flows.education = old.flows.education;
         n.flows.health = old.flows.health;
         n.legitimacy = 0.75;
+        n.guess = old.guess;
+        n.cures = old.cures;
+        (n.scarred, n.wary, n.felt_rate) = (old.scarred, old.wary, old.felt_rate);
+        n.lobby = old.lobby;
         (n.faith, n.zeal, n.learning) = (old.faith, old.zeal, old.learning);
         if slot == self.nations.len() {
             self.nations.push(n);
@@ -950,6 +967,7 @@ impl World {
             self.transfer(g, slot);
             let r = &mut self.regions[g];
             r.unrest = 0.2;
+            r.colony = false;
             r.culture = [0.0; MAXN];
             r.culture[slot] = 0.8;
             r.culture[from] += 0.2;

@@ -197,3 +197,133 @@ fn events_are_saved_and_replayed() {
         format!("{:?}", t.world.regions)
     );
 }
+
+#[test]
+fn slavery_ends_within_years_where_the_law_ends_it() {
+    let play = |legal: f64| {
+        let mut w = World::new(&small(Start::StoneAge, 3));
+        // Nations born in a revolt would make laws of their own.
+        (w.chaos.revolt, w.chaos.war) = (0.0, 0.0);
+        for n in &mut w.nations {
+            n.overrides[P::Slavery as usize] = Some(legal);
+        }
+        run_to(&mut w, 1.0);
+        for r in w.regions.iter_mut().filter(|r| r.owner != NONE) {
+            r.enslaved = 0.3;
+        }
+        run_to(&mut w, 40.0);
+        check(&w, "slavery");
+        let all = w.regions.iter().filter(|r| r.owner != NONE);
+        all.map(|r| r.enslaved).fold(0.0, f64::max)
+    };
+    assert!(play(1.0) > 0.15);
+    assert_eq!(play(0.0), 0.0);
+}
+
+#[test]
+fn colonies_pay_tribute_and_the_books_balance() {
+    // One nation takes a colony by hand, and the two worlds differ only in how it is ruled.
+    let play = |rule: f64| {
+        let mut w = World::new(&small(Start::Industrial, 2));
+        let n = &mut w.nations[0];
+        n.overrides[P::ColonyRule as usize] = Some(rule);
+        let home = n.capital;
+        let id = w.regions.iter().position(|r| r.owner == 0 && r.id != home);
+        let id = id.unwrap();
+        w.regions[id].colony = true;
+        let end = w.year + 25.0;
+        run_to(&mut w, end);
+        check(&w, "colony");
+        (
+            w.regions[id].literacy,
+            w.regions[id].colony,
+            w.nations[0].stats.clone(),
+        )
+    };
+    let (squeezed, equal) = (play(1.0), play(0.0));
+    if squeezed.1 && equal.1 {
+        assert!(squeezed.0 < equal.0, "{} {}", squeezed.0, equal.0);
+    }
+    assert!(squeezed.2 != equal.2);
+}
+
+#[test]
+fn a_scramble_makes_colonies_overseas() {
+    let mut w = World::new(&Base::Industrial.config(1));
+    let strongest = (0..w.nations.len())
+        .max_by(|&a, &b| {
+            let size = |i: usize| w.nations[i].flows.gdp * w.nations[i].exchange;
+            size(a).total_cmp(&size(b))
+        })
+        .unwrap();
+    w.cause(strongest, Happening::Scramble);
+    let won = w.regions.iter().filter(|r| r.colony);
+    assert!(won.clone().count() > 0);
+    assert!(won.clone().all(|r| r.owner as usize == strongest));
+    let end = w.year + 5.0;
+    run_to(&mut w, end);
+    check(&w, "scramble");
+}
+
+#[test]
+fn poor_nations_learn_cures_from_rich_ones() {
+    let mut w = World::new(&small(Start::Modern, 4));
+    // One nation forgets its science but keeps in touch with the others.
+    w.nations[1].tech &= 0xffff;
+    w.nations[1].cures = 0.0;
+    let end = w.year + 30.0;
+    run_to(&mut w, end);
+    assert!(w.nations[1].cures > 0.1, "{}", w.nations[1].cures);
+}
+
+#[test]
+fn guesses_change_the_result_and_reach_new_nations() {
+    use econ_sim::guess::{Guesses, G};
+    let run = |times: f64| {
+        let mut guess = Guesses::default();
+        guess.set(G::Rivalry, times);
+        let mut w = World::new(&Config {
+            guess,
+            ..small(Start::StoneAge, 6)
+        });
+        run_to(&mut w, 500.0);
+        assert!(w.nations.iter().all(|n| n.guess == guess));
+        w
+    };
+    assert_ne!(people(&run(1.0)), people(&run(1.5)));
+}
+
+#[test]
+fn a_story_of_your_own_is_compared_with_the_usual_course() {
+    use econ_sim::scenarios::try_out;
+    use econ_sim::stats::S;
+    use std::sync::atomic::{AtomicBool, AtomicUsize};
+    let (done, stop) = (AtomicUsize::new(0), AtomicBool::new(false));
+    let run = |moves: &[(f64, Move)], stop: &AtomicBool| {
+        try_out(
+            Base::Modern,
+            moves,
+            &[S::GdpPerHead, S::TradeShare],
+            2,
+            &done,
+            stop,
+        )
+    };
+    let same = run(&[], &stop);
+    assert!(same.changes.iter().flatten().flatten().all(|x| *x == 0.0));
+    let closed = run(&[(1.0, Move::All(P::Openness, 0.0))], &stop);
+    assert_eq!(closed.worlds, 2);
+    assert!(closed.changes[1].last().unwrap()[1] < -0.02);
+    stop.store(true, std::sync::atomic::Ordering::Relaxed);
+    assert_eq!(run(&[], &stop).worlds, 0);
+}
+
+#[test]
+fn owners_weaken_laws_that_cost_them() {
+    let mut w = World::new(&Base::America.config(1));
+    w.nations[0].overrides[P::WealthTax as usize] = Some(0.03);
+    run_to(&mut w, 2040.0);
+    let n = &w.nations[0];
+    assert!(n.lobby > 0.0);
+    assert!(n.p(P::WealthTax) < 0.03, "{}", n.p(P::WealthTax));
+}

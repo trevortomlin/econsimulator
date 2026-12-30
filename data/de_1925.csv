@@ -1,0 +1,34 @@
+series,country,year,value,unit,quality,source
+real_gdp_per_head,DEU,1925,5630.0,international dollars,estimate,Maddison via Our World in Data https://ourworldindata.org/grapher/gdp-per-capita-maddison
+real_gdp_per_head,DEU,1926,5746.0,international dollars,estimate,Maddison via Our World in Data https://ourworldindata.org/grapher/gdp-per-capita-maddison
+real_gdp_per_head,DEU,1927,6282.0,international dollars,estimate,Maddison via Our World in Data https://ourworldindata.org/grapher/gdp-per-capita-maddison
+real_gdp_per_head,DEU,1928,6519.0,international dollars,estimate,Maddison via Our World in Data https://ourworldindata.org/grapher/gdp-per-capita-maddison
+real_gdp_per_head,DEU,1929,6457.0,international dollars,estimate,Maddison via Our World in Data https://ourworldindata.org/grapher/gdp-per-capita-maddison
+real_gdp_per_head,DEU,1930,6333.0,international dollars,estimate,Maddison via Our World in Data https://ourworldindata.org/grapher/gdp-per-capita-maddison
+real_gdp_per_head,DEU,1931,5821.0,international dollars,estimate,Maddison via Our World in Data https://ourworldindata.org/grapher/gdp-per-capita-maddison
+real_gdp_per_head,DEU,1932,5359.0,international dollars,estimate,Maddison via Our World in Data https://ourworldindata.org/grapher/gdp-per-capita-maddison
+real_gdp_per_head,DEU,1933,5668.0,international dollars,estimate,Maddison via Our World in Data https://ourworldindata.org/grapher/gdp-per-capita-maddison
+real_gdp_per_head,DEU,1934,6150.0,international dollars,estimate,Maddison via Our World in Data https://ourworldindata.org/grapher/gdp-per-capita-maddison
+real_gdp_per_head,DEU,1935,6567.0,international dollars,estimate,Maddison via Our World in Data https://ourworldindata.org/grapher/gdp-per-capita-maddison
+real_gdp_per_head,DEU,1936,7095.0,international dollars,estimate,Maddison via Our World in Data https://ourworldindata.org/grapher/gdp-per-capita-maddison
+real_gdp_per_head,DEU,1937,7468.0,international dollars,estimate,Maddison via Our World in Data https://ourworldindata.org/grapher/gdp-per-capita-maddison
+real_gdp_per_head,DEU,1938,7960.0,international dollars,estimate,Maddison via Our World in Data https://ourworldindata.org/grapher/gdp-per-capita-maddison
+unemployment,DEU,1929,0.096,fraction; basis not stated,estimate,https://en.wikipedia.org/wiki/Great_Depression_in_Germany
+unemployment,DEU,1930,0.157,fraction; basis not stated,estimate,https://en.wikipedia.org/wiki/Great_Depression_in_Germany
+unemployment,DEU,1931,0.24,fraction; basis not stated,estimate,https://en.wikipedia.org/wiki/Great_Depression_in_Germany
+unemployment,DEU,1932,0.3,fraction; basis not stated,estimate,https://en.wikipedia.org/wiki/Great_Depression_in_Germany
+unemployment,DEU,1933,0.26,fraction; basis not stated,estimate,https://en.wikipedia.org/wiki/Great_Depression_in_Germany
+policy_rate,DEU,1925,0.0916,fraction; Reichsbank discount rate; mean of months,measured,NBER via FRED https://fred.stlouisfed.org/data/M13015DEM156NNBR.txt
+policy_rate,DEU,1926,0.0674,fraction; Reichsbank discount rate; mean of months,measured,NBER via FRED https://fred.stlouisfed.org/data/M13015DEM156NNBR.txt
+policy_rate,DEU,1927,0.0583,fraction; Reichsbank discount rate; mean of months,measured,NBER via FRED https://fred.stlouisfed.org/data/M13015DEM156NNBR.txt
+policy_rate,DEU,1928,0.07,fraction; Reichsbank discount rate; mean of months,measured,NBER via FRED https://fred.stlouisfed.org/data/M13015DEM156NNBR.txt
+policy_rate,DEU,1929,0.0712,fraction; Reichsbank discount rate; mean of months,measured,NBER via FRED https://fred.stlouisfed.org/data/M13015DEM156NNBR.txt
+policy_rate,DEU,1930,0.0493,fraction; Reichsbank discount rate; mean of months,measured,NBER via FRED https://fred.stlouisfed.org/data/M13015DEM156NNBR.txt
+policy_rate,DEU,1931,0.0692,fraction; Reichsbank discount rate; mean of months,measured,NBER via FRED https://fred.stlouisfed.org/data/M13015DEM156NNBR.txt
+policy_rate,DEU,1932,0.0522,fraction; Reichsbank discount rate; mean of months,measured,NBER via FRED https://fred.stlouisfed.org/data/M13015DEM156NNBR.txt
+policy_rate,DEU,1933,0.04,fraction; Reichsbank discount rate; mean of months,measured,NBER via FRED https://fred.stlouisfed.org/data/M13015DEM156NNBR.txt
+policy_rate,DEU,1934,0.04,fraction; Reichsbank discount rate; mean of months,measured,NBER via FRED https://fred.stlouisfed.org/data/M13015DEM156NNBR.txt
+policy_rate,DEU,1935,0.04,fraction; Reichsbank discount rate; mean of months,measured,NBER via FRED https://fred.stlouisfed.org/data/M13015DEM156NNBR.txt
+policy_rate,DEU,1936,0.04,fraction; Reichsbank discount rate; mean of months,measured,NBER via FRED https://fred.stlouisfed.org/data/M13015DEM156NNBR.txt
+policy_rate,DEU,1937,0.04,fraction; Reichsbank discount rate; mean of months,measured,NBER via FRED https://fred.stlouisfed.org/data/M13015DEM156NNBR.txt
+policy_rate,DEU,1938,0.04,fraction; Reichsbank discount rate; mean of months,measured,NBER via FRED https://fred.stlouisfed.org/data/M13015DEM156NNBR.txt

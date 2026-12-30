@@ -1,0 +1,90 @@
+series,country,year,value,unit,quality,source
+real_gdp_per_head,RUS,1989,8105.9,2015 USD,measured,https://api.worldbank.org/v2/country/RUS/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,RUS,1990,7849.52,2015 USD,measured,https://api.worldbank.org/v2/country/RUS/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,RUS,1991,7432.02,2015 USD,measured,https://api.worldbank.org/v2/country/RUS/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,RUS,1992,6345.91,2015 USD,measured,https://api.worldbank.org/v2/country/RUS/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,RUS,1993,5798.91,2015 USD,measured,https://api.worldbank.org/v2/country/RUS/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,RUS,1994,5071.74,2015 USD,measured,https://api.worldbank.org/v2/country/RUS/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,RUS,1995,4862.65,2015 USD,measured,https://api.worldbank.org/v2/country/RUS/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,RUS,1996,4686.86,2015 USD,measured,https://api.worldbank.org/v2/country/RUS/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,RUS,1997,4760.34,2015 USD,measured,https://api.worldbank.org/v2/country/RUS/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,RUS,1998,4515.51,2015 USD,measured,https://api.worldbank.org/v2/country/RUS/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,RUS,1999,4819.38,2015 USD,measured,https://api.worldbank.org/v2/country/RUS/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,RUS,2000,5323.67,2015 USD,measured,https://api.worldbank.org/v2/country/RUS/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,RUS,2001,5618.96,2015 USD,measured,https://api.worldbank.org/v2/country/RUS/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,RUS,2002,5910.17,2015 USD,measured,https://api.worldbank.org/v2/country/RUS/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,RUS,2003,6370.45,2015 USD,measured,https://api.worldbank.org/v2/country/RUS/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,RUS,2004,6856.68,2015 USD,measured,https://api.worldbank.org/v2/country/RUS/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,RUS,2005,7323.39,2015 USD,measured,https://api.worldbank.org/v2/country/RUS/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,RUS,2006,7949.9,2015 USD,measured,https://api.worldbank.org/v2/country/RUS/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,RUS,2007,8640.41,2015 USD,measured,https://api.worldbank.org/v2/country/RUS/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,RUS,2008,9093.7,2015 USD,measured,https://api.worldbank.org/v2/country/RUS/indicator/NY.GDP.PCAP.KD
+unemployment,RUS,1991,0.0511,fraction,estimate,ILO https://api.worldbank.org/v2/country/RUS/indicator/SL.UEM.TOTL.ZS
+unemployment,RUS,1992,0.05181,fraction,estimate,ILO https://api.worldbank.org/v2/country/RUS/indicator/SL.UEM.TOTL.ZS
+unemployment,RUS,1993,0.05883,fraction,estimate,ILO https://api.worldbank.org/v2/country/RUS/indicator/SL.UEM.TOTL.ZS
+unemployment,RUS,1994,0.08131,fraction,estimate,ILO https://api.worldbank.org/v2/country/RUS/indicator/SL.UEM.TOTL.ZS
+unemployment,RUS,1995,0.09449,fraction,estimate,ILO https://api.worldbank.org/v2/country/RUS/indicator/SL.UEM.TOTL.ZS
+unemployment,RUS,1996,0.09665,fraction,estimate,ILO https://api.worldbank.org/v2/country/RUS/indicator/SL.UEM.TOTL.ZS
+unemployment,RUS,1997,0.11813,fraction,estimate,ILO https://api.worldbank.org/v2/country/RUS/indicator/SL.UEM.TOTL.ZS
+unemployment,RUS,1998,0.13261,fraction,estimate,ILO https://api.worldbank.org/v2/country/RUS/indicator/SL.UEM.TOTL.ZS
+unemployment,RUS,1999,0.13036,fraction,estimate,ILO https://api.worldbank.org/v2/country/RUS/indicator/SL.UEM.TOTL.ZS
+unemployment,RUS,2000,0.10581,fraction,estimate,ILO https://api.worldbank.org/v2/country/RUS/indicator/SL.UEM.TOTL.ZS
+unemployment,RUS,2001,0.08978,fraction,estimate,ILO https://api.worldbank.org/v2/country/RUS/indicator/SL.UEM.TOTL.ZS
+unemployment,RUS,2002,0.07875,fraction,estimate,ILO https://api.worldbank.org/v2/country/RUS/indicator/SL.UEM.TOTL.ZS
+unemployment,RUS,2003,0.0821,fraction,estimate,ILO https://api.worldbank.org/v2/country/RUS/indicator/SL.UEM.TOTL.ZS
+unemployment,RUS,2004,0.07763,fraction,estimate,ILO https://api.worldbank.org/v2/country/RUS/indicator/SL.UEM.TOTL.ZS
+unemployment,RUS,2005,0.07124,fraction,estimate,ILO https://api.worldbank.org/v2/country/RUS/indicator/SL.UEM.TOTL.ZS
+unemployment,RUS,2006,0.07055,fraction,estimate,ILO https://api.worldbank.org/v2/country/RUS/indicator/SL.UEM.TOTL.ZS
+unemployment,RUS,2007,0.06002,fraction,estimate,ILO https://api.worldbank.org/v2/country/RUS/indicator/SL.UEM.TOTL.ZS
+unemployment,RUS,2008,0.06205,fraction,estimate,ILO https://api.worldbank.org/v2/country/RUS/indicator/SL.UEM.TOTL.ZS
+cpi_inflation,RUS,1993,8.742457,fraction per year,measured,https://api.worldbank.org/v2/country/RUS/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,RUS,1994,3.077226,fraction per year,measured,https://api.worldbank.org/v2/country/RUS/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,RUS,1995,1.974143,fraction per year,measured,https://api.worldbank.org/v2/country/RUS/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,RUS,1996,0.47752,fraction per year,measured,https://api.worldbank.org/v2/country/RUS/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,RUS,1997,0.147613,fraction per year,measured,https://api.worldbank.org/v2/country/RUS/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,RUS,1998,0.276857,fraction per year,measured,https://api.worldbank.org/v2/country/RUS/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,RUS,1999,0.857465,fraction per year,measured,https://api.worldbank.org/v2/country/RUS/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,RUS,2000,0.207988,fraction per year,measured,https://api.worldbank.org/v2/country/RUS/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,RUS,2001,0.21477,fraction per year,measured,https://api.worldbank.org/v2/country/RUS/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,RUS,2002,0.157887,fraction per year,measured,https://api.worldbank.org/v2/country/RUS/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,RUS,2003,0.136633,fraction per year,measured,https://api.worldbank.org/v2/country/RUS/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,RUS,2004,0.108886,fraction per year,measured,https://api.worldbank.org/v2/country/RUS/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,RUS,2005,0.126853,fraction per year,measured,https://api.worldbank.org/v2/country/RUS/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,RUS,2006,0.096687,fraction per year,measured,https://api.worldbank.org/v2/country/RUS/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,RUS,2007,0.090073,fraction per year,measured,https://api.worldbank.org/v2/country/RUS/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,RUS,2008,0.141108,fraction per year,measured,https://api.worldbank.org/v2/country/RUS/indicator/FP.CPI.TOTL.ZG
+gini,RUS,1993,0.454,fraction,measured,https://api.worldbank.org/v2/country/RUS/indicator/SI.POV.GINI
+gini,RUS,1996,0.461,fraction,measured,https://api.worldbank.org/v2/country/RUS/indicator/SI.POV.GINI
+gini,RUS,1997,0.384,fraction,measured,https://api.worldbank.org/v2/country/RUS/indicator/SI.POV.GINI
+gini,RUS,1998,0.381,fraction,measured,https://api.worldbank.org/v2/country/RUS/indicator/SI.POV.GINI
+gini,RUS,1999,0.374,fraction,measured,https://api.worldbank.org/v2/country/RUS/indicator/SI.POV.GINI
+gini,RUS,2000,0.371,fraction,measured,https://api.worldbank.org/v2/country/RUS/indicator/SI.POV.GINI
+gini,RUS,2001,0.369,fraction,measured,https://api.worldbank.org/v2/country/RUS/indicator/SI.POV.GINI
+gini,RUS,2002,0.373,fraction,measured,https://api.worldbank.org/v2/country/RUS/indicator/SI.POV.GINI
+gini,RUS,2003,0.4,fraction,measured,https://api.worldbank.org/v2/country/RUS/indicator/SI.POV.GINI
+gini,RUS,2004,0.403,fraction,measured,https://api.worldbank.org/v2/country/RUS/indicator/SI.POV.GINI
+gini,RUS,2005,0.413,fraction,measured,https://api.worldbank.org/v2/country/RUS/indicator/SI.POV.GINI
+gini,RUS,2006,0.41,fraction,measured,https://api.worldbank.org/v2/country/RUS/indicator/SI.POV.GINI
+gini,RUS,2007,0.423,fraction,measured,https://api.worldbank.org/v2/country/RUS/indicator/SI.POV.GINI
+gini,RUS,2008,0.416,fraction,measured,https://api.worldbank.org/v2/country/RUS/indicator/SI.POV.GINI
+debt_to_gdp,RUS,1997,0.51519,fraction of GDP,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTARUA188N
+debt_to_gdp,RUS,1998,1.35193,fraction of GDP,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTARUA188N
+debt_to_gdp,RUS,1999,0.92379,fraction of GDP,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTARUA188N
+debt_to_gdp,RUS,2000,0.55868,fraction of GDP,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTARUA188N
+debt_to_gdp,RUS,2001,0.44438,fraction of GDP,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTARUA188N
+debt_to_gdp,RUS,2002,0.37577,fraction of GDP,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTARUA188N
+debt_to_gdp,RUS,2003,0.28334,fraction of GDP,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTARUA188N
+debt_to_gdp,RUS,2004,0.20828,fraction of GDP,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTARUA188N
+debt_to_gdp,RUS,2005,0.14851,fraction of GDP,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTARUA188N
+debt_to_gdp,RUS,2006,0.09804,fraction of GDP,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTARUA188N
+debt_to_gdp,RUS,2007,0.08033,fraction of GDP,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTARUA188N
+debt_to_gdp,RUS,2008,0.07446,fraction of GDP,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTARUA188N
+private_sector_share,RUS,1990,0.05,fraction of GDP,estimate,EBRD Transition Report 1999; https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/office-of-the-chief-economist/transition-report-archive/transition-report-1999/Transition-Report-1999-Ten-years-of-Transition-English.pdf
+private_sector_share,RUS,1991,0.05,fraction of GDP,estimate,EBRD Transition Report 1999; https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/office-of-the-chief-economist/transition-report-archive/transition-report-1999/Transition-Report-1999-Ten-years-of-Transition-English.pdf
+private_sector_share,RUS,1992,0.25,fraction of GDP,estimate,EBRD Transition Report 1999; https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/office-of-the-chief-economist/transition-report-archive/transition-report-1999/Transition-Report-1999-Ten-years-of-Transition-English.pdf
+private_sector_share,RUS,1993,0.4,fraction of GDP,estimate,EBRD Transition Report 1999; https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/office-of-the-chief-economist/transition-report-archive/transition-report-1999/Transition-Report-1999-Ten-years-of-Transition-English.pdf
+private_sector_share,RUS,1994,0.5,fraction of GDP,estimate,EBRD Transition Report 1999; https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/office-of-the-chief-economist/transition-report-archive/transition-report-1999/Transition-Report-1999-Ten-years-of-Transition-English.pdf
+private_sector_share,RUS,1995,0.55,fraction of GDP,estimate,EBRD Transition Report 1999; https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/office-of-the-chief-economist/transition-report-archive/transition-report-1999/Transition-Report-1999-Ten-years-of-Transition-English.pdf
+private_sector_share,RUS,1996,0.6,fraction of GDP,estimate,EBRD Transition Report 1999; https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/office-of-the-chief-economist/transition-report-archive/transition-report-1999/Transition-Report-1999-Ten-years-of-Transition-English.pdf
+private_sector_share,RUS,1997,0.7,fraction of GDP,estimate,EBRD Transition Report 1999; https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/office-of-the-chief-economist/transition-report-archive/transition-report-1999/Transition-Report-1999-Ten-years-of-Transition-English.pdf
+private_sector_share,RUS,1998,0.7,fraction of GDP,estimate,EBRD Transition Report 1999; https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/office-of-the-chief-economist/transition-report-archive/transition-report-1999/Transition-Report-1999-Ten-years-of-Transition-English.pdf

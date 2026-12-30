@@ -2,6 +2,7 @@
 
 use crate::economy::{modernity, transport_tech, Work};
 use crate::future::{Frontier, FutureParams};
+use crate::guess::Guesses;
 use crate::history::History;
 use crate::local::Local;
 use crate::map::{self, NONE};
@@ -66,6 +67,8 @@ pub struct Config {
     pub future: FutureParams,
     /// How often chance strikes in invented worlds.
     pub chaos: Chaos,
+    /// Multipliers on what the model can only guess. A developed start settles with the usual ones.
+    pub guess: Guesses,
 }
 
 impl Default for Config {
@@ -81,6 +84,7 @@ impl Default for Config {
             history: None,
             future: FutureParams::default(),
             chaos: Chaos::default(),
+            guess: Guesses::default(),
         }
     }
 }
@@ -140,7 +144,9 @@ impl World {
     /// shared by every scenario for AI, the future and chance.
     pub fn new(cfg: &Config) -> World {
         if cfg.start == Start::StoneAge {
-            return Self::build(cfg);
+            let mut w = Self::build(cfg);
+            w.assume(cfg.guess);
+            return w;
         }
         let sizes = [cfg.width, cfg.height, cfg.nations, cfg.max_firms];
         let slot = settled((cfg.seed, sizes, cfg.start, cfg.history));
@@ -148,14 +154,23 @@ impl World {
             ai: AiParams::default(),
             future: FutureParams::default(),
             chaos: Chaos::default(),
+            guess: Guesses::default(),
             ..*cfg
         };
         let mut w = slot.get_or_init(|| Self::build(&past)).clone();
         (w.ai, w.future, w.chaos) = (cfg.ai, cfg.future, cfg.chaos);
+        w.assume(cfg.guess);
         if cfg.history.is_none() {
             w.stir(cfg.seed);
         }
         w
+    }
+
+    /// Puts other guesses in place of the usual ones in every nation.
+    pub fn assume(&mut self, guess: Guesses) {
+        for n in &mut self.nations {
+            n.guess = guess;
+        }
     }
 
     fn build(cfg: &Config) -> World {
@@ -212,6 +227,8 @@ impl World {
                     culture: [0.0; MAXN],
                     religion,
                     natives: sum(&|h| h.fertility) * 250.0,
+                    colony: false,
+                    enslaved: 0.0,
                     hexes: s.hexes,
                 }
             })
@@ -308,6 +325,9 @@ impl World {
             banks: Vec::new(),
             panic: 0.0,
             mood: 1.0,
+            scarred: 0.0,
+            wary: 0.0,
+            felt_rate: 0.015,
             usual_jobless: 0.05,
             home_debt: [0.0; NC],
             house_price: 1.0,
@@ -341,6 +361,10 @@ impl World {
             legitimacy: 0.6,
             leader: Leader::default(),
             pacts: 0,
+            guess: Default::default(),
+            spur: 0.0,
+            cures: 0.0,
+            lobby: 0.0,
             faith: 0,
             zeal: 0.0,
             learning: 0.0,
@@ -617,7 +641,7 @@ impl World {
     fn start_replay(&mut self) {
         let Some(h) = self.history else { return };
         let n = &mut self.nations[0];
-        n.name = "United States".into();
+        n.name = h.country().into();
         n.gov = Gov::Democracy;
         // Banks may hold part of the debt already.
         let banks: f64 = n.banks.iter().map(|b| b.bonds).sum();
@@ -730,6 +754,7 @@ impl World {
             self.explore(dt);
             self.diplomacy(dt);
             self.turmoil(dt);
+            self.empires(dt);
             self.fight(dt);
         }
         self.hazards(dt);

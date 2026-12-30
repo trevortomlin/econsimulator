@@ -76,6 +76,8 @@ stats! {
     Implants, "People with brain implants", Fmt::Percent, false;
     Warming, "Global warming (C)", Fmt::Number, false;
     Regions, "Regions", Fmt::Count, true;
+    Enslaved, "People in slavery", Fmt::Percent, false;
+    Colonized, "People in colonies", Fmt::Percent, false;
     Rent, "Real rent (2025 = 1)", Fmt::Number, false;
     HomeCost, "Real house price (2025 = 1)", Fmt::Number, false;
     HomesBuilt, "Homes started per existing home", Fmt::Percent, false;
@@ -218,6 +220,8 @@ pub fn measure(n: &Nation, regs: &[Region], warming: f64, launch_cost: f64) -> V
     set(S::Implants, (0..NC).map(wired).sum::<f64>() / people);
     set(S::Warming, warming);
     set(S::Regions, regs.len() as f64);
+    set(S::Enslaved, sum(&|r| r.enslaved * r.pop[0].n) / people);
+    set(S::Colonized, mean(&|r| r.colony as u8 as f64));
     if let Some(l) = &n.local {
         let p = &l.power;
         set(S::Rent, l.rent);

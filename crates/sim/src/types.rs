@@ -9,7 +9,7 @@ use serde::{Deserialize, Serialize};
 pub const NG: usize = 9;
 pub const NW: usize = 4;
 pub const NC: usize = 5;
-pub const MAXN: usize = 16;
+pub const MAXN: usize = 24;
 /// Folk belief, five organized faiths, and no religion.
 pub const NRELIGION: usize = 7;
 
@@ -91,6 +91,10 @@ pub struct Region {
     pub culture: [f32; MAXN],
     pub religion: [f32; NRELIGION],
     pub natives: f64,
+    /// Ruled from overseas, for the good of another country.
+    pub colony: bool,
+    /// Share of laborers who are enslaved.
+    pub enslaved: f64,
 }
 
 impl Region {
@@ -199,6 +203,12 @@ pub struct Nation {
     pub mood: f64,
     /// Unemployment people have come to see as normal.
     pub usual_jobless: f64,
+    /// Share of workers who have been out of work so long that employers pass them over.
+    pub scarred: f64,
+    /// Caution left behind by banking crises, 0 to 1. It fades over years.
+    pub wary: f64,
+    /// Real interest rate as borrowers feel it, about a year behind.
+    pub felt_rate: f64,
     /// Mortgages and consumer loans by class, owed to banks.
     pub home_debt: [f64; NC],
     /// House prices relative to incomes. 1 is the long-run norm.
@@ -252,7 +262,14 @@ pub struct Nation {
     pub legitimacy: f64,
     pub leader: crate::turmoil::Leader,
     /// Bit set of allies.
-    pub pacts: u16,
+    pub pacts: u32,
+    pub guess: crate::guess::Guesses,
+    /// Pressure from a hostile rival of equal strength, 0 to 1.
+    pub spur: f64,
+    /// Medicine learned from other nations, in the units of [`crate::empire::cures`].
+    pub cures: f64,
+    /// How far owners weaken laws that cost them, 0 to 1.
+    pub lobby: f64,
     /// Main faith, as an index into the religions. 0 means none has the upper hand.
     pub faith: u8,
     /// How devout the followers of that faith are, 0 to 1, and how much it favors schooling.
@@ -499,6 +516,8 @@ pub enum WarCause {
     Faith,
     /// Joined to help an ally.
     Alliance,
+    /// A stronger power looking for colonies.
+    Empire,
 }
 
 impl WarCause {
@@ -509,6 +528,7 @@ impl WarCause {
             WarCause::Rivalry => "rivalry",
             WarCause::Faith => "faith",
             WarCause::Alliance => "alliance",
+            WarCause::Empire => "empire",
         }
     }
     pub fn why(self) -> &'static str {
@@ -518,6 +538,7 @@ impl WarCause {
             WarCause::Rivalry => "after a long rivalry",
             WarCause::Faith => "over faith",
             WarCause::Alliance => "to help an ally",
+            WarCause::Empire => "to win colonies",
         }
     }
 }

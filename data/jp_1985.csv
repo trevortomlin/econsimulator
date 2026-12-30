@@ -1,0 +1,210 @@
+series,country,year,value,unit,quality,source
+real_gdp_per_head,JPN,1985,23238.93,2015 USD,measured,https://api.worldbank.org/v2/country/JPN/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,JPN,1986,23884.48,2015 USD,measured,https://api.worldbank.org/v2/country/JPN/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,JPN,1987,24894.09,2015 USD,measured,https://api.worldbank.org/v2/country/JPN/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,JPN,1988,26472.77,2015 USD,measured,https://api.worldbank.org/v2/country/JPN/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,JPN,1989,27648.08,2015 USD,measured,https://api.worldbank.org/v2/country/JPN/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,JPN,1990,28904.77,2015 USD,measured,https://api.worldbank.org/v2/country/JPN/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,JPN,1991,29775.39,2015 USD,measured,https://api.worldbank.org/v2/country/JPN/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,JPN,1992,29916.65,2015 USD,measured,https://api.worldbank.org/v2/country/JPN/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,JPN,1993,29665.39,2015 USD,measured,https://api.worldbank.org/v2/country/JPN/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,JPN,1994,29876.45,2015 USD,measured,https://api.worldbank.org/v2/country/JPN/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,JPN,1995,30504.53,2015 USD,measured,https://api.worldbank.org/v2/country/JPN/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,JPN,1996,31371.43,2015 USD,measured,https://api.worldbank.org/v2/country/JPN/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,JPN,1997,31723.34,2015 USD,measured,https://api.worldbank.org/v2/country/JPN/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,JPN,1998,31076.44,2015 USD,measured,https://api.worldbank.org/v2/country/JPN/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,JPN,1999,30911.92,2015 USD,measured,https://api.worldbank.org/v2/country/JPN/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,JPN,2000,31779.38,2015 USD,measured,https://api.worldbank.org/v2/country/JPN/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,JPN,2001,31793.13,2015 USD,measured,https://api.worldbank.org/v2/country/JPN/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,JPN,2002,31746.24,2015 USD,measured,https://api.worldbank.org/v2/country/JPN/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,JPN,2003,32115.58,2015 USD,measured,https://api.worldbank.org/v2/country/JPN/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,JPN,2004,32783.13,2015 USD,measured,https://api.worldbank.org/v2/country/JPN/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,JPN,2005,33385.92,2015 USD,measured,https://api.worldbank.org/v2/country/JPN/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,JPN,2006,33880.69,2015 USD,measured,https://api.worldbank.org/v2/country/JPN/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,JPN,2007,34426.69,2015 USD,measured,https://api.worldbank.org/v2/country/JPN/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,JPN,2008,34008.59,2015 USD,measured,https://api.worldbank.org/v2/country/JPN/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,JPN,2009,31993.86,2015 USD,measured,https://api.worldbank.org/v2/country/JPN/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,JPN,2010,33311.29,2015 USD,measured,https://api.worldbank.org/v2/country/JPN/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,JPN,2011,33306.18,2015 USD,measured,https://api.worldbank.org/v2/country/JPN/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,JPN,2012,33909.49,2015 USD,measured,https://api.worldbank.org/v2/country/JPN/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,JPN,2013,34636.69,2015 USD,measured,https://api.worldbank.org/v2/country/JPN/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,JPN,2014,34996.88,2015 USD,measured,https://api.worldbank.org/v2/country/JPN/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,JPN,2015,35664.64,2015 USD,measured,https://api.worldbank.org/v2/country/JPN/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,JPN,2016,35934.45,2015 USD,measured,https://api.worldbank.org/v2/country/JPN/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,JPN,2017,36547.74,2015 USD,measured,https://api.worldbank.org/v2/country/JPN/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,JPN,2018,36899.38,2015 USD,measured,https://api.worldbank.org/v2/country/JPN/indicator/NY.GDP.PCAP.KD
+real_gdp_per_head,JPN,2019,36837.26,2015 USD,measured,https://api.worldbank.org/v2/country/JPN/indicator/NY.GDP.PCAP.KD
+unemployment,JPN,1985,0.026167,fraction,measured,OECD via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRUNTTTTJPA156S
+unemployment,JPN,1986,0.027583,fraction,measured,OECD via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRUNTTTTJPA156S
+unemployment,JPN,1987,0.0285,fraction,measured,OECD via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRUNTTTTJPA156S
+unemployment,JPN,1988,0.025333,fraction,measured,OECD via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRUNTTTTJPA156S
+unemployment,JPN,1989,0.022667,fraction,measured,OECD via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRUNTTTTJPA156S
+unemployment,JPN,1990,0.021083,fraction,measured,OECD via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRUNTTTTJPA156S
+unemployment,JPN,1991,0.021,fraction,measured,OECD via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRUNTTTTJPA156S
+unemployment,JPN,1992,0.0215,fraction,measured,OECD via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRUNTTTTJPA156S
+unemployment,JPN,1993,0.025,fraction,measured,OECD via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRUNTTTTJPA156S
+unemployment,JPN,1994,0.028917,fraction,measured,OECD via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRUNTTTTJPA156S
+unemployment,JPN,1995,0.0315,fraction,measured,OECD via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRUNTTTTJPA156S
+unemployment,JPN,1996,0.0335,fraction,measured,OECD via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRUNTTTTJPA156S
+unemployment,JPN,1997,0.034,fraction,measured,OECD via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRUNTTTTJPA156S
+unemployment,JPN,1998,0.041083,fraction,measured,OECD via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRUNTTTTJPA156S
+unemployment,JPN,1999,0.046833,fraction,measured,OECD via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRUNTTTTJPA156S
+unemployment,JPN,2000,0.047167,fraction,measured,OECD via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRUNTTTTJPA156S
+unemployment,JPN,2001,0.050333,fraction,measured,OECD via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRUNTTTTJPA156S
+unemployment,JPN,2002,0.05375,fraction,measured,OECD via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRUNTTTTJPA156S
+unemployment,JPN,2003,0.052583,fraction,measured,OECD via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRUNTTTTJPA156S
+unemployment,JPN,2004,0.047167,fraction,measured,OECD via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRUNTTTTJPA156S
+unemployment,JPN,2005,0.04425,fraction,measured,OECD via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRUNTTTTJPA156S
+unemployment,JPN,2006,0.041417,fraction,measured,OECD via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRUNTTTTJPA156S
+unemployment,JPN,2007,0.038417,fraction,measured,OECD via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRUNTTTTJPA156S
+unemployment,JPN,2008,0.039917,fraction,measured,OECD via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRUNTTTTJPA156S
+unemployment,JPN,2009,0.050667,fraction,measured,OECD via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRUNTTTTJPA156S
+unemployment,JPN,2010,0.0505,fraction,measured,OECD via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRUNTTTTJPA156S
+unemployment,JPN,2011,0.045833,fraction,measured,OECD via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRUNTTTTJPA156S
+unemployment,JPN,2012,0.0435,fraction,measured,OECD via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRUNTTTTJPA156S
+unemployment,JPN,2013,0.04025,fraction,measured,OECD via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRUNTTTTJPA156S
+unemployment,JPN,2014,0.035917,fraction,measured,OECD via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRUNTTTTJPA156S
+unemployment,JPN,2015,0.03375,fraction,measured,OECD via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRUNTTTTJPA156S
+unemployment,JPN,2016,0.031167,fraction,measured,OECD via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRUNTTTTJPA156S
+unemployment,JPN,2017,0.028083,fraction,measured,OECD via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRUNTTTTJPA156S
+unemployment,JPN,2018,0.024417,fraction,measured,OECD via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRUNTTTTJPA156S
+unemployment,JPN,2019,0.0235,fraction,measured,OECD via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRUNTTTTJPA156S
+cpi_inflation,JPN,1985,0.020323,fraction per year,measured,https://api.worldbank.org/v2/country/JPN/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,JPN,1986,0.005956,fraction per year,measured,https://api.worldbank.org/v2/country/JPN/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,JPN,1987,0.001262,fraction per year,measured,https://api.worldbank.org/v2/country/JPN/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,JPN,1988,0.006786,fraction per year,measured,https://api.worldbank.org/v2/country/JPN/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,JPN,1989,0.022723,fraction per year,measured,https://api.worldbank.org/v2/country/JPN/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,JPN,1990,0.030785,fraction per year,measured,https://api.worldbank.org/v2/country/JPN/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,JPN,1991,0.032514,fraction per year,measured,https://api.worldbank.org/v2/country/JPN/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,JPN,1992,0.017603,fraction per year,measured,https://api.worldbank.org/v2/country/JPN/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,JPN,1993,0.01243,fraction per year,measured,https://api.worldbank.org/v2/country/JPN/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,JPN,1994,0.006955,fraction per year,measured,https://api.worldbank.org/v2/country/JPN/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,JPN,1995,-0.001279,fraction per year,measured,https://api.worldbank.org/v2/country/JPN/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,JPN,1996,0.001366,fraction per year,measured,https://api.worldbank.org/v2/country/JPN/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,JPN,1997,0.017478,fraction per year,measured,https://api.worldbank.org/v2/country/JPN/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,JPN,1998,0.00662,fraction per year,measured,https://api.worldbank.org/v2/country/JPN/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,JPN,1999,-0.003413,fraction per year,measured,https://api.worldbank.org/v2/country/JPN/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,JPN,2000,-0.006766,fraction per year,measured,https://api.worldbank.org/v2/country/JPN/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,JPN,2001,-0.007401,fraction per year,measured,https://api.worldbank.org/v2/country/JPN/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,JPN,2002,-0.009235,fraction per year,measured,https://api.worldbank.org/v2/country/JPN/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,JPN,2003,-0.002565,fraction per year,measured,https://api.worldbank.org/v2/country/JPN/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,JPN,2004,-8.6e-05,fraction per year,measured,https://api.worldbank.org/v2/country/JPN/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,JPN,2005,-0.002829,fraction per year,measured,https://api.worldbank.org/v2/country/JPN/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,JPN,2006,0.002494,fraction per year,measured,https://api.worldbank.org/v2/country/JPN/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,JPN,2007,0.0006,fraction per year,measured,https://api.worldbank.org/v2/country/JPN/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,JPN,2008,0.013801,fraction per year,measured,https://api.worldbank.org/v2/country/JPN/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,JPN,2009,-0.013528,fraction per year,measured,https://api.worldbank.org/v2/country/JPN/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,JPN,2010,-0.007282,fraction per year,measured,https://api.worldbank.org/v2/country/JPN/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,JPN,2011,-0.002725,fraction per year,measured,https://api.worldbank.org/v2/country/JPN/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,JPN,2012,-0.000441,fraction per year,measured,https://api.worldbank.org/v2/country/JPN/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,JPN,2013,0.00335,fraction per year,measured,https://api.worldbank.org/v2/country/JPN/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,JPN,2014,0.027592,fraction per year,measured,https://api.worldbank.org/v2/country/JPN/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,JPN,2015,0.007953,fraction per year,measured,https://api.worldbank.org/v2/country/JPN/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,JPN,2016,-0.001273,fraction per year,measured,https://api.worldbank.org/v2/country/JPN/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,JPN,2017,0.004842,fraction per year,measured,https://api.worldbank.org/v2/country/JPN/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,JPN,2018,0.009891,fraction per year,measured,https://api.worldbank.org/v2/country/JPN/indicator/FP.CPI.TOTL.ZG
+cpi_inflation,JPN,2019,0.004688,fraction per year,measured,https://api.worldbank.org/v2/country/JPN/indicator/FP.CPI.TOTL.ZG
+policy_rate,JPN,1985,0.082425,fraction; call rate in December,measured,FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01JPA156N
+policy_rate,JPN,1986,0.04315,fraction; call rate in December,measured,FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01JPA156N
+policy_rate,JPN,1987,0.039575,fraction; call rate in December,measured,FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01JPA156N
+policy_rate,JPN,1988,0.043625,fraction; call rate in December,measured,FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01JPA156N
+policy_rate,JPN,1989,0.064479,fraction; call rate in December,measured,FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01JPA156N
+policy_rate,JPN,1990,0.082297,fraction; call rate in December,measured,FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01JPA156N
+policy_rate,JPN,1991,0.063095,fraction; call rate in December,measured,FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01JPA156N
+policy_rate,JPN,1992,0.038949,fraction; call rate in December,measured,FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01JPA156N
+policy_rate,JPN,1993,0.02442,fraction; call rate in December,measured,FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01JPA156N
+policy_rate,JPN,1994,0.022932,fraction; call rate in December,measured,FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01JPA156N
+policy_rate,JPN,1995,0.004591,fraction; call rate in December,measured,FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01JPA156N
+policy_rate,JPN,1996,0.00486,fraction; call rate in December,measured,FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01JPA156N
+policy_rate,JPN,1997,0.003943,fraction; call rate in December,measured,FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01JPA156N
+policy_rate,JPN,1998,0.00251,fraction; call rate in December,measured,FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01JPA156N
+policy_rate,JPN,1999,0.000243,fraction; call rate in December,measured,FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01JPA156N
+policy_rate,JPN,2000,0.002414,fraction; call rate in December,measured,FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01JPA156N
+policy_rate,JPN,2001,1.8e-05,fraction; call rate in December,measured,FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01JPA156N
+policy_rate,JPN,2002,2e-05,fraction; call rate in December,measured,FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01JPA156N
+policy_rate,JPN,2003,1e-05,fraction; call rate in December,measured,FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01JPA156N
+policy_rate,JPN,2004,1e-05,fraction; call rate in December,measured,FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01JPA156N
+policy_rate,JPN,2005,1e-05,fraction; call rate in December,measured,FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01JPA156N
+policy_rate,JPN,2006,0.00255,fraction; call rate in December,measured,FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01JPA156N
+policy_rate,JPN,2007,0.00497,fraction; call rate in December,measured,FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01JPA156N
+policy_rate,JPN,2008,0.00211,fraction; call rate in December,measured,FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01JPA156N
+policy_rate,JPN,2009,0.00101,fraction; call rate in December,measured,FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01JPA156N
+policy_rate,JPN,2010,0.00087,fraction; call rate in December,measured,FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01JPA156N
+policy_rate,JPN,2011,0.00078,fraction; call rate in December,measured,FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01JPA156N
+policy_rate,JPN,2012,0.00082,fraction; call rate in December,measured,FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01JPA156N
+policy_rate,JPN,2013,0.0007,fraction; call rate in December,measured,FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01JPA156N
+policy_rate,JPN,2014,0.0007,fraction; call rate in December,measured,FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01JPA156N
+policy_rate,JPN,2015,0.0007,fraction; call rate in December,measured,FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01JPA156N
+policy_rate,JPN,2016,-0.00044,fraction; call rate in December,measured,FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01JPA156N
+policy_rate,JPN,2017,-0.00042,fraction; call rate in December,measured,FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01JPA156N
+policy_rate,JPN,2018,-0.00068,fraction; call rate in December,measured,FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01JPA156N
+policy_rate,JPN,2019,-0.00038,fraction; call rate in December,measured,FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01JPA156N
+debt_to_gdp,JPN,1985,0.6831,fraction of GDP; gross,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTAJPA188N
+debt_to_gdp,JPN,1986,0.74079,fraction of GDP; gross,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTAJPA188N
+debt_to_gdp,JPN,1987,0.75833,fraction of GDP; gross,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTAJPA188N
+debt_to_gdp,JPN,1988,0.71944,fraction of GDP; gross,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTAJPA188N
+debt_to_gdp,JPN,1989,0.65674,fraction of GDP; gross,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTAJPA188N
+debt_to_gdp,JPN,1990,0.63233,fraction of GDP; gross,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTAJPA188N
+debt_to_gdp,JPN,1991,0.62385,fraction of GDP; gross,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTAJPA188N
+debt_to_gdp,JPN,1992,0.66766,fraction of GDP; gross,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTAJPA188N
+debt_to_gdp,JPN,1993,0.72838,fraction of GDP; gross,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTAJPA188N
+debt_to_gdp,JPN,1994,0.84361,fraction of GDP; gross,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTAJPA188N
+debt_to_gdp,JPN,1995,0.92526,fraction of GDP; gross,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTAJPA188N
+debt_to_gdp,JPN,1996,0.98054,fraction of GDP; gross,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTAJPA188N
+debt_to_gdp,JPN,1997,1.04971,fraction of GDP; gross,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTAJPA188N
+debt_to_gdp,JPN,1998,1.1602,fraction of GDP; gross,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTAJPA188N
+debt_to_gdp,JPN,1999,1.29501,fraction of GDP; gross,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTAJPA188N
+debt_to_gdp,JPN,2000,1.35609,fraction of GDP; gross,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTAJPA188N
+debt_to_gdp,JPN,2001,1.45124,fraction of GDP; gross,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTAJPA188N
+debt_to_gdp,JPN,2002,1.54096,fraction of GDP; gross,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTAJPA188N
+debt_to_gdp,JPN,2003,1.60021,fraction of GDP; gross,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTAJPA188N
+debt_to_gdp,JPN,2004,1.6949,fraction of GDP; gross,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTAJPA188N
+debt_to_gdp,JPN,2005,1.74595,fraction of GDP; gross,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTAJPA188N
+debt_to_gdp,JPN,2006,1.74143,fraction of GDP; gross,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTAJPA188N
+debt_to_gdp,JPN,2007,1.72951,fraction of GDP; gross,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTAJPA188N
+debt_to_gdp,JPN,2008,1.80851,fraction of GDP; gross,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTAJPA188N
+debt_to_gdp,JPN,2009,1.98807,fraction of GDP; gross,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTAJPA188N
+debt_to_gdp,JPN,2010,2.05879,fraction of GDP; gross,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTAJPA188N
+debt_to_gdp,JPN,2011,2.19162,fraction of GDP; gross,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTAJPA188N
+debt_to_gdp,JPN,2012,2.26093,fraction of GDP; gross,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTAJPA188N
+debt_to_gdp,JPN,2013,2.29451,fraction of GDP; gross,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTAJPA188N
+debt_to_gdp,JPN,2014,2.33281,fraction of GDP; gross,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTAJPA188N
+debt_to_gdp,JPN,2015,2.28278,fraction of GDP; gross,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTAJPA188N
+debt_to_gdp,JPN,2016,2.32421,fraction of GDP; gross,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTAJPA188N
+debt_to_gdp,JPN,2017,2.31321,fraction of GDP; gross,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTAJPA188N
+debt_to_gdp,JPN,2018,2.3238,fraction of GDP; gross,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTAJPA188N
+debt_to_gdp,JPN,2019,2.36381,fraction of GDP; gross,measured,IMF via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=GGGDTAJPA188N
+deficit_to_gdp,JPN,1986,0.06766,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,JPN,1987,0.0497,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,JPN,1988,0.01694,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,JPN,1989,0.00768,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,JPN,1990,0.01344,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,JPN,1991,0.03827,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,JPN,1992,0.05208,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,JPN,1993,0.08417,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,JPN,1994,0.09759,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,JPN,1995,0.10377,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,JPN,1996,0.09425,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,JPN,1997,0.09384,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,JPN,1998,0.10807,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,JPN,1999,0.10523,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,JPN,2000,0.10197,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,JPN,2001,0.08554,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,JPN,2002,0.08092,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,JPN,2003,0.09383,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,JPN,2004,0.09374,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,JPN,2005,0.07704,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,JPN,2006,0.04071,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,JPN,2007,0.04255,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,JPN,2008,0.04625,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,JPN,2009,0.08544,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,JPN,2010,0.09889,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,JPN,2011,0.12107,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,JPN,2012,0.10403,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,JPN,2013,0.10282,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,JPN,2014,0.07117,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,JPN,2015,0.06098,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,JPN,2016,0.0335,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,JPN,2017,0.04784,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,JPN,2018,0.04424,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,JPN,2019,0.04787,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years

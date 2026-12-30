@@ -26,10 +26,11 @@ pub enum Tab {
     History,
     Turmoil,
     Stories,
+    Builder,
 }
 
 impl Tab {
-    pub const ALL: [Tab; 10] = [
+    pub const ALL: [Tab; 11] = [
         Tab::Overview,
         Tab::Policy,
         Tab::Ai,
@@ -40,6 +41,7 @@ impl Tab {
         Tab::History,
         Tab::Turmoil,
         Tab::Stories,
+        Tab::Builder,
     ];
     pub fn name(self) -> &'static str {
         match self {
@@ -53,6 +55,7 @@ impl Tab {
             Tab::History => "History",
             Tab::Turmoil => "Faith and war",
             Tab::Stories => "Scenarios",
+            Tab::Builder => "Your own",
         }
     }
 }
@@ -674,7 +677,9 @@ pub fn history(app: &mut App, ui: &mut Ui) {
         reforms(app, ui, end);
         return;
     }
-    ui.strong("What if");
+    if WHAT_IFS.iter().any(|x| x.period == h) {
+        ui.strong("What if");
+    }
     let mut pick = None;
     ui.horizontal_wrapped(|ui| {
         for x in WHAT_IFS.iter().filter(|x| x.period == h) {

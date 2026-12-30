@@ -3,10 +3,13 @@
 use crate::future::FutureParams;
 use crate::history::History;
 use crate::policy::P;
+use crate::stats::{world, Fmt, S};
 use crate::timeline::{Choice, Timeline};
 use crate::turmoil::{Chaos, Happening as H};
 use crate::types::*;
 use crate::world::{Config, Start};
+use rayon::prelude::*;
+use std::sync::atomic::{AtomicBool, AtomicUsize, Ordering};
 
 /// The world a scenario plays in.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
@@ -141,6 +144,7 @@ const AI: &str = "AI and work";
 const ANSWER: &str = "Answers to AI";
 const WAR: &str = "War and peace";
 const FAITH: &str = "Faith";
+const EMPIRE: &str = "Empire and slavery";
 const REVOLT: &str = "Rebellion and rulers";
 const NATURE: &str = "Nature";
 const CROWD: &str = "Crowds and money";
@@ -173,6 +177,9 @@ pub const SCENARIOS: &[Scenario] = &[
     story(ANSWER, Base::America, "All work replaced, basic income", "Fast AI and robots, with a basic income of 35%.", &[(0.0, Ai(ALL_JOBS)), (5.0, Set(P::Ubi, 0.35))]),
     story(ANSWER, Base::America, "All work replaced, wealth fund", "Fast AI and robots, with 4% of all shares to the public each year.", &[(0.0, Ai(ALL_JOBS)), (2.0, Set(P::WealthFund, 0.04))]),
 
+    story(ANSWER, Base::America, "Wealth fund, no money in politics", "Office AI, the 2% fund, and strict limits on campaign money.", &[(0.0, Ai(OFFICE)), (0.0, Set(P::CampaignLimits, 1.0)), (2.0, Set(P::WealthFund, 0.02))]),
+    story(ANSWER, Base::America, "Strong unions", "Office AI, and unions as strong as in Sweden. They strike when machines take jobs.", &[(0.0, Ai(OFFICE)), (0.0, Set(P::Unions, 0.7))]),
+
     story(WAR, Base::Modern, "World war", "Two blocs of all nations fight.", &[(0.0, Do(H::WorldWar))]),
     story(WAR, Base::Industrial, "World war of the steam age", "Two blocs of all nations fight.", &[(0.0, Do(H::WorldWar))]),
     story(WAR, Base::Modern, "Two blocs", "Alliances split the world, and nobody shoots yet.", &[(0.0, Do(H::Blocs))]),
@@ -192,6 +199,14 @@ pub const SCENARIOS: &[Scenario] = &[
     story(FAITH, Base::Industrial, "One state church", "Every nation backs its main faith and forbids the others.", &[(0.0, All(P::StateFaith, 1.0)), (0.0, All(P::FaithFreedom, 0.0))]),
     story(FAITH, Base::Industrial, "Free faith everywhere", "No state church and full freedom.", &[(0.0, All(P::StateFaith, 0.0)), (0.0, All(P::FaithFreedom, 1.0))]),
     story(FAITH, Base::Modern, "Loss of faith", "Most people stop believing within a few years.", &[(0.0, Do(H::Secularization))]),
+
+    story(EMPIRE, Base::Industrial, "Scramble for colonies", "The first nation takes four regions overseas.", &[(0.0, Do(H::Scramble))]),
+    story(EMPIRE, Base::Industrial, "Colonies squeezed", "The same, and it takes all it can from them.", &[(0.0, Do(H::Scramble)), (0.0, Set(P::ColonyRule, 1.0))]),
+    story(EMPIRE, Base::Industrial, "Colonies as equals", "The same, but they keep their income and get the same schools.", &[(0.0, Do(H::Scramble)), (0.0, Set(P::ColonyRule, 0.0))]),
+    story(EMPIRE, Base::Industrial, "The first nation builds an empire", "It attacks without scruple, arms, and squeezes what it wins.", &[(0.0, Set(P::Aggression, 1.0)), (0.0, Set(P::Military, 0.12)), (0.0, Set(P::ColonyRule, 1.0))]),
+    story(EMPIRE, Base::Industrial, "Slavery kept by law", "No nation abolishes it.", &[(0.0, All(P::Slavery, 0.8))]),
+    story(EMPIRE, Base::Ancient, "Slavery everywhere", "Every nation enslaves the people it conquers.", &[(0.0, All(P::Slavery, 1.0))]),
+    story(EMPIRE, Base::Ancient, "Slavery never", "No nation allows it.", &[(0.0, All(P::Slavery, 0.0))]),
 
     story(REVOLT, Base::Industrial, "Workers' uprising", "Factory regions of the first nation rise.", &[(0.0, Do(H::Workers))]),
     story(REVOLT, Base::Industrial, "Year of revolutions", "Workers rise in every nation at once, as in 1848.", &[(0.0, Every(H::Workers))]),
@@ -280,18 +295,120 @@ impl Move {
     }
 }
 
+fn play(base: Base, moves: &[(f64, Move)], w: &mut World, done: &mut usize) {
+    while let Some((after, m)) = moves.get(*done) {
+        if w.year < base.split() + after - 1e-6 {
+            break;
+        }
+        for c in m.choices(w) {
+            c.apply(w);
+        }
+        *done += 1;
+    }
+}
+
+/// What a story of your own does to many worlds.
+pub struct Outcome {
+    /// Years after the split.
+    pub years: Vec<f64>,
+    /// For each statistic asked for: the change against the usual course in each of those years,
+    /// as the low tenth, the median and the high tenth of all worlds.
+    pub changes: Vec<Vec<[f64; 3]>>,
+    pub worlds: usize,
+}
+
+/// How a statistic is compared: amounts as a ratio, shares and rates as a difference.
+pub fn as_ratio(s: S) -> bool {
+    !matches!(s.fmt(), Fmt::Percent)
+}
+
+/// Plays `moves` in `worlds` worlds next to the same worlds without them. Reads the first nation of
+/// America, and the whole world elsewhere. `done` counts finished worlds. Setting `stop` ends it
+/// early, with the worlds finished by then.
+pub fn try_out(
+    base: Base,
+    moves: &[(f64, Move)],
+    stats: &[S],
+    worlds: u32,
+    done: &AtomicUsize,
+    stop: &AtomicBool,
+) -> Outcome {
+    const POINTS: usize = 30;
+    let mut moves = moves.to_vec();
+    moves.sort_by(|a, b| a.0.total_cmp(&b.0));
+    let last = base.horizons()[1];
+    let years: Vec<f64> = (1..=POINTS)
+        .map(|i| last * i as f64 / POINTS as f64)
+        .collect();
+    let follow = |mut w: World, moves: &[(f64, Move)]| -> Vec<Vec<f64>> {
+        let mut made = 0;
+        let mut out = Vec::new();
+        for y in &years {
+            while w.year < base.split() + y - 1e-6 && !stop.load(Ordering::Relaxed) {
+                play(base, moves, &mut w, &mut made);
+                w.step();
+                w.events.clear();
+            }
+            let all = match base {
+                Base::America => w.nations[0].stats.clone(),
+                _ => world(&w.nations),
+            };
+            out.push(stats.iter().map(|s| all[*s as usize] as f64).collect());
+        }
+        out
+    };
+    let runs: Vec<Vec<Vec<f64>>> = (1..worlds + 1)
+        .into_par_iter()
+        .with_max_len(1)
+        .filter_map(|seed| {
+            let mut w = World::new(&base.config(seed as u64));
+            while w.year < base.split() - 1e-6 && !stop.load(Ordering::Relaxed) {
+                w.step();
+                w.events.clear();
+            }
+            let usual = follow(w.clone(), &[]);
+            let mut new = follow(w, &moves);
+            if stop.load(Ordering::Relaxed) {
+                return None;
+            }
+            for (a, b) in new.iter_mut().zip(&usual) {
+                for ((a, b), s) in a.iter_mut().zip(b).zip(stats) {
+                    let scale = if as_ratio(*s) { b.abs().max(1e-9) } else { 1.0 };
+                    *a = (*a - b) / scale;
+                }
+            }
+            done.fetch_add(1, Ordering::Relaxed);
+            Some(new)
+        })
+        .collect();
+    let changes = (0..stats.len())
+        .map(|k| {
+            (0..years.len())
+                .map(|y| {
+                    let mut v: Vec<f64> = runs.iter().map(|r| r[y][k]).collect();
+                    v.sort_by(f64::total_cmp);
+                    [0.1, 0.5, 0.9].map(|q| {
+                        let at = q * v.len().saturating_sub(1) as f64;
+                        match (v.get(at.floor() as usize), v.get(at.ceil() as usize)) {
+                            (Some(a), Some(b)) => a + (b - a) * at.fract(),
+                            _ => f64::NAN,
+                        }
+                    })
+                })
+                .collect()
+        })
+        .collect();
+    Outcome {
+        years,
+        changes,
+        worlds: runs.len(),
+    }
+}
+
 impl Scenario {
     /// Applies what is due at `year` to a world. `done` counts the moves already made.
     pub fn play(&self, w: &mut World, done: &mut usize) {
-        while let Some((after, m)) = self.moves.get(*done) {
-            if w.year < self.base.split() + after - 1e-6 {
-                break;
-            }
-            for c in m.choices(w) {
-                c.apply(w);
-            }
-            *done += 1;
-        }
+        play(self.base, self.moves, w, done);
     }
 
     /// Adds a branch where this happens to a timeline of the right kind, and runs it to `until`.

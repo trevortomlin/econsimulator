@@ -108,7 +108,7 @@ pub struct Conflict {
     pub end: f64,
     pub cause: WarCause,
     /// Bit set of the nations that took part on either side.
-    pub members: u16,
+    pub members: u32,
     pub deaths: f64,
     /// Number of the world war, or zero.
     pub world: u32,
@@ -193,6 +193,8 @@ pub struct Turmoil {
     pub crazes: u32,
     pub coups: u32,
     pub assassinations: u32,
+    /// People taken across the sea as slaves.
+    pub shipped: f64,
 }
 
 /// An event that can be set off by hand.
@@ -226,10 +228,11 @@ pub enum Happening {
     Locusts,
     CityFire,
     SolarStorm,
+    Scramble,
 }
 
 impl Happening {
-    pub const ALL: [(Happening, &'static str, &'static str); 28] = [
+    pub const ALL: [(Happening, &'static str, &'static str); 29] = [
         (Happening::War, "War", "Attacks its least liked neighbor."),
         (
             Happening::HolyWar,
@@ -341,6 +344,11 @@ impl Happening {
             Happening::SolarStorm,
             "Solar storm",
             "Power grids and satellites fail.",
+        ),
+        (
+            Happening::Scramble,
+            "Scramble for colonies",
+            "Takes up to four overseas regions from the weakest nations, as in the 1880s.",
         ),
     ];
     pub fn name(self) -> &'static str {
@@ -802,6 +810,9 @@ impl World {
 
     fn align(&mut self) {
         let all = self.living();
+        // Courts can keep up with a few friends, however many nations there are.
+        let crowd = (10.0 / all.len().max(1) as f64).min(1.0);
+        let most = 4;
         for (x, &i) in all.iter().enumerate() {
             for &j in &all[..x] {
                 let (a, b) = (&self.nations[i], &self.nations[j]);
@@ -813,7 +824,7 @@ impl World {
                     continue;
                 }
                 let able = has(a.tech, T::Law) && has(b.tech, T::Law) && a.contact[j];
-                if !able || rel < 0.0 || a.pacts.count_ones().max(b.pacts.count_ones()) >= 5 {
+                if !able || rel < 0.0 || a.pacts.count_ones().max(b.pacts.count_ones()) >= most {
                     continue;
                 }
                 let foes = all
@@ -824,7 +835,7 @@ impl World {
                 let rate = 0.004 + 0.045 * foes.min(3) as f64 + 0.006 * alike as f64;
                 // It takes two: a nation that wants no allies gets none.
                 let both = a.p(P::Alliances).min(b.p(P::Alliances));
-                if self.rng.f() < rate * 2.0 * both {
+                if self.rng.f() < rate * 2.0 * both * crowd {
                     self.ally(i, j, true);
                     let text = format!("formed an alliance with {}", self.nations[j].name);
                     self.log(i as u8, EventKind::Politics, text);
@@ -866,7 +877,9 @@ impl World {
         // Side of each nation: attacker, defender or neither.
         let mut camp = [0i8; MAXN];
         (camp[a], camp[b]) = (1, -1);
-        let mut line = vec![(a, 0.40), (b, 0.60)];
+        // Nobody goes to war with a great power over a distant coast.
+        let care = if cause == WarCause::Empire { 0.2 } else { 1.0 };
+        let mut line = vec![(a, 0.40 * care), (b, 0.60 * care)];
         while let Some((x, odds)) = line.pop() {
             let foe = if camp[x] > 0 { b } else { a };
             for k in self.living() {
@@ -1134,6 +1147,9 @@ impl World {
             let split = 1.0 - self.regions[hot].culture[i] as f64;
             let vast = (lands.len() as f64 / self.span(i) - 1.0).clamp(0.0, 4.0);
             let spite = 0.004 + (0.012 + 0.005 * vast) * split * (1.2 - n.gov.voice());
+            // Colonies want out once their people read newspapers and hear the radio.
+            let free = self.regions[hot].colony && has(n.tech, T::Radio);
+            let spite = spite + 0.06 * free as u8 as f64 * self.regions[hot].literacy;
             let rate =
                 (0.45 * anger.max(0.0).powf(1.5) + spite) * (1.0 - 0.6 * rich) * self.chaos.revolt;
             if self.rng.f() < rate {
@@ -1162,6 +1178,7 @@ impl World {
         let foreign = 1.0 - r.culture[i] as f64;
         let away = n.capital as usize != at;
         let far = away as u8 as f64 * (foreign + 0.1);
+        let far = far + 0.5 * r.colony as u8 as f64;
         let bread = 0.3;
         if heretic > far.max(bread) {
             RevoltKind::Religious
@@ -1570,6 +1587,7 @@ impl World {
             Happening::Peasants => self.revolt(i, hot(self), RevoltKind::Peasant),
             Happening::Workers => self.revolt(i, hot(self), RevoltKind::Worker),
             Happening::Separatists => self.revolt(i, hot(self), RevoltKind::Separatist),
+            Happening::Scramble => self.scramble(i),
             Happening::Zealots => self.revolt(i, hot(self), RevoltKind::Religious),
             Happening::NewFaith => self.found_faith(at),
             Happening::Schism => self.schism(),

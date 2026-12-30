@@ -1,0 +1,132 @@
+series,country,year,value,unit,quality,source
+real_gdp_per_head,GBR,1920,7017.0,international dollars,estimate,Maddison via Our World in Data https://ourworldindata.org/grapher/gdp-per-capita-maddison
+real_gdp_per_head,GBR,1921,6792.0,international dollars,estimate,Maddison via Our World in Data https://ourworldindata.org/grapher/gdp-per-capita-maddison
+real_gdp_per_head,GBR,1922,7391.0,international dollars,estimate,Maddison via Our World in Data https://ourworldindata.org/grapher/gdp-per-capita-maddison
+real_gdp_per_head,GBR,1923,7587.0,international dollars,estimate,Maddison via Our World in Data https://ourworldindata.org/grapher/gdp-per-capita-maddison
+real_gdp_per_head,GBR,1924,7844.0,international dollars,estimate,Maddison via Our World in Data https://ourworldindata.org/grapher/gdp-per-capita-maddison
+real_gdp_per_head,GBR,1925,8199.0,international dollars,estimate,Maddison via Our World in Data https://ourworldindata.org/grapher/gdp-per-capita-maddison
+real_gdp_per_head,GBR,1926,7868.0,international dollars,estimate,Maddison via Our World in Data https://ourworldindata.org/grapher/gdp-per-capita-maddison
+real_gdp_per_head,GBR,1927,8472.0,international dollars,estimate,Maddison via Our World in Data https://ourworldindata.org/grapher/gdp-per-capita-maddison
+real_gdp_per_head,GBR,1928,8539.0,international dollars,estimate,Maddison via Our World in Data https://ourworldindata.org/grapher/gdp-per-capita-maddison
+real_gdp_per_head,GBR,1929,8772.0,international dollars,estimate,Maddison via Our World in Data https://ourworldindata.org/grapher/gdp-per-capita-maddison
+real_gdp_per_head,GBR,1930,8673.0,international dollars,estimate,Maddison via Our World in Data https://ourworldindata.org/grapher/gdp-per-capita-maddison
+real_gdp_per_head,GBR,1931,8190.0,international dollars,estimate,Maddison via Our World in Data https://ourworldindata.org/grapher/gdp-per-capita-maddison
+real_gdp_per_head,GBR,1932,8206.0,international dollars,estimate,Maddison via Our World in Data https://ourworldindata.org/grapher/gdp-per-capita-maddison
+real_gdp_per_head,GBR,1933,8411.0,international dollars,estimate,Maddison via Our World in Data https://ourworldindata.org/grapher/gdp-per-capita-maddison
+real_gdp_per_head,GBR,1934,8939.0,international dollars,estimate,Maddison via Our World in Data https://ourworldindata.org/grapher/gdp-per-capita-maddison
+real_gdp_per_head,GBR,1935,9244.0,international dollars,estimate,Maddison via Our World in Data https://ourworldindata.org/grapher/gdp-per-capita-maddison
+real_gdp_per_head,GBR,1936,9620.0,international dollars,estimate,Maddison via Our World in Data https://ourworldindata.org/grapher/gdp-per-capita-maddison
+real_gdp_per_head,GBR,1937,9911.0,international dollars,estimate,Maddison via Our World in Data https://ourworldindata.org/grapher/gdp-per-capita-maddison
+real_gdp_per_head,GBR,1938,9988.0,international dollars,estimate,Maddison via Our World in Data https://ourworldindata.org/grapher/gdp-per-capita-maddison
+unemployment,GBR,1920,0.0195,fraction,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRTUKA
+unemployment,GBR,1921,0.1102,fraction,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRTUKA
+unemployment,GBR,1922,0.0968,fraction,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRTUKA
+unemployment,GBR,1923,0.0799,fraction,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRTUKA
+unemployment,GBR,1924,0.0712,fraction,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRTUKA
+unemployment,GBR,1925,0.0776,fraction,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRTUKA
+unemployment,GBR,1926,0.0867,fraction,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRTUKA
+unemployment,GBR,1927,0.0671,fraction,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRTUKA
+unemployment,GBR,1928,0.0743,fraction,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRTUKA
+unemployment,GBR,1929,0.0718,fraction,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRTUKA
+unemployment,GBR,1930,0.111,fraction,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRTUKA
+unemployment,GBR,1931,0.1488,fraction,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRTUKA
+unemployment,GBR,1932,0.1539,fraction,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRTUKA
+unemployment,GBR,1933,0.1393,fraction,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRTUKA
+unemployment,GBR,1934,0.1173,fraction,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRTUKA
+unemployment,GBR,1935,0.1087,fraction,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRTUKA
+unemployment,GBR,1936,0.0925,fraction,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRTUKA
+unemployment,GBR,1937,0.077,fraction,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRTUKA
+unemployment,GBR,1938,0.092,fraction,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRTUKA
+policy_rate,GBR,1920,0.07,fraction; Bank Rate,measured,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=BOERUKA
+policy_rate,GBR,1921,0.05,fraction; Bank Rate,measured,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=BOERUKA
+policy_rate,GBR,1922,0.03,fraction; Bank Rate,measured,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=BOERUKA
+policy_rate,GBR,1923,0.04,fraction; Bank Rate,measured,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=BOERUKA
+policy_rate,GBR,1924,0.04,fraction; Bank Rate,measured,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=BOERUKA
+policy_rate,GBR,1925,0.05,fraction; Bank Rate,measured,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=BOERUKA
+policy_rate,GBR,1926,0.05,fraction; Bank Rate,measured,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=BOERUKA
+policy_rate,GBR,1927,0.045,fraction; Bank Rate,measured,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=BOERUKA
+policy_rate,GBR,1928,0.045,fraction; Bank Rate,measured,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=BOERUKA
+policy_rate,GBR,1929,0.05,fraction; Bank Rate,measured,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=BOERUKA
+policy_rate,GBR,1930,0.03,fraction; Bank Rate,measured,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=BOERUKA
+policy_rate,GBR,1931,0.06,fraction; Bank Rate,measured,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=BOERUKA
+policy_rate,GBR,1932,0.02,fraction; Bank Rate,measured,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=BOERUKA
+policy_rate,GBR,1933,0.02,fraction; Bank Rate,measured,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=BOERUKA
+policy_rate,GBR,1934,0.02,fraction; Bank Rate,measured,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=BOERUKA
+policy_rate,GBR,1935,0.02,fraction; Bank Rate,measured,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=BOERUKA
+policy_rate,GBR,1936,0.02,fraction; Bank Rate,measured,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=BOERUKA
+policy_rate,GBR,1937,0.02,fraction; Bank Rate,measured,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=BOERUKA
+policy_rate,GBR,1938,0.02,fraction; Bank Rate,measured,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=BOERUKA
+price_level,GBR,1920,3.29,index 2015 = 100,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIUKA
+price_level,GBR,1921,3.01,index 2015 = 100,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIUKA
+price_level,GBR,1922,2.58,index 2015 = 100,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIUKA
+price_level,GBR,1923,2.43,index 2015 = 100,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIUKA
+price_level,GBR,1924,2.41,index 2015 = 100,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIUKA
+price_level,GBR,1925,2.42,index 2015 = 100,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIUKA
+price_level,GBR,1926,2.4,index 2015 = 100,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIUKA
+price_level,GBR,1927,2.34,index 2015 = 100,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIUKA
+price_level,GBR,1928,2.34,index 2015 = 100,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIUKA
+price_level,GBR,1929,2.31,index 2015 = 100,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIUKA
+price_level,GBR,1930,2.25,index 2015 = 100,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIUKA
+price_level,GBR,1931,2.15,index 2015 = 100,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIUKA
+price_level,GBR,1932,2.1,index 2015 = 100,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIUKA
+price_level,GBR,1933,2.05,index 2015 = 100,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIUKA
+price_level,GBR,1934,2.05,index 2015 = 100,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIUKA
+price_level,GBR,1935,2.07,index 2015 = 100,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIUKA
+price_level,GBR,1936,2.08,index 2015 = 100,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIUKA
+price_level,GBR,1937,2.15,index 2015 = 100,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIUKA
+price_level,GBR,1938,2.19,index 2015 = 100,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIUKA
+cpi_inflation,GBR,1921,-0.085106,fraction per year,estimate,computed from the price level
+cpi_inflation,GBR,1922,-0.142857,fraction per year,estimate,computed from the price level
+cpi_inflation,GBR,1923,-0.05814,fraction per year,estimate,computed from the price level
+cpi_inflation,GBR,1924,-0.00823,fraction per year,estimate,computed from the price level
+cpi_inflation,GBR,1925,0.004149,fraction per year,estimate,computed from the price level
+cpi_inflation,GBR,1926,-0.008264,fraction per year,estimate,computed from the price level
+cpi_inflation,GBR,1927,-0.025,fraction per year,estimate,computed from the price level
+cpi_inflation,GBR,1928,0.0,fraction per year,estimate,computed from the price level
+cpi_inflation,GBR,1929,-0.012821,fraction per year,estimate,computed from the price level
+cpi_inflation,GBR,1930,-0.025974,fraction per year,estimate,computed from the price level
+cpi_inflation,GBR,1931,-0.044444,fraction per year,estimate,computed from the price level
+cpi_inflation,GBR,1932,-0.023256,fraction per year,estimate,computed from the price level
+cpi_inflation,GBR,1933,-0.02381,fraction per year,estimate,computed from the price level
+cpi_inflation,GBR,1934,0.0,fraction per year,estimate,computed from the price level
+cpi_inflation,GBR,1935,0.009756,fraction per year,estimate,computed from the price level
+cpi_inflation,GBR,1936,0.004831,fraction per year,estimate,computed from the price level
+cpi_inflation,GBR,1937,0.033654,fraction per year,estimate,computed from the price level
+cpi_inflation,GBR,1938,0.018605,fraction per year,estimate,computed from the price level
+debt_to_gdp,GBR,1920,1.256,fraction of GDP,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=PSDOTUKA
+debt_to_gdp,GBR,1921,1.604,fraction of GDP,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=PSDOTUKA
+debt_to_gdp,GBR,1922,1.786,fraction of GDP,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=PSDOTUKA
+debt_to_gdp,GBR,1923,1.858,fraction of GDP,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=PSDOTUKA
+debt_to_gdp,GBR,1924,1.797,fraction of GDP,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=PSDOTUKA
+debt_to_gdp,GBR,1925,1.733,fraction of GDP,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=PSDOTUKA
+debt_to_gdp,GBR,1926,1.797,fraction of GDP,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=PSDOTUKA
+debt_to_gdp,GBR,1927,1.697,fraction of GDP,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=PSDOTUKA
+debt_to_gdp,GBR,1928,1.694,fraction of GDP,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=PSDOTUKA
+debt_to_gdp,GBR,1929,1.656,fraction of GDP,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=PSDOTUKA
+debt_to_gdp,GBR,1930,1.68,fraction of GDP,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=PSDOTUKA
+debt_to_gdp,GBR,1931,1.807,fraction of GDP,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=PSDOTUKA
+debt_to_gdp,GBR,1932,1.889,fraction of GDP,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=PSDOTUKA
+debt_to_gdp,GBR,1933,1.899,fraction of GDP,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=PSDOTUKA
+debt_to_gdp,GBR,1934,1.795,fraction of GDP,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=PSDOTUKA
+debt_to_gdp,GBR,1935,1.711,fraction of GDP,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=PSDOTUKA
+debt_to_gdp,GBR,1936,1.62,fraction of GDP,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=PSDOTUKA
+debt_to_gdp,GBR,1937,1.55,fraction of GDP,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=PSDOTUKA
+debt_to_gdp,GBR,1938,1.535,fraction of GDP,estimate,Bank of England via FRED https://fred.stlouisfed.org/graph/fredgraph.csv?id=PSDOTUKA
+deficit_to_gdp,GBR,1921,0.04598,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,GBR,1922,0.03718,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,GBR,1923,0.01736,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,GBR,1924,0.01076,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,GBR,1925,0.00184,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,GBR,1926,-0.00484,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,GBR,1927,-0.00217,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,GBR,1928,-0.0037,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,GBR,1929,-0.01131,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,GBR,1930,-0.02894,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,GBR,1931,-0.01158,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,GBR,1932,0.00813,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,GBR,1933,0.02273,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,GBR,1934,0.00802,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,GBR,1935,-0.00218,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,GBR,1936,0.0082,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,GBR,1937,0.01775,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years
+deficit_to_gdp,GBR,1938,0.02944,fraction of GDP,estimate,computed from debt and nominal growth; mean of three years

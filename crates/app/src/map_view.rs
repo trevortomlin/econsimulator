@@ -459,5 +459,9 @@ fn mixed(dull: Color, shares: &[f32], offset: usize) -> Color {
     if offset == 1 && i == 0 {
         return blend(dull, rgb(0x707070), 0.6);
     }
-    blend(dull, rgb(NATIONS[(i + 16 - offset) % 16]), 0.3 + 0.6 * s)
+    blend(
+        dull,
+        rgb(NATIONS[(i + NATIONS.len() - offset) % NATIONS.len()]),
+        0.3 + 0.6 * s,
+    )
 }

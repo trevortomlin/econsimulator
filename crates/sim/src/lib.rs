@@ -10,9 +10,11 @@
 pub mod america;
 pub mod credit;
 pub mod economy;
+pub mod empire;
 pub mod experiments;
 pub mod fast;
 pub mod future;
+pub mod guess;
 pub mod history;
 pub mod local;
 pub mod map;

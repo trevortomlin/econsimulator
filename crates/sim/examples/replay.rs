@@ -1,6 +1,7 @@
 //! Replays a real period and scores it against the record: `replay PERIOD [years|scores]`.
 //!
 //! `replay csv [SEEDS]` prints every yearly value of every period for several worlds instead.
+//! `replay abroad` and `replay csv [SEEDS] abroad` do the same for the other countries.
 use econ_sim::history::{History, Score};
 use econ_sim::{Config, Timeline};
 use rayon::prelude::*;
@@ -55,6 +56,9 @@ fn main() {
     let years = a.get(1).is_some_and(|x| x == "years");
     let list: Vec<History> = match History::from_key(first) {
         Some(h) => vec![h],
+        None if first == "abroad" || a.get(2).is_some_and(|x| x == "abroad") => {
+            History::ABROAD.to_vec()
+        }
         None => History::ALL.to_vec(),
     };
     if table {

@@ -24,6 +24,10 @@ pub enum History {
     Recent,
     /// From 2025 on, under the laws of 2025. Compared with official forecasts instead of a record.
     Today,
+    Britain,
+    Germany,
+    Japan,
+    Russia,
 }
 
 /// How a data series is lined up with a simulated one.
@@ -86,13 +90,25 @@ impl History {
         History::Recent,
     ];
 
+    /// Other countries. No constant of the model was set by looking at them.
+    pub const ABROAD: [History; 4] = [
+        History::Britain,
+        History::Germany,
+        History::Japan,
+        History::Russia,
+    ];
+
     /// The past periods and the projection.
-    pub const EVERY: [History; 5] = [
+    pub const EVERY: [History; 9] = [
         History::Gilded,
         History::Depression,
         History::Postwar,
         History::Recent,
         History::Today,
+        History::Britain,
+        History::Germany,
+        History::Japan,
+        History::Russia,
     ];
 
     pub fn name(self) -> &'static str {
@@ -102,6 +118,10 @@ impl History {
             History::Postwar => "US 1948 to 1999, postwar",
             History::Recent => "US 2000 to 2024, 2008 and COVID",
             History::Today => "US from 2025, with states and cities",
+            History::Britain => "Britain 1920 to 1938, gold and slump",
+            History::Germany => "Germany 1925 to 1938, slump and rearmament",
+            History::Japan => "Japan 1985 to 2019, bubble and lost decades",
+            History::Russia => "Russia 1989 to 2008, end of planning",
         }
     }
 
@@ -112,11 +132,35 @@ impl History {
             History::Postwar => "postwar",
             History::Recent => "recent",
             History::Today => "today",
+            History::Britain => "britain",
+            History::Germany => "germany",
+            History::Japan => "japan",
+            History::Russia => "russia",
         }
     }
 
     pub fn from_key(key: &str) -> Option<Self> {
         Self::EVERY.into_iter().find(|h| h.key() == key)
+    }
+
+    pub fn country(self) -> &'static str {
+        match self {
+            History::Britain => "United Kingdom",
+            History::Germany => "Germany",
+            History::Japan => "Japan",
+            History::Russia => "Russia",
+            _ => "United States",
+        }
+    }
+
+    fn code(self) -> &'static str {
+        match self {
+            History::Britain => "GBR",
+            History::Germany => "DEU",
+            History::Japan => "JPN",
+            History::Russia => "RUS",
+            _ => "USA",
+        }
     }
 
     pub fn span(self) -> (f64, f64) {
@@ -126,6 +170,10 @@ impl History {
             History::Postwar => (1948.0, 2000.0),
             History::Recent => (2000.0, 2025.0),
             History::Today => (2025.0, 2060.0),
+            History::Britain => (1920.0, 1939.0),
+            History::Germany => (1925.0, 1939.0),
+            History::Japan => (1985.0, 2020.0),
+            History::Russia => (1989.0, 2009.0),
         }
     }
 
@@ -136,6 +184,10 @@ impl History {
             History::Postwar => include_str!("../../../data/us_1946.csv"),
             History::Recent => include_str!("../../../data/us_2000.csv"),
             History::Today => include_str!("../../../data/us_forecasts.csv"),
+            History::Britain => include_str!("../../../data/gb_1920.csv"),
+            History::Germany => include_str!("../../../data/de_1925.csv"),
+            History::Japan => include_str!("../../../data/jp_1985.csv"),
+            History::Russia => include_str!("../../../data/ru_1989.csv"),
         }
     }
 
@@ -143,8 +195,8 @@ impl History {
     pub fn base(self) -> Start {
         match self {
             History::Gilded => Start::Industrial,
-            History::Depression | History::Postwar => Start::Modern,
-            History::Recent | History::Today => Start::AiEra,
+            History::Recent | History::Today | History::Japan => Start::AiEra,
+            _ => Start::Modern,
         }
     }
 
@@ -158,8 +210,10 @@ impl History {
             |bits: u64, less: &[T]| less.iter().fold(bits, |b, &t| b & !(1 << t as usize));
         match self {
             History::Gilded => without(up_to_era(4), &[T::Electricity, T::Fertilizer]),
-            History::Depression => with(4, &[T::Combustion, T::MassProduction, T::Radio]),
-            History::Postwar => with(
+            History::Depression | History::Britain | History::Germany => {
+                with(4, &[T::Combustion, T::MassProduction, T::Radio])
+            }
+            History::Postwar | History::Russia => with(
                 4,
                 &[
                     T::Combustion,
@@ -169,7 +223,7 @@ impl History {
                     T::GreenRev,
                 ],
             ),
-            History::Recent => without(up_to_era(5), &[T::Renewables]),
+            History::Recent | History::Japan => without(up_to_era(5), &[T::Renewables]),
             History::Today => with(5, &[T::MachineLearning]),
         }
     }
@@ -181,6 +235,10 @@ impl History {
             History::Depression => 0.03,
             History::Postwar => 0.023,
             History::Recent | History::Today => 0.013,
+            History::Britain => 0.018,
+            History::Germany => 0.025,
+            History::Japan => 0.013,
+            History::Russia => 0.006,
         }
     }
 
@@ -192,10 +250,14 @@ impl History {
             History::Postwar => 0.92,
             History::Recent => 0.333,
             History::Today => 0.99,
+            History::Britain => 1.256,
+            History::Germany => 0.2,
+            History::Japan => 0.68,
+            History::Russia => 0.2,
         }
     }
 
-    /// Yearly values of a series for the United States.
+    /// Yearly values of a series for the country of this period.
     pub fn data(self, series: &str) -> Vec<(f64, f64)> {
         // For the years ahead, forecasts of the Congressional Budget Office stand in for the record.
         let series = match (self, series) {
@@ -208,7 +270,7 @@ impl History {
             .lines()
             .filter_map(|l| {
                 let mut f = l.splitn(5, ',');
-                if f.next()? != series || f.next()? != "USA" {
+                if f.next()? != series || f.next()? != self.code() {
                     return None;
                 }
                 Some((f.next()?.parse().ok()?, f.next()?.parse().ok()?))
@@ -218,7 +280,7 @@ impl History {
 
     /// What the government did and what hit the country, by date.
     pub fn script(self) -> &'static [(f64, Choice)] {
-        static ALL: [OnceLock<Vec<(f64, Choice)>>; 5] = [const { OnceLock::new() }; 5];
+        static ALL: [OnceLock<Vec<(f64, Choice)>>; 9] = [const { OnceLock::new() }; 9];
         ALL[self as usize].get_or_init(|| self.write_script())
     }
 
@@ -242,6 +304,12 @@ impl History {
                 if let Some((_, r)) = raised.iter().find(|x| x.0 == *year) {
                     p(*year, P::Deficit, s - r);
                 }
+            }
+            for (year, d) in self.data("deficit_to_gdp") {
+                p(year, P::Deficit, d);
+            }
+            for (year, x) in self.data("private_sector_share") {
+                p(year, P::StateOwnership, 1.0 - x);
             }
             for (year, d) in self.data("defense_to_gdp") {
                 p(year, P::Military, d);
@@ -350,12 +418,14 @@ impl History {
                     p(1995.0, P::Health, 0.06);
                     // A central bank that tolerated more inflation, until Volcker.
                     p(1966.0, P::InflationTarget, 0.045);
-                    p(1972.0, P::InflationTarget, 0.065);
+                    p(1972.0, P::InflationTarget, 0.07);
+                    p(1974.0, P::InflationTarget, 0.085);
                     p(1951.2, P::CentralBank, 1.0);
                     // Studies find that before 1979 rates rose by less than inflation did.
                     p(1965.9, P::FedPressure, 1.0);
                     p(1979.8, P::FedPressure, 0.0);
-                    p(1979.8, P::InflationTarget, 0.04);
+                    p(1979.8, P::InflationTarget, 0.06);
+                    p(1981.5, P::InflationTarget, 0.04);
                     p(1984.0, P::InflationTarget, 0.03);
                     p(1994.0, P::InflationTarget, 0.022);
                     p(1971.6, P::GoldStandard, 0.0);
@@ -466,6 +536,164 @@ impl History {
                     p(2029.0, P::Migrants, 0.0015);
                     p(2031.0, P::Migrants, 0.0034);
                 }
+                History::Britain => {
+                    for (k, v) in [
+                        (P::GoldStandard, 0.3),
+                        (P::CentralBank, 0.6),
+                        (P::InflationTarget, 0.0),
+                        (P::DepositInsurance, 0.0),
+                        (P::Bailouts, 0.5),
+                        (P::Regulation, 0.12),
+                        (P::Unions, 0.45),
+                        (P::Infrastructure, 0.03),
+                        (P::Education, 0.025),
+                        (P::Health, 0.012),
+                        (P::Stimulus, 0.0),
+                        (P::Unemployment, 0.35),
+                        (P::MinWage, 0.1),
+                        (P::Checks, 0.0),
+                        (P::Qe, 0.0),
+                        (P::Tariff, 0.05),
+                        (P::BankCapital, 0.1),
+                        (P::WorkWeek, 47.0),
+                        (P::Military, 0.04),
+                    ] {
+                        p(from, k, v);
+                    }
+                    p(1922.0, P::Military, 0.028);
+                    p(1924.0, P::Military, 0.025);
+                    // Back to gold at the old parity, and off it in the crisis of 1931.
+                    p(1925.3, P::GoldStandard, 1.0);
+                    p(1931.7, P::GoldStandard, 0.2);
+                    p(1931.7, P::InflationTarget, 0.015);
+                    p(1926.9, P::Unions, 0.35);
+                    p(1932.2, P::Tariff, 0.13);
+                    p(1936.0, P::Military, 0.04);
+                    p(1937.0, P::Military, 0.055);
+                    p(1938.0, P::Military, 0.075);
+                }
+                History::Germany => {
+                    for (k, v) in [
+                        (P::GoldStandard, 1.0),
+                        (P::CentralBank, 0.5),
+                        (P::DepositInsurance, 0.0),
+                        (P::Bailouts, 0.3),
+                        (P::Regulation, 0.15),
+                        (P::Unions, 0.5),
+                        (P::Infrastructure, 0.03),
+                        (P::Education, 0.035),
+                        (P::Health, 0.02),
+                        (P::Stimulus, 0.0),
+                        (P::Unemployment, 0.3),
+                        (P::MinWage, 0.2),
+                        (P::Checks, 0.0),
+                        (P::Qe, 0.0),
+                        (P::Tariff, 0.1),
+                        (P::BankCapital, 0.1),
+                        (P::WorkWeek, 48.0),
+                        (P::Military, 0.01),
+                        (P::Deficit, 0.01),
+                    ] {
+                        p(from, k, v);
+                    }
+                    // The cabinet of 1930 to 1932 cut spending to hold on to gold.
+                    p(1930.3, P::Deficit, 0.0);
+                    p(1930.6, P::Unemployment, 0.2);
+                    p(1931.6, P::GoldStandard, 0.3);
+                    p(1931.6, P::Bailouts, 0.8);
+                    p(1932.0, P::Tariff, 0.2);
+                    // Work programs, the end of free unions, then arms paid for with debt.
+                    p(1933.4, P::Unions, 0.0);
+                    p(1933.5, P::Stimulus, 0.03);
+                    p(1933.5, P::Deficit, 0.03);
+                    p(1934.0, P::Military, 0.04);
+                    p(1935.0, P::Military, 0.07);
+                    p(1935.0, P::Deficit, 0.05);
+                    p(1935.0, P::Stimulus, 0.01);
+                    p(1936.0, P::Military, 0.10);
+                    p(1937.0, P::Military, 0.13);
+                    p(1938.0, P::Military, 0.18);
+                    p(1938.0, P::Deficit, 0.09);
+                    p(1936.8, P::PriceControls, 0.7);
+                }
+                History::Japan => {
+                    for (k, v) in [
+                        (P::GoldStandard, 0.0),
+                        (P::CentralBank, 1.0),
+                        (P::InflationTarget, 0.01),
+                        (P::DepositInsurance, 0.95),
+                        (P::Bailouts, 0.6),
+                        (P::Regulation, 0.3),
+                        (P::Unions, 0.25),
+                        (P::Infrastructure, 0.05),
+                        (P::Education, 0.04),
+                        (P::Health, 0.05),
+                        (P::Unemployment, 0.15),
+                        (P::MinWage, 0.2),
+                        (P::Checks, 0.0),
+                        (P::Stimulus, 0.0),
+                        (P::Military, 0.01),
+                        (P::BankCapital, 0.06),
+                        (P::WorkWeek, 42.0),
+                        (P::Tariff, 0.03),
+                        (P::Qe, 0.0),
+                    ] {
+                        p(from, k, v);
+                    }
+                    p(1992.7, P::Stimulus, 0.015);
+                    p(2002.0, P::Stimulus, 0.0);
+                    p(1994.0, P::WorkWeek, 40.0);
+                    p(2000.0, P::Health, 0.06);
+                    p(2009.0, P::Health, 0.08);
+                    p(2009.2, P::Stimulus, 0.015);
+                    p(2011.0, P::Stimulus, 0.0);
+                    p(1998.8, P::Bailouts, 0.9);
+                    // Bond buying from 2001 to 2006, and on a far larger scale from 2013.
+                    p(2001.2, P::Qe, 0.03);
+                    p(2006.2, P::Qe, 0.0);
+                    p(2013.3, P::Qe, 0.12);
+                    p(2016.7, P::Qe, 0.06);
+                    p(2013.1, P::InflationTarget, 0.02);
+                }
+                History::Russia => {
+                    for (k, v) in [
+                        (P::GoldStandard, 0.0),
+                        (P::CentralBank, 0.1),
+                        (P::DepositInsurance, 0.9),
+                        (P::Bailouts, 0.9),
+                        (P::Regulation, 0.8),
+                        (P::Unions, 0.1),
+                        (P::Infrastructure, 0.04),
+                        (P::Education, 0.045),
+                        (P::Health, 0.03),
+                        (P::Unemployment, 0.0),
+                        (P::MinWage, 0.2),
+                        (P::Checks, 0.0),
+                        (P::Stimulus, 0.0),
+                        (P::Military, 0.12),
+                        (P::BankCapital, 0.06),
+                        (P::WorkWeek, 41.0),
+                        (P::Tariff, 0.1),
+                        (P::Qe, 0.0),
+                        (P::PriceControls, 0.9),
+                        (P::Deficit, 0.08),
+                        (P::MoneyFinance, 1.0),
+                    ] {
+                        p(from, k, v);
+                    }
+                    p(1991.0, P::Deficit, 0.15);
+                    p(1992.0, P::PriceControls, 0.1);
+                    p(1992.0, P::Military, 0.05);
+                    p(1992.0, P::Regulation, 0.3);
+                    p(1992.0, P::Unemployment, 0.1);
+                    p(1993.0, P::Deficit, 0.10);
+                    p(1995.3, P::MoneyFinance, 0.1);
+                    p(1995.3, P::CentralBank, 0.5);
+                    p(1995.3, P::InflationTarget, 0.1);
+                    p(1996.0, P::Deficit, 0.08);
+                    p(1999.0, P::Deficit, 0.0);
+                    p(2000.0, P::Deficit, -0.03);
+                }
             }
         }
         use ShockKind::*;
@@ -481,9 +709,9 @@ impl History {
             ],
             History::Depression => &[
                 (1928.2, TightMoney, 0.02, 1.5),
-                (1929.8, Confidence, 0.5, 3.5),
-                (1930.8, BankLosses, 0.10, 1.0),
-                (1931.7, BankLosses, 0.15, 1.5),
+                (1929.8, Confidence, 0.45, 3.5),
+                (1930.8, BankLosses, 0.09, 1.0),
+                (1931.7, BankLosses, 0.13, 1.5),
                 (1931.75, TightMoney, 0.05, 1.5),
                 (1937.0, TightMoney, 0.06, 1.0),
                 (1937.4, Confidence, 0.25, 1.0),
@@ -492,7 +720,10 @@ impl History {
                 (1957.6, Confidence, 0.12, 1.0),
                 // Oil cost 2.5 times as much in 1974, stayed there, and doubled again by 1980.
                 (1973.8, Energy, 0.9, 11.0),
+                // The Federal Reserve raised rates to 13% in 1974 and to 19% in 1981.
+                (1973.4, TightMoney, 0.05, 1.5),
                 (1974.0, Confidence, 0.15, 1.5),
+                (1980.8, TightMoney, 0.16, 2.2),
                 (1979.2, Energy, 1.4, 7.0),
                 (1987.8, Confidence, 0.08, 0.5),
                 (1990.6, Energy, 0.3, 1.0),
@@ -504,13 +735,50 @@ impl History {
                 (2001.2, Confidence, 0.1, 1.5),
                 (2006.6, Housing, 0.08, 3.0),
                 (2008.2, Energy, 0.3, 0.8),
-                (2008.0, BankLosses, 0.06, 2.0),
-                (2008.7, Confidence, 0.15, 4.0),
+                (2008.0, BankLosses, 0.045, 2.0),
+                (2008.7, Confidence, 0.12, 4.0),
                 (2020.2, Pandemic, 0.18, 1.3),
                 (2021.3, Energy, 0.5, 1.8),
             ],
             // The closure of the Strait of Hormuz.
             History::Today => &[(2026.2, Energy, 0.35, 1.2)],
+            History::Britain => &[
+                // Bank Rate of 7% ended the boom after the war.
+                (1920.3, TightMoney, 0.10, 1.8),
+                (1920.8, Confidence, 0.25, 1.5),
+                (1925.3, TightMoney, 0.03, 2.0),
+                // The coal and general strikes.
+                (1926.3, Output, 0.05, 0.6),
+                (1929.9, Confidence, 0.25, 2.5),
+                (1931.6, Confidence, 0.1, 1.0),
+            ],
+            History::Germany => &[
+                (1925.8, Confidence, 0.2, 0.8),
+                // Foreign loans stop, then flee.
+                (1929.0, TightMoney, 0.03, 2.0),
+                (1930.7, Confidence, 0.4, 3.0),
+                (1931.5, BankLosses, 0.12, 1.5),
+                (1931.5, TightMoney, 0.05, 1.0),
+            ],
+            History::Japan => &[
+                // Easy lending against land, then a long fall in its price.
+                (1986.0, Housing, -0.2, 4.5),
+                (1989.6, TightMoney, 0.08, 1.8),
+                (1990.1, Confidence, 0.15, 2.0),
+                (1991.0, Housing, 0.08, 13.0),
+                (1992.5, BankLosses, 0.03, 4.0),
+                (1997.8, BankLosses, 0.07, 2.5),
+                (1997.8, Confidence, 0.15, 1.5),
+                (2008.7, Confidence, 0.3, 1.5),
+                (2011.2, Output, 0.02, 1.0),
+            ],
+            // Supply chains between the republics broke and trade with the old allies ended.
+            History::Russia => &[
+                (1990.5, Output, 0.25, 9.0),
+                (1992.0, Confidence, 0.2, 4.0),
+                (1998.6, Confidence, 0.3, 1.0),
+                (1998.6, BankLosses, 0.12, 1.0),
+            ],
         };
         for &(year, kind, size, years) in shocks {
             let shock = Shock {

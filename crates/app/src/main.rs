@@ -1,11 +1,13 @@
 //! Desktop app for the economy simulator.
 //!
 //! Options, mostly for scripted runs: `--seed N`, `--start stone|industrial|modern|ai`,
-//! `--history gilded|depression|postwar|recent|today`, `--preset N`, `--run-to YEAR`,
+//! `--history gilded|depression|postwar|recent|today|britain|germany|japan|russia`, `--preset N`, `--run-to YEAR`,
 //! `--layer NAME`, `--tab NAME`, `--nation N`, `--story NAME`, `--demo`,
+//! `--build` (runs the example in the tab for stories of your own),
 //! `--screenshot FILE` (draws a few frames, saves a picture and exits).
 
 mod america;
+mod builder;
 mod map_view;
 mod panels;
 mod theme;
@@ -61,6 +63,7 @@ pub struct App {
     /// Scenario to play once its world is built.
     story: Option<&'static Scenario>,
     shock_scale: f64,
+    builder: builder::Builder,
     /// Match with the record, and the branch and length it was computed for.
     scores: Option<((usize, usize), Vec<Score>)>,
 }
@@ -108,6 +111,7 @@ impl App {
             goal: None,
             story: None,
             shock_scale: 1.0,
+            builder: Default::default(),
             scores: None,
             time,
         }
@@ -447,7 +451,7 @@ fn setup_window(app: &mut App, ctx: &egui::Context) {
                 }
             }
             if cfg.history.is_none() {
-                ui.add(egui::Slider::new(&mut cfg.nations, 2..=14).text("nations"));
+                ui.add(egui::Slider::new(&mut cfg.nations, 2..=20).text("nations"));
                 ui.horizontal(|ui| {
                     ui.label("Map");
                     for (name, w, h) in [("Small", 64, 32), ("Medium", 100, 50), ("Large", 140, 70)]
@@ -514,6 +518,7 @@ fn interface(app: &mut App, hover: Option<usize>) -> (Rect, bool) {
                         Tab::History => panels::history(app, ui),
                         Tab::Turmoil => turmoil::show(app, ui),
                         Tab::Stories => turmoil::stories(app, ui),
+                        Tab::Builder => builder::build(app, ui),
                     });
             });
         egui::TopBottomPanel::bottom("charts")
@@ -612,6 +617,7 @@ struct Args {
     tab: Option<Tab>,
     nation: Option<usize>,
     demo: bool,
+    build: bool,
     screenshot: Option<String>,
     story: Option<&'static Scenario>,
 }
@@ -624,6 +630,7 @@ fn args() -> Args {
         tab: None,
         nation: None,
         demo: false,
+        build: false,
         screenshot: None,
         story: None,
     };
@@ -631,6 +638,10 @@ fn args() -> Args {
     while let Some(k) = it.next() {
         if k == "--demo" {
             a.demo = true;
+            continue;
+        }
+        if k == "--build" {
+            a.build = true;
             continue;
         }
         let v = it.next().unwrap_or_default();
@@ -724,6 +735,9 @@ async fn main() {
     if a.demo {
         app.nation = None;
     }
+    if a.build {
+        app.builder.start();
+    }
 
     egui_macroquad::cfg(|ctx| {
         ctx.set_theme(egui::Theme::Dark);
@@ -742,7 +756,9 @@ async fn main() {
                 let (story, tab, nation) = (app.story.take(), app.tab, app.nation);
                 // Stories from the same world pile up as branches to compare.
                 if story.is_none() || cfg != app.time.config {
+                    let builder = std::mem::take(&mut app.builder);
                     app = App::new(cfg);
+                    app.builder = builder;
                 }
                 if let Some(x) = story {
                     app.tab = tab;
@@ -787,7 +803,7 @@ async fn main() {
             app.map.zoom = 0.0;
         }
         if let Some(path) = &a.screenshot {
-            if frames > 12 {
+            if frames > 12 && !app.builder.running() {
                 get_screen_data().export_png(path);
                 return;
             }

@@ -2,6 +2,7 @@
 //! that set off crises.
 
 use crate::economy::modernity;
+use crate::guess::G;
 use crate::policy::P;
 use crate::rules::Ch;
 use crate::types::*;
@@ -17,6 +18,17 @@ const NORMAL_LTV: f64 = 0.75;
 const BORROWS: [f64; NC] = [0.6, 0.9, 1.1, 1.3, 0.5];
 
 impl Nation {
+    /// Share of the money for wants beyond food and heat that modern households put aside, because
+    /// borrowing is dear, jobs are at risk or a banking crisis is still fresh.
+    pub fn caution(&self) -> f64 {
+        let dear = (self.felt_rate - 0.025).clamp(-0.02, 0.12);
+        let fear = (1.0 - self.mood).max(0.0);
+        let x = self.guess.of(G::Dear) * dear
+            + self.guess.of(G::Wary) * self.wary
+            + self.guess.of(G::Fear) * fear;
+        modernity(self.tech) * x.clamp(0.0, 0.3)
+    }
+
     /// Present strength of one kind of shock, summed over all in force.
     pub fn shock(&self, kind: ShockKind) -> f64 {
         self.shocks
@@ -72,7 +84,7 @@ impl Nation {
     /// Extra cash people want to hold, as a multiple of normal, when confidence is low.
     pub fn hoarding(&self) -> f64 {
         let m = modernity(self.tech);
-        1.0 + 1.4 * m * (1.0 - self.mood).max(0.0) + 1.0 * m * self.run_risk()
+        1.0 + self.guess.of(G::Hoard) * m * (1.0 - self.mood).max(0.0) + 1.0 * m * self.run_risk()
     }
 
     /// Updates confidence and ages shocks. Runs before spending is decided.
@@ -83,7 +95,7 @@ impl Nation {
         self.usual_jobless += (jobless - self.usual_jobless) * ease(0.12, dt);
         let goal = 1.0
             - 0.7 * self.panic
-            - 0.31 * worse.clamp(-0.06, 0.25)
+            - self.guess.of(G::JobFear) * worse.clamp(-0.06, 0.25)
             - 1.6 * self.shock(ShockKind::Confidence)
             - 0.5 * self.shock(ShockKind::Pandemic)
             - BANK_FEAR * self.shock(ShockKind::BankLosses)
@@ -91,6 +103,17 @@ impl Nation {
             + self.nerves
             + 0.3 * self.hype;
         self.mood += (goal.clamp(0.1, 1.2) - self.mood) * ease(1.5, dt);
+        let real = (self.policy_rate - self.inflation).clamp(-0.05, 0.15);
+        self.felt_rate += (real - self.felt_rate) * ease(1.0, dt);
+        let crisis = (10.0 * self.shock(ShockKind::BankLosses))
+            .max(self.panic)
+            .min(1.0);
+        let speed = if crisis > self.wary {
+            1.5
+        } else {
+            self.guess.of(G::Forget)
+        };
+        self.wary += (crisis - self.wary) * ease(speed, dt);
         for s in &mut self.shocks {
             s.age += dt;
         }

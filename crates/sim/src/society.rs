@@ -1,6 +1,7 @@
 //! Government budgets and behavior, population, mobility, unrest and research for one nation.
 
 use crate::economy::{modernity, transport_tech, Work, PARTICIPATION};
+use crate::guess::G;
 use crate::policy::{Gov, ALL as POLICIES_ALL, P, POLICIES};
 use crate::rng::Rng;
 use crate::rules::{rule_of, Ch, Pays, RULES};
@@ -58,7 +59,7 @@ impl Nation {
         let labor: f64 = regs.iter().flat_map(|r| r.labor).sum::<f64>().max(1.0);
         let slump = self.flows.jobless / labor - self.usual_jobless;
         let credit = if self.fiat() && slump > 0.02 {
-            credit + (4.0 * (slump - 0.02)).min(0.4) * self.p(P::CentralBank) * gdp * dt
+            credit + (8.0 * (slump - 0.01).max(0.0)).min(0.6) * self.p(P::CentralBank) * gdp * dt
         } else {
             credit
         };
@@ -303,7 +304,7 @@ impl Nation {
         }
     }
 
-    fn pay_owners(&mut self, regs: &mut [Region], amount: f64) {
+    pub(crate) fn pay_owners(&mut self, regs: &mut [Region], amount: f64) {
         let held: f64 = regs.iter().flat_map(|r| &r.pop).map(|q| q.equity).sum();
         if held <= 0.0 {
             self.pool += amount;
@@ -565,6 +566,11 @@ impl Nation {
             P::FaithFreedom,
             [0.6, 0.4, 0.2, 0.3, 0.6, 0.95, 0.5, 0.2][g],
         );
+        set(P::Slavery, self.slavery_custom());
+        set(
+            P::ColonyRule,
+            if has(self.tech, T::Radio) { 0.3 } else { 0.7 },
+        );
         set(P::Alliances, 0.5);
         set(P::Aggression, 0.5);
         set(P::IncomeTax, tax[0] * e);
@@ -710,6 +716,7 @@ impl Nation {
         if let Some(v) = self.overrides[P::LawFights as usize] {
             self.policy[P::LawFights as usize] = v.clamp(0.0, 1.0);
         }
+        self.press_owners(jobless, dt);
         let speed = ease(if at_war { 1.2 } else { 0.35 }, dt);
         for &p in POLICIES_ALL {
             let i = p as usize;
@@ -729,7 +736,7 @@ impl Nation {
             let chosen = chosen.map(|v| self.pass_law(p, v, year, dt));
             let given = self.scripted[i].map(|v| v + self.agenda(p));
             self.policy[i] = match chosen.or(given) {
-                Some(v) => v.clamp(d.min, d.max),
+                Some(v) => (v * self.lobbied(p)).clamp(d.min, d.max),
                 None => {
                     let k = if d.group == "Taxes" {
                         ease(3.0, dt)
@@ -755,6 +762,30 @@ impl Nation {
             self.exhaustion *= (-0.35 * dt).exp();
         }
         self.maybe_reform(unrest, avg(&|r| r.literacy), cx.wild, dt);
+    }
+
+    /// Owners who live off machines spend part of it on keeping their gains. Voters who lost their
+    /// jobs push back, and limits on campaign money help them.
+    fn press_owners(&mut self, jobless: f64, dt: f64) {
+        if !has(self.tech, T::MachineLearning) {
+            return;
+        }
+        let labor = self.flows.wages / self.flows.gdp.max(1e-9);
+        let rich = ((0.6 - labor) / 0.4).clamp(0.0, 1.0);
+        let anger = (jobless - self.usual_jobless).clamp(0.0, 0.1) * 5.0 * self.gov.voice();
+        let limits = 1.0 - 0.6 * self.p(P::CampaignLimits);
+        let goal = self.guess.of(G::Lobby) * rich * limits * (1.0 - anger);
+        self.lobby += (goal.clamp(0.0, 0.9) - self.lobby) * ease(0.3, dt);
+    }
+
+    /// Share of a law that survives the lobbyists of the owners it would cost.
+    fn lobbied(&self, p: P) -> f64 {
+        match p {
+            P::AutomationTax | P::ComputeTax | P::WealthTax | P::WealthFund | P::NationalizeAi => {
+                1.0 - self.lobby
+            }
+            _ => 1.0,
+        }
     }
 
     fn maybe_reform(&mut self, unrest: f64, literacy: f64, wild: bool, dt: f64) {
@@ -834,10 +865,7 @@ impl Nation {
     pub fn live(&mut self, regs: &mut [Region], culture: &Culture, dt: f64) {
         let m = modernity(self.tech);
         let people: f64 = regs.iter().map(Region::people).sum::<f64>().max(1.0);
-        let med = 0.22 * has(self.tech, T::Law) as u8 as f64
-            + 0.9 * has(self.tech, T::GermTheory) as u8 as f64
-            + 0.9 * has(self.tech, T::Antibiotics) as u8 as f64
-            + 0.4 * has(self.tech, T::Computers) as u8 as f64;
+        let med = crate::empire::cures(self.tech).max(self.cures);
         let care = 1.0 + (self.flows.health / 0.05).min(2.0) * 0.35;
         let medicine = (-0.72 * med * care.min(1.7)).exp();
         let gini = self
@@ -862,6 +890,10 @@ impl Nation {
             let tasks = |s: usize| self.automation[s][c] * self.flows.sector[s];
             (0..NG).map(tasks).sum::<f64>() / size
         });
+
+        // Newspapers and schools teach people to think of themselves as nations.
+        let late = has(self.tech, T::Printing) as u8 as f64 * m;
+        let nation = self.guess.of(G::Nationalism) * late;
 
         // Minorities of another faith resent a state that favors the main one.
         let heretics = if self.faith > 0 {
@@ -921,6 +953,12 @@ impl Nation {
 
             let read = school * 58.0 * (0.3 + 0.7 * print) + 0.10 * print + 0.02;
             let goal = 1.0 - (-read * (1.0 + 0.8 * self.learning)).exp();
+            let kept = if r.colony {
+                self.guess.of(G::ColonySchools) * self.p(P::ColonyRule)
+            } else {
+                0.0
+            };
+            let goal = goal * (1.0 - kept.min(1.0)) * (1.0 - 0.5 * r.enslaved);
             r.literacy += (goal - r.literacy) * ease(0.035, dt);
 
             // People move toward occupations that pay more than the usual premium for training.
@@ -987,7 +1025,9 @@ impl Nation {
                 + 1.6 * hunger
                 + 1.1 * (local_jobless - 0.06).max(0.0) * (1.2 - 0.6 * relief)
                 + 0.9 * (gini - 0.42).max(0.0)
-                + 0.22 * foreign
+                + 0.22 * foreign * (1.0 + nation * r.literacy)
+                + 0.1 * r.colony as u8 as f64 * self.p(P::ColonyRule)
+                + 0.25 * r.enslaved
                 + heretics * (1.0 - r.religion[self.faith as usize] - r.religion[0]) as f64
                 + 0.5 * (burden - 0.25 - 0.2 * m).max(0.0)
                 + 0.30 * self.exhaustion
@@ -1037,7 +1077,8 @@ impl Nation {
             for (i, r) in regs.iter_mut().enumerate() {
                 let x = (score(r) / mean).ln();
                 if x < 0.0 {
-                    let share = (rate * -x * 2.0).min(0.2);
+                    let bound = if c == 0 { r.enslaved } else { 0.0 };
+                    let share = (rate * -x * 2.0).min(0.2) * (1.0 - bound);
                     let q = &mut r.pop[c];
                     let (n, money) = (q.n * share, q.money.max(0.0) * share);
                     let (equity, income) = (q.equity * share, q.income * share);
@@ -1095,7 +1136,7 @@ impl Nation {
         let spare = (living as f64 / 2.0).clamp(0.4, 12.0).sqrt();
         let funded = 1.0 + 45.0 * self.flows.research + 4.0 * self.p(P::SpaceProgram);
         let free = 0.75 + 0.35 * self.gov.voice();
-        1.0 * (people / 1e6).powf(0.25)
+        1.0 * (people / 1e6).powf(self.guess.of(G::Minds))
             * spare
             * (0.25 + literacy)
             * science
@@ -1103,6 +1144,7 @@ impl Nation {
             * free
             * (0.8 + 0.4 * openness)
             * (1.0 + 1.5 * self.ai_mind)
+            * (1.0 + self.guess.of(G::Rivalry) * self.spur)
     }
 
     /// Advances technology. `known_by` is the share of contacted nations that have each tech.

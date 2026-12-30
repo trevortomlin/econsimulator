@@ -89,6 +89,8 @@ policies! {
     FaithFreedom, "Freedom of faith", "Faith and war", 0.0, 1.0, "%", None, "Rights of people with another faith. Without them, minorities convert or rebel.";
     Alliances, "Willingness to ally", "Faith and war", 0.0, 1.0, "%", Some(T::Law), "How readily the nation signs alliances. They deter attacks, and pull it into other people's wars.";
     Aggression, "Aggression", "Faith and war", 0.0, 1.0, "%", None, "How readily it starts a war. 50% is normal and 0 means it never attacks.";
+    Slavery, "Slavery", "Faith and war", 0.0, 1.0, "%", None, "How far the law allows it. Owners get part of the pay, captives are sold overseas, and schooling and calm suffer. 0 ends it within years.";
+    ColonyRule, "Rule over colonies", "Faith and war", 0.0, 1.0, "%", Some(T::Navigation), "How hard overseas lands are squeezed. Brings income to the mother country, and takes schools and calm from the colony.";
     Zoning, "Zoning limits", "City rules", 0.0, 1.0, "%", Some(T::Fiat), "Share of what the market would build that local rules forbid: single-family zones, lot sizes, parking and height limits.";
     PermitTime, "Housing permit time", "City rules", 0.0, 3.0, "years", Some(T::Fiat), "Wait for a permit to build homes. Adds interest cost and slows supply.";
     RentControl, "Rent control", "City rules", 0.0, 1.0, "%", Some(T::Fiat), "Share of rentals with capped rents. Landlords sell or convert some of them.";
