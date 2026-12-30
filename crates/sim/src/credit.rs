@@ -87,7 +87,9 @@ impl Nation {
             - 1.6 * self.shock(ShockKind::Confidence)
             - 0.5 * self.shock(ShockKind::Pandemic)
             - BANK_FEAR * self.shock(ShockKind::BankLosses)
-            + 0.6 * self.house_trend.clamp(-0.15, 0.1);
+            + 0.6 * self.house_trend.clamp(-0.15, 0.1)
+            + self.nerves
+            + 0.3 * self.hype;
         self.mood += (goal.clamp(0.1, 1.2) - self.mood) * ease(1.5, dt);
         for s in &mut self.shocks {
             s.age += dt;

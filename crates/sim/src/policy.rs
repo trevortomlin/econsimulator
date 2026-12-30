@@ -85,6 +85,10 @@ policies! {
     BankCapital, "Bank capital rule", "Money", 0.03, 0.3, "%", Some(T::Banking), "Equity banks must hold per unit of loans.";
     Bailouts, "Bank bailouts", "Money", 0.0, 1.0, "%", Some(T::CentralBank), "Share of failed bank losses covered by the state.";
     MoneyFinance, "Money-financed deficits", "Money", 0.0, 1.0, "%", Some(T::CentralBank), "Share of deficits paid with new money.";
+    StateFaith, "State church", "Faith and war", 0.0, 1.0, "%", None, "How far the state backs the main faith. It wins converts and slows the loss of faith.";
+    FaithFreedom, "Freedom of faith", "Faith and war", 0.0, 1.0, "%", None, "Rights of people with another faith. Without them, minorities convert or rebel.";
+    Alliances, "Willingness to ally", "Faith and war", 0.0, 1.0, "%", Some(T::Law), "How readily the nation signs alliances. They deter attacks, and pull it into other people's wars.";
+    Aggression, "Aggression", "Faith and war", 0.0, 1.0, "%", None, "How readily it starts a war. 50% is normal and 0 means it never attacks.";
     Zoning, "Zoning limits", "City rules", 0.0, 1.0, "%", Some(T::Fiat), "Share of what the market would build that local rules forbid: single-family zones, lot sizes, parking and height limits.";
     PermitTime, "Housing permit time", "City rules", 0.0, 3.0, "years", Some(T::Fiat), "Wait for a permit to build homes. Adds interest cost and slows supply.";
     RentControl, "Rent control", "City rules", 0.0, 1.0, "%", Some(T::Fiat), "Share of rentals with capped rents. Landlords sell or convert some of them.";

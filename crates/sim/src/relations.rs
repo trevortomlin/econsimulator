@@ -5,6 +5,7 @@ use crate::economy::{modernity, transport_tech, Work};
 use crate::map::{distance, neighbors, Terrain, NONE};
 use crate::policy::{Gov, P};
 use crate::tech::{era_of, has, T};
+use crate::turmoil::UNBELIEF;
 use crate::types::good::*;
 use crate::types::*;
 
@@ -14,6 +15,15 @@ const FREIGHT: [f64; NG] = [1.2, 1.6, 0.9, 1.1, 0.6, 0.7, 0.0, 0.3, 0.2];
 /// How much buyers care for foreign makes of a good that is also made at home. Cars and clothes
 /// differ by maker, grain and coal hardly do.
 const VARIETY: [f64; NG] = [0.3, 0.1, 0.4, 0.5, 1.0, 1.0, 0.0, 0.3, 0.3];
+
+/// How much a fall in the share spent at home raises productivity. One sector without traded parts
+/// gives about 0.2, many sectors with traded parts several times that (Costinot and
+/// Rodriguez-Clare 2014). Replays leave it out, since their productivity comes from the record.
+const TRADE_GAIN: f64 = 0.8;
+
+/// Output an autocracy loses in the long run. Countries that turn democratic are about 20% richer
+/// after 25 years (Acemoglu, Naidu, Restrepo and Robinson 2019).
+const AUTOCRAT: f64 = 0.17;
 
 fn war_tech(tech: u64) -> f64 {
     [
@@ -38,12 +48,16 @@ fn war_tech(tech: u64) -> f64 {
 impl Nation {
     pub fn strength(&self) -> f64 {
         let kit = (self.equipment / self.soldiers.max(1.0)).min(40.0);
-        self.soldiers * (0.5 + kit.sqrt()) * war_tech(self.tech) * (1.0 - 0.4 * self.exhaustion)
+        self.soldiers
+            * (0.5 + kit.sqrt())
+            * war_tech(self.tech)
+            * (1.0 - 0.4 * self.exhaustion)
+            * (0.85 + 0.3 * self.leader.skill)
     }
 }
 
 impl World {
-    fn new_year(&self, dt: f64) -> bool {
+    pub(crate) fn new_year(&self, dt: f64) -> bool {
         dt >= 1.0 || (self.year + dt + 1e-9).floor() > (self.year + 1e-9).floor()
     }
 
@@ -419,6 +433,17 @@ impl World {
                 }
             }
         }
+        if self.history.is_none() {
+            for n in &mut self.nations {
+                let abroad = n.flows.imports.min(n.flows.exports) / n.flows.gdp.max(1e-9);
+                // Rulers whom nobody can vote out protect their friends from rivals.
+                let closed = (n.gov == Gov::Authoritarian) as u8 as f64;
+                let years = 1.0 - (-n.gov_age / 20.0).exp();
+                let goal = (1.0 - abroad.clamp(0.0, 0.5)).powf(-TRADE_GAIN)
+                    * (1.0 - AUTOCRAT * closed * years);
+                n.variety += (goal - n.variety) * ease(0.3, dt);
+            }
+        }
         for n in &mut self.nations {
             if n.alive && has(n.tech, T::Fiat) {
                 let balance = (n.flows.exports - n.flows.imports) / n.flows.gdp.max(1e-9);
@@ -463,12 +488,15 @@ impl World {
                         0.12
                     } else {
                         0.0
-                    };
+                    }
+                    + self.affinity(i, j);
                 let noise = 0.09 * self.rng.normal();
                 let old = self.nations[i].relations[j];
                 let new = (old + (goal - old) * 0.06 + noise).clamp(-1.0, 1.0);
                 self.nations[i].relations[j] = new;
                 self.nations[j].relations[i] = new;
+                self.incident(i, j);
+                let new = self.nations[i].relations[j];
 
                 let reach = border[i][j]
                     || (has(self.nations[i].tech, T::Navigation)
@@ -476,25 +504,41 @@ impl World {
                 if new > -0.3 || !reach || self.at_war(i as u8, j as u8) {
                     continue;
                 }
-                let (si, sj) = (self.nations[i].strength(), self.nations[j].strength());
-                let (x, y) = if si > sj { (i, j) } else { (j, i) };
-                let edge = (si.max(sj) / si.min(sj).max(1.0)).min(4.0);
+                if self.allied(i, j) {
+                    continue;
+                }
+                // Each side guesses the odds, and allies of the other side count.
+                let fog = 0.45 * self.chaos.irrational;
+                let mut odds = |x: usize, y: usize| {
+                    let guess =
+                        (fog * (1.5 - self.nations[x].leader.calm) * self.rng.normal()).exp();
+                    let foe = self.backed_strength(y).max(1.0);
+                    self.nations[x].strength() * guess / foe
+                };
+                let (oi, oj) = (odds(i, j), odds(j, i));
+                let (x, y, edge) = if oi > oj { (i, j, oi) } else { (j, i, oj) };
+                let edge = edge.min(4.0);
                 let atom =
                     has(self.nations[i].tech, T::Nuclear) && has(self.nations[j].tech, T::Nuclear);
                 let mood = 0.5 + self.cultures[x].militarism;
-                let rate = 0.035
+                // Before states and guns, few quarrels end in conquest.
+                let old = era_of(self.nations[x].tech) < 3;
+                let rate = if old { 0.022 } else { 0.05 }
                     * (-new - 0.25)
                     * edge
                     * mood
                     * (1.0 - 0.6 * self.nations[x].gov.voice())
                     * if atom { 0.08 } else { 1.0 }
-                    * (1.0 - self.nations[x].exhaustion).max(0.0).powi(2);
+                    * (1.0 - self.nations[x].exhaustion).max(0.0).powi(2)
+                    * self.chaos.war
+                    * (0.5 + self.nations[x].leader.hawk)
+                    * (2.0 * self.nations[x].p(P::Aggression))
+                    * (1.0 - 0.6 * self.turmoil.league);
                 if self.rng.f() < rate {
                     self.declare(x, y);
                 }
             }
         }
-        self.secede();
     }
 
     fn declare(&mut self, a: usize, b: usize) {
@@ -505,27 +549,17 @@ impl World {
                 .map(|r| r.ore + r.coal + r.oil)
                 .sum::<f64>()
         };
-        let cause = if ore(a) < ore(b) * 0.7 {
+        let holy = 0.6 * self.heresy(a, b);
+        let cause = if self.rng.f() < holy {
+            WarCause::Faith
+        } else if ore(a) < ore(b) * 0.7 {
             WarCause::Resources
         } else if self.nations[a].relations[b] < -0.7 {
             WarCause::Rivalry
         } else {
             WarCause::Territory
         };
-        self.wars.push(War {
-            attacker: a as u8,
-            defender: b as u8,
-            start: self.year,
-            cause,
-            deaths: 0.0,
-        });
-        let why = match cause {
-            WarCause::Resources => "over resources",
-            WarCause::Territory => "over territory",
-            WarCause::Rivalry => "after a long rivalry",
-        };
-        let text = format!("went to war with {} {why}", self.nations[b].name);
-        self.log(a as u8, EventKind::War, text);
+        self.go_to_war(a, b, cause);
     }
 
     /// Moves fronts hex by hex and applies the costs of war.
@@ -535,12 +569,20 @@ impl World {
         }
         let (w, h) = (self.width, self.height);
         let mut hit = vec![0u32; self.regions.len()];
+        let mut fronts = [0.0f64; MAXN];
+        for w in &self.wars {
+            fronts[w.attacker as usize] += 1.0;
+            fronts[w.defender as usize] += 1.0;
+        }
         for k in 0..self.wars.len() {
             let (a, b) = (
                 self.wars[k].attacker as usize,
                 self.wars[k].defender as usize,
             );
-            let (sa, sb) = (self.nations[a].strength(), self.nations[b].strength());
+            let (sa, sb) = (
+                self.nations[a].strength() / fronts[a],
+                self.nations[b].strength() / fronts[b],
+            );
             let ratio = (sa + 1.0) / (sb + 1.0);
             let naval = has(self.nations[a].tech, T::Navigation);
             let mut flips = Vec::new();
@@ -585,15 +627,18 @@ impl World {
                 self.hexes[x].owner = o;
                 hit[self.hexes[x].region as usize] += 1;
             }
-            let small = self.nations[a].soldiers.min(self.nations[b].soldiers);
+            let army = |i: usize| self.nations[i].soldiers / fronts[i];
+            let small = army(a).min(army(b));
             for (me, them) in [(a, 1.0 / ratio), (b, ratio)] {
                 let n = &mut self.nations[me];
                 let lost = (small * 0.22 * them.clamp(0.3, 3.0) * dt).min(n.soldiers * 0.6);
                 n.soldiers -= lost;
-                n.equipment *= (-0.3 * dt).exp();
-                n.exhaustion =
-                    (n.exhaustion + (0.06 + 0.9 * lost / n.soldiers.max(1.0) * 0.15) * dt).min(1.0);
+                n.equipment *= (-0.3 * dt / fronts[me]).exp();
+                n.exhaustion = (n.exhaustion
+                    + (0.06 / fronts[me] + 0.9 * lost / n.soldiers.max(1.0) * 0.15) * dt)
+                    .min(1.0);
                 self.wars[k].deaths += lost;
+                self.turmoil.conflicts[self.wars[k].conflict as usize].deaths += lost;
                 let total: f64 = self
                     .regions
                     .iter()
@@ -647,6 +692,13 @@ impl World {
             let (la, lb) = (lost(a), lost(b));
             let tired = self.nations[a].exhaustion.max(self.nations[b].exhaustion);
             let rate = 0.05 + 0.7 * tired + 2.0 * (la.max(lb) - 0.25).max(0.0) + 0.02 * years;
+            // Allies go home once the quarrel they joined is over.
+            let done = war.cause == WarCause::Alliance
+                && !self
+                    .wars
+                    .iter()
+                    .any(|w| w.conflict == war.conflict && w.cause != WarCause::Alliance);
+            let rate = rate + 0.8 * done as u8 as f64;
             if years > 0.5 && self.rng.event(rate, dt) {
                 self.make_peace(k, la, lb);
             } else {
@@ -828,103 +880,83 @@ impl World {
         }
     }
 
-    /// Lets angry regions break away as a new nation.
-    fn secede(&mut self) {
-        let angry = |r: &Region| r.owner != NONE && r.unrest > 0.55 && r.occupied == 0.0;
-        for r in 0..self.regions.len() {
-            let reg = &self.regions[r];
-            if !angry(reg) || self.nations[reg.owner as usize].capital == reg.id {
-                continue;
-            }
-            let from = reg.owner as usize;
-            let held = self.regions.iter().filter(|q| q.owner == reg.owner).count();
-            if held < 4 || self.rng.f() > (self.regions[r].unrest - 0.5) * 0.12 {
-                continue;
-            }
-            let slot = self
-                .nations
-                .iter()
-                .position(|n| !n.alive)
-                .or_else(|| (self.nations.len() < MAXN).then_some(self.nations.len()));
-            let Some(slot) = slot else { return };
-            let mut group = vec![r];
-            for &q in &self.regions[r].neighbors {
-                let q = &self.regions[q as usize];
-                if q.owner as usize == from
-                    && q.unrest > 0.4
-                    && q.id != self.nations[from].capital
-                    && group.len() < (held / 2).min(6)
-                {
-                    group.push(q.id as usize);
-                }
-            }
-            let name = self.regions[r].name.clone();
-            let seed = self.rng.next_u64();
-            let mut n = Self::blank_nation(slot as u8, name.clone(), seed, self.hexes.len());
-            let old = &self.nations[from];
-            n.tech = old.tech;
-            n.frontier = old.frontier;
-            n.gov = if era_of(old.tech) >= 4 {
-                Gov::Democracy
-            } else {
-                old.gov
-            };
-            n.price = old.price;
-            n.busy = old.busy;
-            n.mood = old.mood;
-            n.usual_jobless = old.usual_jobless;
-            n.house_price = old.house_price;
-            n.plan_price = old.price;
-            n.price_index = old.price_index;
-            n.deflator = old.deflator;
-            n.exchange = old.exchange;
-            n.policy = old.policy.clone();
-            n.rules = old.rules.clone();
-            n.policy_rate = old.policy_rate;
-            n.known = old.known.clone();
-            n.edge = old.edge.clone();
-            n.edge_seen = old.edge_seen.clone();
-            n.contact = old.contact;
-            n.contact[slot] = true;
-            n.contact[from] = true;
-            n.relations[from] = -0.4;
-            n.automation = old.automation;
-            n.new_tasks = old.new_tasks;
-            n.ai_mind = old.ai_mind;
-            n.ai_body = old.ai_body;
-            n.share_price = old.share_price;
-            n.intensity = old.intensity;
-            n.tax_effort = old.tax_effort;
-            n.effort_lag = old.effort_lag;
-            n.capital = r as u16;
-            n.flows.education = old.flows.education;
-            n.flows.health = old.flows.health;
-            n.legitimacy = 0.75;
-            if slot == self.nations.len() {
-                self.nations.push(n);
-            } else {
-                self.nations[slot] = n;
-            }
-            for i in 0..self.nations.len() {
-                let c = self.nations[slot].contact[i];
-                self.nations[i].contact[slot] = c;
-                self.nations[i].relations[slot] = if i == from { -0.4 } else { 0.1 };
-                for g in 0..NG {
-                    self.trade[trade_ix(i, slot, g)] = 0.0;
-                    self.trade[trade_ix(slot, i, g)] = 0.0;
-                }
-            }
-            for &g in &group {
-                self.transfer(g, slot);
-                let r = &mut self.regions[g];
-                r.unrest = 0.2;
-                r.culture = [0.0; MAXN];
-                r.culture[slot] = 0.8;
-                r.culture[from] += 0.2;
-            }
-            let text = format!("broke away from {}", self.nations[from].name);
-            self.log(slot as u8, EventKind::Politics, text);
+    /// Turns regions of a nation into a new one. Returns false if the world is full.
+    pub(crate) fn break_away(&mut self, from: usize, group: &[usize]) -> bool {
+        let r = group[0];
+        let slot = self
+            .nations
+            .iter()
+            .position(|n| !n.alive)
+            .or_else(|| (self.nations.len() < MAXN).then_some(self.nations.len()));
+        let Some(slot) = slot else { return false };
+        let name = self.regions[r].name.clone();
+        let seed = self.rng.next_u64();
+        let mut n = Self::blank_nation(slot as u8, name.clone(), seed, self.hexes.len());
+        let old = &self.nations[from];
+        n.tech = old.tech;
+        n.frontier = old.frontier;
+        n.gov = if era_of(old.tech) >= 4 {
+            Gov::Democracy
+        } else {
+            old.gov
+        };
+        n.price = old.price;
+        n.busy = old.busy;
+        n.mood = old.mood;
+        n.usual_jobless = old.usual_jobless;
+        n.house_price = old.house_price;
+        n.plan_price = old.price;
+        n.price_index = old.price_index;
+        n.deflator = old.deflator;
+        n.exchange = old.exchange;
+        n.policy = old.policy.clone();
+        n.rules = old.rules.clone();
+        n.policy_rate = old.policy_rate;
+        n.known = old.known.clone();
+        n.edge = old.edge.clone();
+        n.edge_seen = old.edge_seen.clone();
+        n.contact = old.contact;
+        n.contact[slot] = true;
+        n.contact[from] = true;
+        n.relations[from] = -0.4;
+        n.automation = old.automation;
+        n.new_tasks = old.new_tasks;
+        n.ai_mind = old.ai_mind;
+        n.ai_body = old.ai_body;
+        n.share_price = old.share_price;
+        n.intensity = old.intensity;
+        n.tax_effort = old.tax_effort;
+        n.effort_lag = old.effort_lag;
+        n.capital = r as u16;
+        n.flows.education = old.flows.education;
+        n.flows.health = old.flows.health;
+        n.legitimacy = 0.75;
+        (n.faith, n.zeal, n.learning) = (old.faith, old.zeal, old.learning);
+        if slot == self.nations.len() {
+            self.nations.push(n);
+        } else {
+            self.nations[slot] = n;
         }
+        for i in 0..self.nations.len() {
+            let c = self.nations[slot].contact[i];
+            self.nations[i].contact[slot] = c;
+            self.nations[i].relations[slot] = if i == from { -0.4 } else { 0.1 };
+            for g in 0..NG {
+                self.trade[trade_ix(i, slot, g)] = 0.0;
+                self.trade[trade_ix(slot, i, g)] = 0.0;
+            }
+        }
+        for &g in group {
+            self.transfer(g, slot);
+            let r = &mut self.regions[g];
+            r.unrest = 0.2;
+            r.culture = [0.0; MAXN];
+            r.culture[slot] = 0.8;
+            r.culture[from] += 0.2;
+        }
+        let text = format!("broke away from {}", self.nations[from].name);
+        self.log(slot as u8, EventKind::Politics, text);
+        true
     }
 
     /// Releases regions where almost nobody is left.
@@ -985,6 +1017,7 @@ impl World {
                 self.nations[i].firms.clear();
                 self.nations[i].banks.clear();
                 self.nations[i].soldiers = 0.0;
+                self.drop_pacts(i);
                 self.wars
                     .retain(|w| w.attacker != i as u8 && w.defender != i as u8);
                 self.log(i as u8, EventKind::Politics, "ceased to exist".into());
@@ -1004,9 +1037,10 @@ impl World {
                 - 0.3 * has(tech, T::Irrigation) as u8 as f64
                 - 0.35 * has(tech, T::Combustion) as u8 as f64;
             let shock = self.rng.normal() * 0.11 * water * dt.sqrt();
+            let cold = self.cold(tech);
             let r = &mut self.regions[i];
             r.drought *= (-0.9 * dt).exp();
-            let goal = 1.0 - 0.45 * r.drought * water;
+            let goal = 1.0 - 0.45 * r.drought * water - cold;
             r.harvest = (r.harvest + (goal - r.harvest) * ease(2.0, dt) + shock).clamp(0.35, 1.35);
 
             if r.plague > 0.01 {
@@ -1103,7 +1137,7 @@ impl World {
     fn spread_faith(&mut self) {
         // New faiths appear in literate, populous places and spread to neighbors.
         if self.rng.f() < 0.0025 {
-            let taken: Vec<bool> = (0..NRELIGION)
+            let taken: Vec<bool> = (0..UNBELIEF)
                 .map(|k| self.regions.iter().any(|r| r.religion[k] > 0.05))
                 .collect();
             let i = self.rng.below(self.regions.len());
@@ -1122,7 +1156,7 @@ impl World {
         for r in &mut self.regions {
             for &j in &r.neighbors {
                 let o = &old[j as usize];
-                for k in 1..NRELIGION {
+                for k in 1..UNBELIEF {
                     // Organized faiths win converts from folk belief, not much from each other.
                     let x = 0.012 * o[k] * r.religion[0];
                     r.religion[k] += x;
@@ -1138,7 +1172,8 @@ impl World {
         let mut people = [0.0; MAXN];
         for r in self.regions.iter().filter(|r| r.owner != NONE) {
             for q in &r.pop {
-                living[r.owner as usize] += q.living * q.n * (1.0 - 0.6 * r.unrest);
+                living[r.owner as usize] +=
+                    q.living * q.n * (1.0 - 0.6 * r.unrest) * (1.0 - 0.5 * r.occupied);
                 people[r.owner as usize] += q.n;
             }
         }

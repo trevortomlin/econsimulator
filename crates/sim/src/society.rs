@@ -4,6 +4,7 @@ use crate::economy::{modernity, transport_tech, Work, PARTICIPATION};
 use crate::policy::{Gov, ALL as POLICIES_ALL, P, POLICIES};
 use crate::rng::Rng;
 use crate::rules::{rule_of, Ch, Pays, RULES};
+use crate::stats::S;
 use crate::tech::{available, era_of, has, ALL, FRONTIER_COST, T, TECHS};
 use crate::types::good::*;
 use crate::types::*;
@@ -498,7 +499,8 @@ impl Nation {
     }
 
     /// Sets policies the way this kind of government would, unless overridden.
-    pub fn govern(&mut self, regs: &[Region], at_war: bool, warming: f64, year: f64, dt: f64) {
+    pub fn govern(&mut self, regs: &[Region], at_war: bool, cx: &Ctx) {
+        let (warming, year, dt) = (cx.warming, cx.year, cx.dt);
         let m = modernity(self.tech);
         let people: f64 = regs.iter().map(Region::people).sum::<f64>().max(1.0);
         let avg = |f: &dyn Fn(&Region) -> f64| {
@@ -557,6 +559,14 @@ impl Nation {
         let mut t = crate::rules::neutral_policies();
         let mut set = |p: P, v: f64| t[p as usize] = v;
         let e = self.tax_effort;
+        let g = self.gov as usize;
+        set(P::StateFaith, [0.4, 0.7, 0.9, 0.8, 0.3, 0.1, 0.3, 0.0][g]);
+        set(
+            P::FaithFreedom,
+            [0.6, 0.4, 0.2, 0.3, 0.6, 0.95, 0.5, 0.2][g],
+        );
+        set(P::Alliances, 0.5);
+        set(P::Aggression, 0.5);
         set(P::IncomeTax, tax[0] * e);
         set(P::ProfitTax, tax[1] * e);
         set(P::SalesTax, tax[2] * e);
@@ -744,38 +754,16 @@ impl Nation {
         if !at_war {
             self.exhaustion *= (-0.35 * dt).exp();
         }
-        self.maybe_reform(unrest, avg(&|r| r.literacy), dt);
+        self.maybe_reform(unrest, avg(&|r| r.literacy), cx.wild, dt);
     }
 
-    fn maybe_reform(&mut self, unrest: f64, literacy: f64, dt: f64) {
+    fn maybe_reform(&mut self, unrest: f64, literacy: f64, wild: bool, dt: f64) {
         let era = era_of(self.tech);
         let old = self.gov;
         let mut violent = false;
-        if unrest > 0.5 && self.gov_age > 6.0 && self.rng.event((unrest - 0.5) * 0.5, dt) {
+        if !wild && unrest > 0.5 && self.gov_age > 6.0 && self.rng.event((unrest - 0.5) * 0.5, dt) {
             violent = true;
-            let x = self.rng.f();
-            self.gov = match era {
-                0 | 1 => Gov::Despotism,
-                2 => {
-                    if x < 0.6 {
-                        Gov::Feudal
-                    } else {
-                        Gov::Monarchy
-                    }
-                }
-                3 => {
-                    if x < 0.6 {
-                        Gov::Monarchy
-                    } else {
-                        Gov::Republic
-                    }
-                }
-                _ => match x {
-                    x if x < 0.35 + 0.3 * literacy => Gov::Democracy,
-                    x if x < 0.80 => Gov::Authoritarian,
-                    _ => Gov::Command,
-                },
-            };
+            self.gov = self.regime(literacy, false);
         } else if self.gov_age > 40.0 {
             let next = match self.gov {
                 Gov::Tribe if has(self.tech, T::Writing) => Some((Gov::Despotism, 0.02)),
@@ -812,6 +800,36 @@ impl Nation {
         }
     }
 
+    /// What a violent change of power leads to. Workers' risings more often end in planning.
+    fn regime(&mut self, literacy: f64, workers: bool) -> Gov {
+        let x = self.rng.f();
+        match era_of(self.tech) {
+            0 | 1 => Gov::Despotism,
+            2 if x < 0.6 => Gov::Feudal,
+            2 => Gov::Monarchy,
+            3 if x < 0.6 => Gov::Monarchy,
+            3 => Gov::Republic,
+            _ if x < 0.35 + 0.3 * literacy - if workers { 0.2 } else { 0.0 } => Gov::Democracy,
+            _ if x < if workers { 0.55 } else { 0.80 } => Gov::Authoritarian,
+            _ => Gov::Command,
+        }
+    }
+
+    /// Rebels take power.
+    pub fn revolution(&mut self, workers: bool) {
+        let literacy = self.stats.get(S::Literacy as usize).copied();
+        self.gov = self.regime(literacy.unwrap_or(0.3) as f64, workers);
+        self.gov_age = 0.0;
+        self.legitimacy = 0.45;
+        self.log.push((
+            EventKind::Politics,
+            format!(
+                "had a revolution and became a {}",
+                self.gov.name().to_lowercase()
+            ),
+        ));
+    }
+
     /// Births, deaths, schooling, mobility between occupations and regions, and unrest.
     pub fn live(&mut self, regs: &mut [Region], culture: &Culture, dt: f64) {
         let m = modernity(self.tech);
@@ -837,6 +855,20 @@ impl Nation {
         // Big empires are hard to hold together without good transport.
         let span = 9.0 + 22.0 * transport_tech(self.tech);
         let reach = 0.10 * (regs.len() as f64 / span).max(1.0).ln();
+
+        // Share of each occupation's tasks that machines do, over the whole economy.
+        let size = self.flows.sector.iter().sum::<f64>().max(1e-9);
+        let replaced: [f64; NW] = std::array::from_fn(|c| {
+            let tasks = |s: usize| self.automation[s][c] * self.flows.sector[s];
+            (0..NG).map(tasks).sum::<f64>() / size
+        });
+
+        // Minorities of another faith resent a state that favors the main one.
+        let heretics = if self.faith > 0 {
+            0.35 * self.zeal * (1.0 - self.p(P::FaithFreedom))
+        } else {
+            0.0
+        };
 
         for r in regs.iter_mut() {
             let n = r.people();
@@ -887,7 +919,8 @@ impl Nation {
                 }
             }
 
-            let goal = 1.0 - (-(school * 58.0 * (0.3 + 0.7 * print) + 0.10 * print + 0.02)).exp();
+            let read = school * 58.0 * (0.3 + 0.7 * print) + 0.10 * print + 0.02;
+            let goal = 1.0 - (-read * (1.0 + 0.8 * self.learning)).exp();
             r.literacy += (goal - r.literacy) * ease(0.035, dt);
 
             // People move toward occupations that pay more than the usual premium for training.
@@ -918,6 +951,16 @@ impl Nation {
                     shift(&mut r.pop, c + 1, c, rate * dt);
                 }
             }
+            // Office workers whose tasks went to machines take whatever job there is, most of them
+            // within two years, and most of it is manual.
+            for c in 2..NW {
+                let idle = 1.0 - r.employed[c] / r.labor[c].max(1.0);
+                let lost = (idle - 0.03).max(0.0) * replaced[c];
+                if lost > 0.0 {
+                    shift(&mut r.pop, c, 1, 0.25 * lost * dt);
+                    shift(&mut r.pop, c, 0, 0.45 * lost * dt);
+                }
+            }
             let owners = r.pop[4].n / n;
             let want = 0.018 + 0.012 * m;
             if owners < want {
@@ -945,6 +988,7 @@ impl Nation {
                 + 1.1 * (local_jobless - 0.06).max(0.0) * (1.2 - 0.6 * relief)
                 + 0.9 * (gini - 0.42).max(0.0)
                 + 0.22 * foreign
+                + heretics * (1.0 - r.religion[self.faith as usize] - r.religion[0]) as f64
                 + 0.5 * (burden - 0.25 - 0.2 * m).max(0.0)
                 + 0.30 * self.exhaustion
                 + reach

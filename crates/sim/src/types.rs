@@ -10,7 +10,8 @@ pub const NG: usize = 9;
 pub const NW: usize = 4;
 pub const NC: usize = 5;
 pub const MAXN: usize = 16;
-pub const NRELIGION: usize = 6;
+/// Folk belief, five organized faiths, and no religion.
+pub const NRELIGION: usize = 7;
 
 pub mod good {
     pub const FOOD: usize = 0;
@@ -239,6 +240,9 @@ pub struct Nation {
     pub base_money: f64,
     pub fund_equity: f64,
     pub import_stock: [f64; NG],
+    /// Productivity from foreign parts, tools and rivals, less what an autocracy loses. 1 is a
+    /// democracy without trade.
+    pub variety: f64,
 
     pub policy: Vec<f64>,
     pub overrides: Vec<Option<f64>>,
@@ -246,6 +250,18 @@ pub struct Nation {
     pub scripted: Vec<Option<f64>>,
     pub gov_age: f64,
     pub legitimacy: f64,
+    pub leader: crate::turmoil::Leader,
+    /// Bit set of allies.
+    pub pacts: u16,
+    /// Main faith, as an index into the religions. 0 means none has the upper hand.
+    pub faith: u8,
+    /// How devout the followers of that faith are, 0 to 1, and how much it favors schooling.
+    pub zeal: f64,
+    pub learning: f64,
+    /// Size of a speculative craze, 0 to 1.
+    pub hype: f64,
+    /// Swings of confidence without a cause.
+    pub nerves: f64,
 
     /// Share of human tasks done by AI, by sector and occupation.
     pub automation: [[f64; NW]; NG],
@@ -471,6 +487,8 @@ pub struct War {
     pub start: f64,
     pub cause: WarCause,
     pub deaths: f64,
+    /// The [`crate::turmoil::Conflict`] it belongs to.
+    pub conflict: u32,
 }
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, Deserialize)]
@@ -478,6 +496,30 @@ pub enum WarCause {
     Resources,
     Territory,
     Rivalry,
+    Faith,
+    /// Joined to help an ally.
+    Alliance,
+}
+
+impl WarCause {
+    pub fn name(self) -> &'static str {
+        match self {
+            WarCause::Resources => "resources",
+            WarCause::Territory => "territory",
+            WarCause::Rivalry => "rivalry",
+            WarCause::Faith => "faith",
+            WarCause::Alliance => "alliance",
+        }
+    }
+    pub fn why(self) -> &'static str {
+        match self {
+            WarCause::Resources => "over resources",
+            WarCause::Territory => "over territory",
+            WarCause::Rivalry => "after a long rivalry",
+            WarCause::Faith => "over faith",
+            WarCause::Alliance => "to help an ally",
+        }
+    }
 }
 
 /// Settings for how AI develops. All are multipliers around 1 unless noted.
@@ -496,7 +538,13 @@ pub struct AiParams {
     pub new_jobs: f64,
     /// Share of compute profits going to owners only, 0 to 1. The rest follows shareholding.
     pub concentration: f64,
+    /// Share of what automated work earns that stays with owners, 0 to 1. Competition passes the
+    /// rest on in lower prices and higher pay.
+    pub capture: f64,
 }
+
+/// In task-based theory a task done by a machine earns its income for the owner of the machine.
+const CAPTURE: f64 = 1.0;
 
 impl Default for AiParams {
     fn default() -> Self {
@@ -505,7 +553,7 @@ impl Default for AiParams {
 }
 
 impl AiParams {
-    pub const FIELDS: [(&'static str, f64, f64); 8] = [
+    pub const FIELDS: [(&'static str, f64, f64); 9] = [
         ("Cognitive AI speed", 0.0, 4.0),
         ("Robotics speed", 0.0, 4.0),
         ("Capability ceiling", 0.0, 1.0),
@@ -514,6 +562,7 @@ impl AiParams {
         ("Energy use", 0.2, 5.0),
         ("New job creation", 0.0, 2.0),
         ("Ownership concentration", 0.0, 1.0),
+        ("Gains kept by owners", 0.0, 1.0),
     ];
     pub const PRESETS: [(&'static str, AiParams); 5] = [
         (
@@ -537,7 +586,7 @@ impl AiParams {
             AiParams::of([1.2, 0.5, 0.85, 1.0, 3.0, 4.0, 0.6, 0.7]),
         ),
     ];
-    const fn of(v: [f64; 8]) -> Self {
+    pub(crate) const fn of(v: [f64; 8]) -> Self {
         Self {
             mind_speed: v[0],
             body_speed: v[1],
@@ -547,6 +596,7 @@ impl AiParams {
             energy_use: v[5],
             new_jobs: v[6],
             concentration: v[7],
+            capture: CAPTURE,
         }
     }
     pub fn field(&mut self, i: usize) -> &mut f64 {
@@ -558,7 +608,8 @@ impl AiParams {
             4 => &mut self.compute_cost,
             5 => &mut self.energy_use,
             6 => &mut self.new_jobs,
-            _ => &mut self.concentration,
+            7 => &mut self.concentration,
+            _ => &mut self.capture,
         }
     }
 }
@@ -615,6 +666,8 @@ pub struct World {
     /// Technology held fixed, used while settling an advanced start.
     pub frozen: bool,
     pub history: Option<crate::history::History>,
+    pub chaos: crate::turmoil::Chaos,
+    pub turmoil: crate::turmoil::Turmoil,
     pub future: crate::future::FutureParams,
     pub frontier: crate::future::Frontier,
     #[serde(skip)]
@@ -636,6 +689,8 @@ pub struct Ctx {
     pub future: crate::future::FutureParams,
     pub frontier: crate::future::Frontier,
     pub frozen: bool,
+    /// Whether the world makes its own history.
+    pub wild: bool,
     /// How large a simulated firm is next to a real one. With fewer firms each stands for several.
     pub firm_size: f64,
     /// Firms each nation may have.

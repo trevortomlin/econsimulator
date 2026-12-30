@@ -193,7 +193,8 @@ impl Nation {
         a[ENERGY] /= 1.0 + self.shock(ShockKind::Energy);
         // Rules cost paperwork and slower work, and some of it is safer work.
         let drag = (1.0 - 0.04 * self.p(P::Regulation)) * (1.0 - self.shock(ShockKind::Output));
-        a.iter_mut().for_each(|x| *x *= drag.max(0.1));
+        a.iter_mut()
+            .for_each(|x| *x *= drag.max(0.1) * self.variety);
         a[FOOD] *= (1.0 - self.shock(ShockKind::Harvest)).max(0.1);
         for (x, k) in a.iter_mut().zip(self.rule_gains()) {
             *x *= k;
@@ -302,7 +303,7 @@ impl Nation {
 
         // Tasks done by machines earn their income for capital, not labor. The scale factor keeps
         // output unchanged for a firm of average capital intensity.
-        let alpha = self.capital_share(m);
+        let alpha = self.capital_share(m, cx.ai.capture);
         let scale: [f64; NG] =
             std::array::from_fn(|s| self.intensity[s].max(1e-6).powf(ALPHA[s] - alpha[s]));
 
@@ -793,14 +794,14 @@ impl Nation {
     }
 
     /// Capital's share of income by sector, which grows as machines take over tasks.
-    fn capital_share(&self, m: f64) -> [f64; NG] {
+    fn capital_share(&self, m: f64, capture: f64) -> [f64; NG] {
         std::array::from_fn(|s| {
             let done: f64 = (0..NW)
                 .map(|c| mix(MIX_OLD[s][c], MIX_NEW[s][c], m) * self.automation[s][c])
                 .sum();
             let base = ALPHA[s] + 0.05 * has(self.tech, T::Internet) as u8 as f64;
             let base = base + 0.03 * m;
-            base + (1.0 - base) * 0.6 * done
+            base + (1.0 - base) * capture * done
         })
     }
 

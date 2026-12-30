@@ -11,6 +11,7 @@ use crate::rules::{Ch, Effects};
 use crate::stats;
 use crate::tech::{has, up_to_era, ALL, T, TECHS};
 use crate::timeline::Choice;
+use crate::turmoil::{Chaos, Faith, Leader, Turmoil, UNBELIEF};
 use crate::types::good::*;
 use crate::types::*;
 use rayon::prelude::*;
@@ -63,6 +64,8 @@ pub struct Config {
     /// Replays a real period instead of an invented world.
     pub history: Option<History>,
     pub future: FutureParams,
+    /// How often chance strikes in invented worlds.
+    pub chaos: Chaos,
 }
 
 impl Default for Config {
@@ -77,6 +80,7 @@ impl Default for Config {
             ai: AiParams::default(),
             history: None,
             future: FutureParams::default(),
+            chaos: Chaos::default(),
         }
     }
 }
@@ -104,7 +108,7 @@ const DEFICIT_2025: f64 = 0.068;
 /// Below this many firms, threads cost more than they save.
 const PARALLEL_FIRMS: usize = 2500;
 
-fn word(rng: &mut Rng, parts: usize) -> String {
+pub(crate) fn word(rng: &mut Rng, parts: usize) -> String {
     const A: [&str; 20] = [
         "ka", "ro", "ve", "tal", "mir", "en", "os", "ul", "bra", "sha", "li", "dor", "an", "qui",
         "ze", "tor", "ma", "is", "go", "fen",
@@ -133,7 +137,7 @@ fn settled(key: Past) -> Slot {
 
 impl World {
     /// Builds a world. Developed starts need decades of settling, which is done once per seed and
-    /// shared by every scenario for AI and the future.
+    /// shared by every scenario for AI, the future and chance.
     pub fn new(cfg: &Config) -> World {
         if cfg.start == Start::StoneAge {
             return Self::build(cfg);
@@ -143,10 +147,14 @@ impl World {
         let past = Config {
             ai: AiParams::default(),
             future: FutureParams::default(),
+            chaos: Chaos::default(),
             ..*cfg
         };
         let mut w = slot.get_or_init(|| Self::build(&past)).clone();
-        (w.ai, w.future) = (cfg.ai, cfg.future);
+        (w.ai, w.future, w.chaos) = (cfg.ai, cfg.future, cfg.chaos);
+        if cfg.history.is_none() {
+            w.stir(cfg.seed);
+        }
         w
     }
 
@@ -221,9 +229,20 @@ impl World {
             .map(|i| {
                 if i == 0 {
                     "Folk belief".into()
+                } else if i == UNBELIEF {
+                    "No religion".into()
                 } else {
                     word(&mut rng, 2) + "ism"
                 }
+            })
+            .collect();
+        // A generator of its own, so that maps and names do not depend on it.
+        let mut dice = Rng::new(cfg.seed ^ 0xFA17);
+        let faiths = (0..NRELIGION)
+            .map(|_| Faith {
+                zeal: dice.f(),
+                tolerance: dice.f(),
+                learning: dice.f(),
             })
             .collect();
         let mut w = World {
@@ -246,6 +265,11 @@ impl World {
             rng,
             frozen: false,
             history: cfg.history,
+            chaos: cfg.chaos,
+            turmoil: Turmoil {
+                faiths,
+                ..Default::default()
+            },
             future: cfg.future,
             frontier: Frontier::default(),
             events: Vec::new(),
@@ -309,11 +333,19 @@ impl World {
             base_money: 0.0,
             fund_equity: 0.0,
             import_stock: [0.0; NG],
+            variety: 1.0,
             policy,
             scripted: vec![None; NP],
             overrides,
             gov_age: 0.0,
             legitimacy: 0.6,
+            leader: Leader::default(),
+            pacts: 0,
+            faith: 0,
+            zeal: 0.0,
+            learning: 0.0,
+            hype: 0.0,
+            nerves: 0.0,
             automation: [[0.0; NW]; NG],
             new_tasks: [[0.0; NW]; NG],
             ai_mind: 0.0,
@@ -697,6 +729,7 @@ impl World {
         } else if !self.frozen {
             self.explore(dt);
             self.diplomacy(dt);
+            self.turmoil(dt);
             self.fight(dt);
         }
         self.hazards(dt);
@@ -719,6 +752,7 @@ impl World {
             future: self.future,
             frontier: self.frontier,
             frozen: self.frozen,
+            wild: self.wild(),
             firm_size: match self.history {
                 Some(_) => self.max_firms as f64 / 3000.0,
                 None => self.max_firms as f64 / 10_000.0,
@@ -772,7 +806,7 @@ impl World {
                 .any(|w| w.attacker == n.id || w.defender == n.id);
             n.market(regs, &cx, work);
             n.run_debt(regs, dt);
-            n.govern(regs, at_war, warming, cx.year, dt);
+            n.govern(regs, at_war, &cx);
             n.live(regs, &cultures[n.id as usize], dt);
             if !cx.frozen {
                 n.run_local(
@@ -908,6 +942,7 @@ impl World {
         }
         let goal = 3.0 * (1.0 + self.co2.max(0.0) / 280.0).log2();
         self.warming += (goal - self.warming) * ease(0.03, dt);
+        self.turmoil.chill *= (-0.6 * dt).exp();
     }
 
     pub fn refresh_stats(&mut self) {

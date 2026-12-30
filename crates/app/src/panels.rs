@@ -24,10 +24,12 @@ pub enum Tab {
     Compare,
     America,
     History,
+    Turmoil,
+    Stories,
 }
 
 impl Tab {
-    pub const ALL: [Tab; 8] = [
+    pub const ALL: [Tab; 10] = [
         Tab::Overview,
         Tab::Policy,
         Tab::Ai,
@@ -36,6 +38,8 @@ impl Tab {
         Tab::Compare,
         Tab::America,
         Tab::History,
+        Tab::Turmoil,
+        Tab::Stories,
     ];
     pub fn name(self) -> &'static str {
         match self {
@@ -47,6 +51,8 @@ impl Tab {
             Tab::Compare => "Compare",
             Tab::America => "America",
             Tab::History => "History",
+            Tab::Turmoil => "Faith and war",
+            Tab::Stories => "Scenarios",
         }
     }
 }
@@ -111,6 +117,12 @@ pub fn overview(app: &App, ui: &mut Ui) {
                 c.tradition * 100.0,
                 c.militarism * 100.0
             )));
+            if !n.leader.name.is_empty() {
+                ui.label(format!(
+                    "Led by {}, {:.0} years old. Main faith: {}.",
+                    n.leader.name, n.leader.age, w.religions[n.faith as usize]
+                ));
+            }
             for war in w
                 .wars
                 .iter()
@@ -232,13 +244,16 @@ pub fn overview(app: &App, ui: &mut Ui) {
                     r if r < 0.6 => "friendly",
                     _ => "close",
                 }));
+                if n.pacts >> j & 1 == 1 {
+                    ui.label("ally");
+                }
             });
         }
     }
 }
 
 /// Fixed-width row label, so that the controls beside it line up.
-fn name_cell(ui: &mut Ui, text: &str) -> egui::Response {
+pub fn name_cell(ui: &mut Ui, text: &str) -> egui::Response {
     let layout = egui::Layout::left_to_right(egui::Align::Center);
     ui.allocate_ui_with_layout(egui::vec2(170.0, 18.0), layout, |ui| {
         ui.set_min_width(170.0);
@@ -298,10 +313,12 @@ pub fn policy(app: &mut App, ui: &mut Ui) {
             app.find.clear();
         }
     });
+    let invented = app.time.world.history.is_none();
     let find = app.find.trim().to_lowercase();
     let fits = |p: P| {
         let d = &POLICIES[p as usize];
         (local || !LOCAL_GROUPS.contains(&d.group))
+            && (invented || d.group != "Faith and war")
             && [d.name, d.group, d.note]
                 .iter()
                 .any(|x| x.to_lowercase().contains(&find))
@@ -528,7 +545,7 @@ pub fn ai(app: &mut App, ui: &mut Ui) {
             }
         }
     });
-    const NOTES: [&str; 8] = [
+    const NOTES: [&str; 9] = [
         "How fast AI improves at office and professional work.",
         "How fast robots improve at physical work.",
         "The most AI can ever do. Below 100% some tasks always need people.",
@@ -537,6 +554,7 @@ pub fn ai(app: &mut App, ui: &mut Ui) {
         "Electricity used by compute.",
         "How many new kinds of human tasks appear as old ones are automated.",
         "Share of AI profits that goes only to the owner class.",
+        "Share of what automated work earns that owners keep. The rest reaches workers as lower prices and higher pay.",
     ];
     for (i, (name, lo, hi)) in AiParams::FIELDS.iter().enumerate() {
         ui.horizontal(|ui| {

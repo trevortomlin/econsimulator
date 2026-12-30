@@ -20,10 +20,12 @@ pub mod policy;
 pub mod relations;
 pub mod rng;
 pub mod rules;
+pub mod scenarios;
 pub mod society;
 pub mod stats;
 pub mod tech;
 pub mod timeline;
+pub mod turmoil;
 pub mod types;
 pub mod world;
 

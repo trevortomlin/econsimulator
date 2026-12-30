@@ -7,7 +7,7 @@
 use econ_sim::policy::P;
 use econ_sim::stats::{world, S};
 use econ_sim::tech::{has, ALL, T, TECHS};
-use econ_sim::types::{trade_ix, War, WarCause, MAXN, NG};
+use econ_sim::types::{trade_ix, War, MAXN, NG};
 use econ_sim::{Config, World};
 use rayon::prelude::*;
 use std::fmt::Write as _;
@@ -92,6 +92,9 @@ fn run(seed: u64, variant: &str, end: f64) -> Out {
         seed,
         ..Config::default()
     });
+    if variant == "peace" {
+        w.chaos.war = 0.0;
+    }
     let mut out = Out::default();
     let tag = format!("{seed},{variant}");
     let mut next = w.year;
@@ -101,10 +104,8 @@ fn run(seed: u64, variant: &str, end: f64) -> Out {
     let mut stop = end;
     while w.year < stop {
         for n in &mut w.nations {
-            match variant {
-                "closed" => n.overrides[P::Openness as usize] = Some(0.0),
-                "peace" => n.relations.iter_mut().for_each(|r| *r = r.max(0.0)),
-                _ => {}
+            if variant == "closed" {
+                n.overrides[P::Openness as usize] = Some(0.0);
             }
         }
         if w.year >= next {
@@ -162,11 +163,7 @@ fn run(seed: u64, variant: &str, end: f64) -> Out {
                 continue;
             }
             let (a, b) = (&w.nations[i], &w.nations[j]);
-            let cause = match x.cause {
-                WarCause::Resources => "resources",
-                WarCause::Territory => "territory",
-                WarCause::Rivalry => "rivalry",
-            };
+            let cause = x.cause.name();
             let start = format!(
                 "{:.2},{i},{j},{cause},{:.3},{},{},{},{}",
                 x.start,

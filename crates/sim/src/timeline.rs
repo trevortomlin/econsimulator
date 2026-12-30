@@ -4,6 +4,7 @@
 use crate::future::FutureParams;
 use crate::policy::{P, POLICIES};
 use crate::stats::{self, S};
+use crate::turmoil::{Chaos, Happening};
 use crate::types::*;
 use crate::world::Config;
 use serde::{Deserialize, Serialize};
@@ -31,6 +32,12 @@ pub enum Choice {
         nation: u8,
         shock: Shock,
     },
+    Chaos(Chaos),
+    /// Sets off a single event.
+    Event {
+        nation: u8,
+        what: Happening,
+    },
 }
 
 impl Choice {
@@ -43,6 +50,8 @@ impl Choice {
             } => w.set_policy(nation, policy, value),
             Choice::Ai(p) => w.ai = p,
             Choice::Future(p) => w.future = p,
+            Choice::Chaos(p) => w.chaos = p,
+            Choice::Event { nation, what } => w.cause(nation as usize, what),
             Choice::Shock { nation, shock } => {
                 if let Some(n) = w.nations.get_mut(nation as usize) {
                     n.shocks.push(shock);
@@ -72,6 +81,11 @@ impl Choice {
             }
             Choice::Ai(_) => "AI scenario changed".into(),
             Choice::Future(_) => "Future assumptions changed".into(),
+            Choice::Chaos(_) => "Role of chance changed".into(),
+            Choice::Event { nation, what } => {
+                let n = w.nations.get(nation as usize);
+                format!("{}: {}", n.map_or("?", |n| n.name.as_str()), what.name())
+            }
             Choice::Shock { nation, shock } => {
                 let name = w
                     .nations
@@ -256,7 +270,9 @@ impl Timeline {
                     ..
                 },
             ) => a == b && p == q,
-            (Choice::Ai(_), Choice::Ai(_)) | (Choice::Future(_), Choice::Future(_)) => true,
+            (Choice::Ai(_), Choice::Ai(_))
+            | (Choice::Future(_), Choice::Future(_))
+            | (Choice::Chaos(_), Choice::Chaos(_)) => true,
             (
                 Choice::Shock {
                     nation: a,
@@ -276,8 +292,10 @@ impl Timeline {
         b.decisions.retain(|d| d.step != step || !same(&d.choice));
         b.decisions.push(Decision { step, choice });
         let nation = match choice {
-            Choice::Policy { nation, .. } | Choice::Shock { nation, .. } => nation,
-            Choice::Ai(_) | Choice::Future(_) => crate::map::NONE,
+            Choice::Policy { nation, .. }
+            | Choice::Shock { nation, .. }
+            | Choice::Event { nation, .. } => nation,
+            Choice::Ai(_) | Choice::Future(_) | Choice::Chaos(_) => crate::map::NONE,
         };
         let head = text.split(" set to").next().unwrap_or(&text).to_string();
         b.events.retain(|e| {

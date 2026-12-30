@@ -2,17 +2,19 @@
 //!
 //! Options, mostly for scripted runs: `--seed N`, `--start stone|industrial|modern|ai`,
 //! `--history gilded|depression|postwar|recent|today`, `--preset N`, `--run-to YEAR`,
-//! `--layer NAME`, `--tab NAME`, `--nation N`, `--demo`,
+//! `--layer NAME`, `--tab NAME`, `--nation N`, `--story NAME`, `--demo`,
 //! `--screenshot FILE` (draws a few frames, saves a picture and exits).
 
 mod america;
 mod map_view;
 mod panels;
 mod theme;
+mod turmoil;
 
 use econ_sim::history::{History, Score};
 use econ_sim::map::{NONE, NO_REGION};
 use econ_sim::policy::P;
+use econ_sim::scenarios::{Scenario, SCENARIOS};
 use econ_sim::stats::S;
 use econ_sim::types::CLASSES;
 use econ_sim::{AiParams, Choice, Config, Start, Timeline};
@@ -56,6 +58,8 @@ pub struct App {
     pending_shown: bool,
     /// Year to run to at full speed.
     goal: Option<f64>,
+    /// Scenario to play once its world is built.
+    story: Option<&'static Scenario>,
     shock_scale: f64,
     /// Match with the record, and the branch and length it was computed for.
     scores: Option<((usize, usize), Vec<Score>)>,
@@ -102,10 +106,25 @@ impl App {
             pending: None,
             pending_shown: false,
             goal: None,
+            story: None,
             shock_scale: 1.0,
             scores: None,
             time,
         }
+    }
+
+    /// Plays a scenario next to the same world without it.
+    fn tell(&mut self, x: &'static Scenario) {
+        let end = x.base.split() + x.base.horizons()[1];
+        self.time.switch(0);
+        self.time.seek(u32::MAX);
+        while self.time.world.year < end - 1e-6 {
+            self.time.advance();
+        }
+        x.run(&mut self.time, end);
+        self.span = Some(50.0);
+        self.playing = false;
+        self.say(x.note);
     }
 
     fn who(&self) -> String {
@@ -325,6 +344,11 @@ fn hover_card(app: &App, ui: &mut egui::Ui, hex: usize) {
         .max_by(|&a, &b| r.religion[a].total_cmp(&r.religion[b]))
         .unwrap_or(0);
     ui.label(format!("Main faith: {}", w.religions[faith]));
+    for v in &w.turmoil.revolts {
+        if v.regions.contains(&r.id) {
+            ui.label(RichText::new(format!("In a {}", v.kind.name())).color(theme::WARN));
+        }
+    }
 }
 
 fn legend(app: &mut App, ui: &mut egui::Ui) {
@@ -488,6 +512,8 @@ fn interface(app: &mut App, hover: Option<usize>) -> (Rect, bool) {
                         Tab::Compare => panels::compare(app, ui),
                         Tab::America => america::show(app, ui),
                         Tab::History => panels::history(app, ui),
+                        Tab::Turmoil => turmoil::show(app, ui),
+                        Tab::Stories => turmoil::stories(app, ui),
                     });
             });
         egui::TopBottomPanel::bottom("charts")
@@ -587,6 +613,7 @@ struct Args {
     nation: Option<usize>,
     demo: bool,
     screenshot: Option<String>,
+    story: Option<&'static Scenario>,
 }
 
 fn args() -> Args {
@@ -598,6 +625,7 @@ fn args() -> Args {
         nation: None,
         demo: false,
         screenshot: None,
+        story: None,
     };
     let mut it = std::env::args().skip(1);
     while let Some(k) = it.next() {
@@ -624,6 +652,11 @@ fn args() -> Args {
             "--preset" => {
                 let i: usize = v.parse().unwrap_or(1);
                 a.cfg.ai = AiParams::PRESETS[i.min(AiParams::PRESETS.len() - 1)].1;
+            }
+            "--story" => {
+                a.story = SCENARIOS
+                    .iter()
+                    .find(|s| s.name.to_lowercase() == v.to_lowercase());
             }
             "--run-to" => a.run_to = v.parse().ok(),
             "--layer" => a.layer = Layer::ALL.into_iter().find(|l| named(l.name())),
@@ -670,7 +703,11 @@ fn demo(app: &mut App, year: f64) {
 #[macroquad::main(window)]
 async fn main() {
     let a = args();
-    let mut app = App::new(a.cfg);
+    let cfg = a.story.map_or(a.cfg, |s| s.base.config(a.cfg.seed));
+    let mut app = App::new(cfg);
+    if let Some(x) = a.story {
+        app.tell(x);
+    }
     if a.demo {
         let end = a.run_to.unwrap_or(app.time.world.year + 30.0);
         demo(&mut app, end);
@@ -702,7 +739,18 @@ async fn main() {
         clear_background(theme::rgb(0x0b1218));
         if app.pending_shown {
             if let Some(cfg) = app.pending.take() {
-                app = App::new(cfg);
+                let (story, tab, nation) = (app.story.take(), app.tab, app.nation);
+                // Stories from the same world pile up as branches to compare.
+                if story.is_none() || cfg != app.time.config {
+                    app = App::new(cfg);
+                }
+                if let Some(x) = story {
+                    app.tab = tab;
+                    if nation.is_none_or(|n| n < app.time.world.nations.len()) {
+                        app.nation = nation;
+                    }
+                    app.tell(x);
+                }
             }
         }
         app.pending_shown = app.pending.is_some();
